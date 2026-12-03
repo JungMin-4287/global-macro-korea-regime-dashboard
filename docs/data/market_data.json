@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:55:12+09:00",
+  "generated_at": "2026-12-04T05:39:43+09:00",
   "status": "ok",
   "methodology": {
     "disparity_ratio": "현재가 ÷ 이동평균 × 100",
@@ -18,38 +18,60 @@
     "KOSPI": {
       "name": "KOSPI",
       "type": "index",
-      "date": "2026-12-03",
+      "date": "2026-12-02",
       "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSPI&page=1",
-      "close": 5518.27,
-      "change_pct": 3.1672,
-      "current_drawdown_pct": -39.4565,
+      "close": 5348.8599,
+      "change_pct": 1.2164,
+      "current_drawdown_pct": -41.3152,
       "mdd_252_pct": -48.4614,
-      "sma30": 5293.2276,
-      "ratio30": 104.2515,
-      "dev30": 4.2515,
-      "ratio30_percentile_3y": 75.2646,
-      "sma50": 5741.7826,
-      "ratio50": 96.1073,
-      "dev50": -3.8927,
-      "ratio50_percentile_3y": 15.873,
-      "sma60": 5927.8959,
-      "ratio60": 93.0899,
-      "dev60": -6.9101,
-      "ratio60_percentile_3y": 11.7725,
-      "sma100": 6220.177,
-      "ratio100": 88.7156,
-      "dev100": -11.2844,
-      "ratio100_percentile_3y": 5.5556,
-      "sma120": 6576.2889,
-      "ratio120": 83.9116,
-      "dev120": -16.0884,
-      "ratio120_percentile_3y": 5.0265,
-      "sma200": 6519.1545,
-      "ratio200": 84.647,
-      "dev200": -15.353,
-      "ratio200_percentile_3y": 2.7778,
+      "sma30": 5293.7443,
+      "ratio30": 101.0411,
+      "dev30": 1.0411,
+      "ratio30_percentile_3y": 45.6349,
+      "sma50": 5769.3018,
+      "ratio50": 92.7124,
+      "dev50": -7.2876,
+      "ratio50_percentile_3y": 9.5238,
+      "sma60": 5947.3782,
+      "ratio60": 89.9364,
+      "dev60": -10.0636,
+      "ratio60_percentile_3y": 7.4074,
+      "sma100": 6237.4622,
+      "ratio100": 85.7538,
+      "dev100": -14.2462,
+      "ratio100_percentile_3y": 5.1587,
+      "sma120": 6594.7269,
+      "ratio120": 81.1081,
+      "dev120": -18.8919,
+      "ratio120_percentile_3y": 4.2328,
+      "sma200": 6517.0088,
+      "ratio200": 82.0754,
+      "dev200": -17.9246,
+      "ratio200_percentile_3y": 2.381,
       "rebound_3d": true,
       "history": [
+        {
+          "date": "2024-10-16",
+          "close": 2610.3601,
+          "sma30": 2603.699,
+          "sma50": 2624.0252,
+          "sma60": 2650.584,
+          "sma100": 2695.1313,
+          "sma120": 2692.7597,
+          "sma200": 2665.4311,
+          "ratio30": 100.2558,
+          "ratio50": 99.4792,
+          "ratio60": 98.4825,
+          "ratio100": 96.8547,
+          "ratio120": 96.94,
+          "ratio200": 97.9339,
+          "drawdown": -9.7183,
+          "rsi14": 49.566,
+          "macd": -4.4556,
+          "macd_signal": -10.1666,
+          "macd_hist": 5.711,
+          "sigma20": 0.3421
+        },
         {
           "date": "2024-10-17",
           "close": 2609.3,
@@ -11467,43 +11489,21 @@
           "macd_signal": -250.5543,
           "macd_hist": 79.5538,
           "sigma20": 1.1881
-        },
-        {
-          "date": "2026-12-03",
-          "close": 5518.27,
-          "sma30": 5293.2276,
-          "sma50": 5741.7826,
-          "sma60": 5927.8959,
-          "sma100": 6220.177,
-          "sma120": 6576.2889,
-          "sma200": 6519.1545,
-          "ratio30": 104.2515,
-          "ratio50": 96.1073,
-          "ratio60": 93.0899,
-          "ratio100": 88.7156,
-          "ratio120": 83.9116,
-          "ratio200": 84.647,
-          "drawdown": -39.4565,
-          "rsi14": 55.1412,
-          "macd": -125.1224,
-          "macd_signal": -225.4679,
-          "macd_hist": 100.3455,
-          "sigma20": 1.8377
         }
       ],
       "disparity_interpretation": {
-        "zone": "조정 국면",
-        "headline": "현재 구간: 조정 국면",
-        "summary": "50일 이격도 96.1(-3.9%), 120일 이격도 83.9(-16.1%). 120일선 아래로 중기 추세도 훼손. 60일 이격도는 93.1로 장표상 과거 극단 구간 90과 비교합니다.",
+        "zone": "강한 과매도",
+        "headline": "현재 구간: 강한 과매도",
+        "summary": "50일 이격도 92.7(-7.3%), 120일 이격도 81.1(-18.9%). 120일선 아래로 중기 추세도 훼손. 60일 이격도는 89.9로 장표상 과거 극단 구간 90과 비교합니다.",
         "action": "과매도 반등이 시작됐지만 5·20일선 회복과 외국인 수급 반전이 추가 확인 조건입니다."
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 55.1412,
-        "macd": -125.1224,
-        "macd_signal": -225.4679,
-        "macd_hist": 100.3455,
-        "sigma20": 1.8377,
+        "rsi14": 51.4606,
+        "macd": -171.0005,
+        "macd_signal": -250.5543,
+        "macd_hist": 79.5538,
+        "sigma20": 1.1881,
         "score": 4,
         "state": "기술 반등 확인",
         "checks": {
@@ -11517,48 +11517,70 @@
       "signal": "반등 확인",
       "score": 4,
       "freshness": {
-        "date": "2026-12-03",
+        "date": "2026-12-02",
         "expected_close_date": "2026-12-03",
-        "business_days_late": 0,
-        "stale": false,
+        "business_days_late": 1,
+        "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSPI&page=1"
       }
     },
     "KOSDAQ": {
       "name": "KOSDAQ",
       "type": "index",
-      "date": "2026-12-03",
+      "date": "2026-12-02",
       "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSDAQ&page=1",
-      "close": 756.13,
-      "change_pct": 3.2682,
-      "current_drawdown_pct": -38.3345,
+      "close": 732.2,
+      "change_pct": 0.0656,
+      "current_drawdown_pct": -40.2861,
       "mdd_252_pct": -48.1765,
-      "sma30": 697.9383,
-      "ratio30": 108.3377,
-      "dev30": 8.3377,
-      "ratio30_percentile_3y": 96.6931,
-      "sma50": 754.3438,
-      "ratio50": 100.2368,
-      "dev50": 0.2368,
-      "ratio50_percentile_3y": 47.0899,
-      "sma60": 765.3945,
-      "ratio60": 98.7896,
-      "dev60": -1.2104,
-      "ratio60_percentile_3y": 39.9471,
-      "sma100": 777.7372,
-      "ratio100": 97.2218,
-      "dev100": -2.7782,
-      "ratio100_percentile_3y": 37.3016,
-      "sma120": 802.7069,
-      "ratio120": 94.1975,
-      "dev120": -5.8025,
-      "ratio120_percentile_3y": 30.1587,
-      "sma200": 932.2508,
-      "ratio200": 81.108,
-      "dev200": -18.892,
-      "ratio200_percentile_3y": 7.672,
-      "rebound_3d": true,
+      "sma30": 698.204,
+      "ratio30": 104.8691,
+      "dev30": 4.8691,
+      "ratio30_percentile_3y": 87.6984,
+      "sma50": 755.7636,
+      "ratio50": 96.8821,
+      "dev50": -3.1179,
+      "ratio50_percentile_3y": 27.5132,
+      "sma60": 766.3507,
+      "ratio60": 95.5437,
+      "dev60": -4.4563,
+      "ratio60_percentile_3y": 24.3386,
+      "sma100": 778.0259,
+      "ratio100": 94.11,
+      "dev100": -5.89,
+      "ratio100_percentile_3y": 28.7037,
+      "sma120": 804.3361,
+      "ratio120": 91.0316,
+      "dev120": -8.9684,
+      "ratio120_percentile_3y": 23.0159,
+      "sma200": 933.874,
+      "ratio200": 78.4046,
+      "dev200": -21.5954,
+      "ratio200_percentile_3y": 5.6878,
+      "rebound_3d": false,
       "history": [
+        {
+          "date": "2024-10-16",
+          "close": 765.79,
+          "sma30": 753.585,
+          "sma50": 760.2746,
+          "sma60": 769.552,
+          "sma100": 801.8194,
+          "sma120": 811.3985,
+          "sma200": 831.9582,
+          "ratio30": 101.6196,
+          "ratio50": 100.7254,
+          "ratio60": 99.5111,
+          "ratio100": 95.5065,
+          "ratio120": 94.379,
+          "ratio200": 92.0467,
+          "drawdown": -16.4067,
+          "rsi14": 50.8992,
+          "macd": 4.0971,
+          "macd_signal": 2.5411,
+          "macd_hist": 1.556,
+          "sigma20": 0.2918
+        },
         {
           "date": "2024-10-17",
           "close": 765.06,
@@ -22976,98 +22998,98 @@
           "macd_signal": -22.2433,
           "macd_hist": 13.7445,
           "sigma20": 1.7198
-        },
-        {
-          "date": "2026-12-03",
-          "close": 756.13,
-          "sma30": 697.9383,
-          "sma50": 754.3438,
-          "sma60": 765.3945,
-          "sma100": 777.7372,
-          "sma120": 802.7069,
-          "sma200": 932.2508,
-          "ratio30": 108.3377,
-          "ratio50": 100.2368,
-          "ratio60": 98.7896,
-          "ratio100": 97.2218,
-          "ratio120": 94.1975,
-          "ratio200": 81.108,
-          "drawdown": -38.3345,
-          "rsi14": 58.7989,
-          "macd": -3.1271,
-          "macd_signal": -18.42,
-          "macd_hist": 15.2929,
-          "sigma20": 2.0712
         }
       ],
       "disparity_interpretation": {
-        "zone": "중립·추세선 부근",
-        "headline": "현재 구간: 중립·추세선 부근",
-        "summary": "50일 이격도 100.2(+0.2%), 120일 이격도 94.2(-5.8%). 120일선 아래로 중기 추세도 훼손.",
+        "zone": "조정 국면",
+        "headline": "현재 구간: 조정 국면",
+        "summary": "50일 이격도 96.9(-3.1%), 120일 이격도 91.0(-9.0%). 120일선 아래로 중기 추세도 훼손.",
         "action": "추세와 시장 폭이 같은 방향인지 확인하는 중립 구간입니다."
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 58.7989,
-        "macd": -3.1271,
-        "macd_signal": -18.42,
-        "macd_hist": 15.2929,
-        "sigma20": 2.0712,
-        "score": 4,
-        "state": "기술 반등 확인",
+        "rsi14": 54.982,
+        "macd": -8.4988,
+        "macd_signal": -22.2433,
+        "macd_hist": 13.7445,
+        "sigma20": 1.7198,
+        "score": 3,
+        "state": "초기 반등 진행",
         "checks": {
           "price_up": true,
           "rsi_turn": true,
           "macd_hist_turn": true,
-          "sigma_turn": true
+          "sigma_turn": false
         },
         "note": "일봉 종가 기준. 4개 조건 중 가격·RSI·MACD 히스토그램·Sigma의 동시 개선을 확인"
       },
       "signal": "과매도 접근",
       "score": 3,
       "freshness": {
-        "date": "2026-12-03",
+        "date": "2026-12-02",
         "expected_close_date": "2026-12-03",
-        "business_days_late": 0,
-        "stale": false,
+        "business_days_late": 1,
+        "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSDAQ&page=1"
       }
     },
     "SAMSUNG": {
       "name": "삼성전자",
       "type": "stock",
-      "date": "2026-12-03",
+      "date": "2026-12-02",
       "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=005930&page=1",
-      "close": 201000.0,
-      "change_pct": 2.8133,
-      "current_drawdown_pct": -44.5517,
+      "close": 195500.0,
+      "change_pct": 1.1905,
+      "current_drawdown_pct": -46.069,
       "mdd_252_pct": -52.9103,
-      "sma30": 201540.0,
-      "ratio30": 99.7321,
-      "dev30": -0.2679,
-      "ratio30_percentile_3y": 42.0635,
-      "sma50": 221104.0,
-      "ratio50": 90.9074,
-      "dev50": -9.0926,
-      "ratio50_percentile_3y": 14.2857,
-      "sma60": 227620.0,
-      "ratio60": 88.3051,
-      "dev60": -11.6949,
-      "ratio60_percentile_3y": 12.6984,
-      "sma100": 238057.0,
-      "ratio100": 84.4336,
-      "dev100": -15.5664,
-      "ratio100_percentile_3y": 13.3598,
-      "sma120": 252755.8333,
-      "ratio120": 79.5234,
-      "dev120": -20.4766,
-      "ratio120_percentile_3y": 9.3915,
-      "sma200": 242730.25,
-      "ratio200": 82.808,
-      "dev200": -17.192,
-      "ratio200_percentile_3y": 15.4762,
+      "sma30": 201990.0,
+      "ratio30": 96.787,
+      "dev30": -3.213,
+      "ratio30_percentile_3y": 21.2963,
+      "sma50": 222304.0,
+      "ratio50": 87.9426,
+      "dev50": -12.0574,
+      "ratio50_percentile_3y": 11.7725,
+      "sma60": 228528.3333,
+      "ratio60": 85.5474,
+      "dev60": -14.4526,
+      "ratio60_percentile_3y": 9.6561,
+      "sma100": 238822.0,
+      "ratio100": 81.8601,
+      "dev100": -18.1399,
+      "ratio100_percentile_3y": 10.9788,
+      "sma120": 253601.6667,
+      "ratio120": 77.0894,
+      "dev120": -22.9106,
+      "ratio120_percentile_3y": 4.3651,
+      "sma200": 242518.25,
+      "ratio200": 80.6125,
+      "dev200": -19.3875,
+      "ratio200_percentile_3y": 12.6984,
       "rebound_3d": true,
       "history": [
+        {
+          "date": "2024-10-15",
+          "close": 61000.0,
+          "sma30": 65693.3333,
+          "sma50": 70458.0,
+          "sma60": 72758.3333,
+          "sma100": 75590.0,
+          "sma120": 76037.5,
+          "sma200": 75976.5,
+          "ratio30": 92.8557,
+          "ratio50": 86.5764,
+          "ratio60": 83.8392,
+          "ratio100": 80.6985,
+          "ratio120": 80.2236,
+          "ratio200": 80.288,
+          "drawdown": -30.5239,
+          "rsi14": 36.2088,
+          "macd": -3169.8697,
+          "macd_signal": -3414.4453,
+          "macd_hist": 244.5756,
+          "sigma20": -0.6422
+        },
         {
           "date": "2024-10-16",
           "close": 59500.0,
@@ -34485,43 +34507,21 @@
           "macd_signal": -11756.9763,
           "macd_hist": 2249.841,
           "sigma20": 0.3842
-        },
-        {
-          "date": "2026-12-03",
-          "close": 201000.0,
-          "sma30": 201540.0,
-          "sma50": 221104.0,
-          "sma60": 227620.0,
-          "sma100": 238057.0,
-          "sma120": 252755.8333,
-          "sma200": 242730.25,
-          "ratio30": 99.7321,
-          "ratio50": 90.9074,
-          "ratio60": 88.3051,
-          "ratio100": 84.4336,
-          "ratio120": 79.5234,
-          "ratio200": 82.808,
-          "drawdown": -44.5517,
-          "rsi14": 50.6633,
-          "macd": -7881.1055,
-          "macd_signal": -10981.8021,
-          "macd_hist": 3100.6966,
-          "sigma20": 0.9117
         }
       ],
       "disparity_interpretation": {
-        "zone": "전술적 눌림 관찰",
-        "headline": "기술적 구간: 전술적 눌림 관찰 · 트레이딩 판정: 반등 확인",
-        "summary": "30일 이격도 99.7(-0.3%), 50일 90.9(-9.1%), 120일 79.5(-20.5%). 252일 고점 대비 -44.6%",
-        "action": "눌림 후 반전 조건에 근접했습니다. 5·20일선 회복과 SOX 상대강도 개선 시 1차 분할매수 후보입니다. 하나증권 자료의 과매도 근거는 가점으로만 사용합니다. 현재 확인 3개(3거래일 반전, SOX 대비 5일 상대강도 개선, 외국인 지분율 20일 상승). 추가 확인: KOSPI 외국인 5일 순매수, 빅테크 CAPEX·클라우드 상향. 허용 비중: 기존 판정 유지."
+        "zone": "강한 조정",
+        "headline": "기술적 구간: 강한 조정 · 트레이딩 판정: 실적 전 탐색매수",
+        "summary": "30일 이격도 96.8(-3.2%), 50일 87.9(-12.1%), 120일 77.1(-22.9%). 252일 고점 대비 -46.1%",
+        "action": "가격 반응과 수급을 함께 확인해야 하며 이격도 단독으로 매수하지 않습니다. 하나증권 자료의 과매도 근거는 가점으로만 사용합니다. 현재 확인 3개(3거래일 반전, SOX 대비 5일 상대강도 개선, 외국인 지분율 20일 상승). 추가 확인: KOSPI 외국인 5일 순매수, 빅테크 CAPEX·클라우드 상향. 허용 비중: 예정 비중의 10~15% 이내."
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 50.6633,
-        "macd": -7881.1055,
-        "macd_signal": -10981.8021,
-        "macd_hist": 3100.6966,
-        "sigma20": 0.9117,
+        "rsi14": 47.7635,
+        "macd": -9507.1352,
+        "macd_signal": -11756.9763,
+        "macd_hist": 2249.841,
+        "sigma20": 0.3842,
         "score": 4,
         "state": "기술 반등 확인",
         "checks": {
@@ -34532,9 +34532,9 @@
         },
         "note": "일봉 종가 기준. 4개 조건 중 가격·RSI·MACD 히스토그램·Sigma의 동시 개선을 확인"
       },
-      "signal": "반등 확인",
+      "signal": "실적 전 탐색매수",
       "score": 4,
-      "trade_judgement": "반등 확인",
+      "trade_judgement": "실적 전 탐색매수",
       "event_gate": {
         "confirmation_count": 3,
         "confirmations": {
@@ -34545,54 +34545,76 @@
           "빅테크 CAPEX·클라우드 상향": false
         },
         "fatal_risk": false,
-        "oversold_support_only": false,
-        "allowed_sizing": "기존 판정 유지",
+        "oversold_support_only": true,
+        "allowed_sizing": "예정 비중의 10~15% 이내",
         "source": "하나증권 반도체 급락 과도 가능성 자료에 대한 사용자 제공 분석",
         "rule": "MDD·DRAM 가격·ETF 유입은 과매도 가점일 뿐 단독 등급 상향 조건이 아니다."
       },
       "freshness": {
-        "date": "2026-12-03",
+        "date": "2026-12-02",
         "expected_close_date": "2026-12-03",
-        "business_days_late": 0,
-        "stale": false,
+        "business_days_late": 1,
+        "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=005930&page=1"
       }
     },
     "SKHYNIX": {
       "name": "SK하이닉스",
       "type": "stock",
-      "date": "2026-12-03",
+      "date": "2026-12-02",
       "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=000660&page=1",
-      "close": 1337000.0,
-      "change_pct": 3.5631,
-      "current_drawdown_pct": -54.1966,
+      "close": 1291000.0,
+      "change_pct": 2.4603,
+      "current_drawdown_pct": -55.7725,
       "mdd_252_pct": -64.7139,
-      "sma30": 1243333.3333,
-      "ratio30": 107.5335,
-      "dev30": 7.5335,
-      "ratio30_percentile_3y": 62.4339,
-      "sma50": 1380960.0,
-      "ratio50": 96.8167,
-      "dev50": -3.1833,
-      "ratio50_percentile_3y": 23.9418,
-      "sma60": 1448216.6667,
-      "ratio60": 92.3204,
-      "dev60": -7.6796,
-      "ratio60_percentile_3y": 17.1958,
-      "sma100": 1543980.0,
-      "ratio100": 86.5944,
-      "dev100": -13.4056,
-      "ratio100_percentile_3y": 9.2593,
-      "sma120": 1700366.6667,
-      "ratio120": 78.6301,
-      "dev120": -21.3699,
-      "ratio120_percentile_3y": 4.6296,
-      "sma200": 1543155.0,
-      "ratio200": 86.6407,
-      "dev200": -13.3593,
-      "ratio200_percentile_3y": 3.836,
+      "sma30": 1239533.3333,
+      "ratio30": 104.1521,
+      "dev30": 4.1521,
+      "ratio30_percentile_3y": 50.3968,
+      "sma50": 1391360.0,
+      "ratio50": 92.7869,
+      "dev50": -7.2131,
+      "ratio50_percentile_3y": 17.9894,
+      "sma60": 1453383.3333,
+      "ratio60": 88.8272,
+      "dev60": -11.1728,
+      "ratio60_percentile_3y": 13.3598,
+      "sma100": 1551370.0,
+      "ratio100": 83.2168,
+      "dev100": -16.7832,
+      "ratio100_percentile_3y": 7.2751,
+      "sma120": 1706291.6667,
+      "ratio120": 75.6612,
+      "dev120": -24.3388,
+      "ratio120_percentile_3y": 4.1005,
+      "sma200": 1540665.0,
+      "ratio200": 83.795,
+      "dev200": -16.205,
+      "ratio200_percentile_3y": 2.6455,
       "rebound_3d": true,
       "history": [
+        {
+          "date": "2024-10-15",
+          "close": 192900.0,
+          "sma30": 170320.0,
+          "sma50": 175338.0,
+          "sma60": 181211.6667,
+          "sma100": 195746.0,
+          "sma120": 192755.8333,
+          "sma200": 177119.0,
+          "ratio30": 113.2574,
+          "ratio50": 110.0161,
+          "ratio60": 106.4501,
+          "ratio100": 98.5461,
+          "ratio120": 100.0748,
+          "ratio200": 108.9098,
+          "drawdown": -19.9585,
+          "rsi14": 60.9379,
+          "macd": 3754.9718,
+          "macd_signal": 634.7114,
+          "macd_hist": 3120.2604,
+          "sigma20": 1.7336
+        },
         {
           "date": "2024-10-16",
           "close": 188700.0,
@@ -46010,43 +46032,21 @@
           "macd_signal": -77605.7568,
           "macd_hist": 29624.2562,
           "sigma20": 1.5993
-        },
-        {
-          "date": "2026-12-03",
-          "close": 1337000.0,
-          "sma30": 1243333.3333,
-          "sma50": 1380960.0,
-          "sma60": 1448216.6667,
-          "sma100": 1543980.0,
-          "sma120": 1700366.6667,
-          "sma200": 1543155.0,
-          "ratio30": 107.5335,
-          "ratio50": 96.8167,
-          "ratio60": 92.3204,
-          "ratio100": 86.5944,
-          "ratio120": 78.6301,
-          "ratio200": 86.6407,
-          "drawdown": -54.1966,
-          "rsi14": 56.0369,
-          "macd": -32363.4763,
-          "macd_signal": -68557.3007,
-          "macd_hist": 36193.8244,
-          "sigma20": 1.997
         }
       ],
       "disparity_interpretation": {
         "zone": "상승 추세",
         "headline": "기술적 구간: 상승 추세 · 트레이딩 판정: 과매도 접근",
-        "summary": "30일 이격도 107.5(+7.5%), 50일 96.8(-3.2%), 120일 78.6(-21.4%). 252일 고점 대비 -54.2%",
+        "summary": "30일 이격도 104.2(+4.2%), 50일 92.8(-7.2%), 120일 75.7(-24.3%). 252일 고점 대비 -55.8%",
         "action": "가격 반응과 수급을 함께 확인해야 하며 이격도 단독으로 매수하지 않습니다. 하나증권 자료의 과매도 근거는 가점으로만 사용합니다. 현재 확인 2개(3거래일 반전, SOX 대비 5일 상대강도 개선). 추가 확인: KOSPI 외국인 5일 순매수, 외국인 지분율 20일 상승, 빅테크 CAPEX·클라우드 상향. 허용 비중: 기존 판정 유지."
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 56.0369,
-        "macd": -32363.4763,
-        "macd_signal": -68557.3007,
-        "macd_hist": 36193.8244,
-        "sigma20": 1.997,
+        "rsi14": 53.4086,
+        "macd": -47981.5006,
+        "macd_signal": -77605.7568,
+        "macd_hist": 29624.2562,
+        "sigma20": 1.5993,
         "score": 4,
         "state": "기술 반등 확인",
         "checks": {
@@ -46076,70 +46076,48 @@
         "rule": "MDD·DRAM 가격·ETF 유입은 과매도 가점일 뿐 단독 등급 상향 조건이 아니다."
       },
       "freshness": {
-        "date": "2026-12-03",
+        "date": "2026-12-02",
         "expected_close_date": "2026-12-03",
-        "business_days_late": 0,
-        "stale": false,
+        "business_days_late": 1,
+        "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=000660&page=1"
       }
     },
     "SOX": {
       "name": "SOX",
       "type": "global_index",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "Yahoo Finance chart API",
-      "close": 9626.7998,
-      "change_pct": -2.5942,
-      "current_drawdown_pct": -34.2194,
+      "close": 9963.9277,
+      "change_pct": 3.502,
+      "current_drawdown_pct": -31.9158,
       "mdd_252_pct": -42.5436,
-      "sma30": 10079.5854,
-      "ratio30": 95.5079,
-      "dev30": -4.4921,
-      "ratio30_percentile_3y": 16.9312,
-      "sma50": 10997.469,
-      "ratio50": 87.5365,
-      "dev50": -12.4635,
-      "ratio50_percentile_3y": 5.0265,
-      "sma60": 11124.0009,
-      "ratio60": 86.5408,
-      "dev60": -13.4592,
-      "ratio60_percentile_3y": 4.2328,
-      "sma100": 11407.6104,
-      "ratio100": 84.3893,
-      "dev100": -15.6107,
-      "ratio100_percentile_3y": 3.7037,
-      "sma120": 11733.7647,
-      "ratio120": 82.0436,
-      "dev120": -17.9564,
-      "ratio120_percentile_3y": 3.1746,
-      "sma200": 10963.0283,
-      "ratio200": 87.8115,
-      "dev200": -12.1885,
-      "ratio200_percentile_3y": 5.291,
+      "sma30": 10028.1976,
+      "ratio30": 99.3591,
+      "dev30": -0.6409,
+      "ratio30_percentile_3y": 31.4815,
+      "sma50": 10946.062,
+      "ratio50": 91.0275,
+      "dev50": -8.9725,
+      "ratio50_percentile_3y": 9.5238,
+      "sma60": 11091.211,
+      "ratio60": 89.8362,
+      "dev60": -10.1638,
+      "ratio60_percentile_3y": 7.8042,
+      "sma100": 11380.6304,
+      "ratio100": 87.5516,
+      "dev100": -12.4484,
+      "ratio100_percentile_3y": 5.6878,
+      "sma120": 11705.3685,
+      "ratio120": 85.1227,
+      "dev120": -14.8773,
+      "ratio120_percentile_3y": 4.3651,
+      "sma200": 10971.7762,
+      "ratio200": 90.8142,
+      "dev200": -9.1858,
+      "ratio200_percentile_3y": 7.5397,
       "rebound_3d": true,
       "history": [
-        {
-          "date": "2024-11-05",
-          "close": 5057.8301,
-          "sma30": 5181.1987,
-          "sma50": 5071.9878,
-          "sma60": 5082.7063,
-          "sma100": 5177.4605,
-          "sma120": 5185.6257,
-          "sma200": 4985.2968,
-          "ratio30": 97.6189,
-          "ratio50": 99.7209,
-          "ratio60": 99.5106,
-          "ratio100": 97.6894,
-          "ratio120": 97.5356,
-          "ratio200": 101.4549,
-          "drawdown": -14.34,
-          "rsi14": 46.3755,
-          "macd": -23.062,
-          "macd_signal": 8.3695,
-          "macd_hist": -31.4316,
-          "sigma20": -1.0355
-        },
         {
           "date": "2024-11-06",
           "close": 5215.5698,
@@ -57557,35 +57535,57 @@
           "macd_signal": -520.7714,
           "macd_hist": 95.1619,
           "sigma20": 0.0493
+        },
+        {
+          "date": "2026-12-03",
+          "close": 9963.9277,
+          "sma30": 10028.1976,
+          "sma50": 10946.062,
+          "sma60": 11091.211,
+          "sma100": 11380.6304,
+          "sma120": 11705.3685,
+          "sma200": 10971.7762,
+          "ratio30": 99.3591,
+          "ratio50": 91.0275,
+          "ratio60": 89.8362,
+          "ratio100": 87.5516,
+          "ratio120": 85.1227,
+          "ratio200": 90.8142,
+          "drawdown": -31.9158,
+          "rsi14": 49.9777,
+          "macd": -357.8478,
+          "macd_signal": -488.1867,
+          "macd_hist": 130.3389,
+          "sigma20": 0.6983
         }
       ],
       "disparity_interpretation": {
         "zone": "심각한 약세장·꼬리위험",
         "headline": "현재 구간: 심각한 약세장·꼬리위험",
-        "summary": "고점 대비 -34.2%, 50일 이격도 87.5, 100일 84.4, 200일 87.8.",
+        "summary": "고점 대비 -31.9%, 50일 이격도 91.0, 100일 87.6, 200일 90.8.",
         "action": "-20%는 역사적 반등 후보지만 -30% 전이 사례도 있어 이벤트 스터디와 포지셔닝을 함께 봅니다."
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 46.7004,
-        "macd": -425.6095,
-        "macd_signal": -520.7714,
-        "macd_hist": 95.1619,
-        "sigma20": 0.0493,
-        "score": 1,
-        "state": "하락 추세·확인 필요",
+        "rsi14": 49.9777,
+        "macd": -357.8478,
+        "macd_signal": -488.1867,
+        "macd_hist": 130.3389,
+        "sigma20": 0.6983,
+        "score": 4,
+        "state": "기술 반등 확인",
         "checks": {
-          "price_up": false,
-          "rsi_turn": false,
+          "price_up": true,
+          "rsi_turn": true,
           "macd_hist_turn": true,
-          "sigma_turn": false
+          "sigma_turn": true
         },
         "note": "일봉 종가 기준. 4개 조건 중 가격·RSI·MACD 히스토그램·Sigma의 동시 개선을 확인"
       },
       "signal": "반등 확인",
       "score": 4,
       "freshness": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "expected_close_date": "2026-12-02",
         "business_days_late": 0,
         "stale": false,
@@ -57595,60 +57595,38 @@
     "NDX": {
       "name": "나스닥100",
       "type": "global_index",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "Yahoo Finance chart API",
-      "close": 27367.5605,
-      "change_pct": -0.5675,
-      "current_drawdown_pct": -12.3522,
+      "close": 27606.4453,
+      "change_pct": 0.8729,
+      "current_drawdown_pct": -11.5871,
       "mdd_252_pct": -19.8418,
-      "sma30": 27776.6096,
-      "ratio30": 98.5274,
-      "dev30": -1.4726,
-      "ratio30_percentile_3y": 20.7672,
-      "sma50": 28831.7486,
-      "ratio50": 94.9216,
-      "dev50": -5.0784,
-      "ratio50_percentile_3y": 7.9365,
-      "sma60": 28946.6148,
-      "ratio60": 94.5449,
-      "dev60": -5.4551,
-      "ratio60_percentile_3y": 7.0106,
-      "sma100": 29025.1196,
-      "ratio100": 94.2892,
-      "dev100": -5.7108,
-      "ratio100_percentile_3y": 6.0847,
-      "sma120": 29136.1606,
-      "ratio120": 93.9299,
-      "dev120": -6.0701,
-      "ratio120_percentile_3y": 5.291,
-      "sma200": 28137.7783,
-      "ratio200": 97.2627,
-      "dev200": -2.7373,
-      "ratio200_percentile_3y": 6.2169,
+      "sma30": 27702.7405,
+      "ratio30": 99.6524,
+      "dev30": -0.3476,
+      "ratio30_percentile_3y": 29.3651,
+      "sma50": 28774.4717,
+      "ratio50": 95.9408,
+      "dev50": -4.0592,
+      "ratio50_percentile_3y": 10.4497,
+      "sma60": 28916.3631,
+      "ratio60": 95.47,
+      "dev60": -4.53,
+      "ratio60_percentile_3y": 8.8624,
+      "sma100": 29005.3212,
+      "ratio100": 95.1772,
+      "dev100": -4.8228,
+      "ratio100_percentile_3y": 7.8042,
+      "sma120": 29119.2481,
+      "ratio120": 94.8048,
+      "dev120": -5.1952,
+      "ratio120_percentile_3y": 6.8783,
+      "sma200": 28151.3162,
+      "ratio200": 98.0645,
+      "dev200": -1.9355,
+      "ratio200_percentile_3y": 7.2751,
       "rebound_3d": true,
       "history": [
-        {
-          "date": "2024-11-05",
-          "close": 20227.4609,
-          "sma30": 20144.9343,
-          "sma50": 19814.1078,
-          "sma60": 19762.8911,
-          "sma100": 19657.4483,
-          "sma120": 19522.4617,
-          "sma200": 18861.4699,
-          "ratio30": 100.4097,
-          "ratio50": 102.0862,
-          "ratio60": 102.3507,
-          "ratio100": 102.8997,
-          "ratio120": 103.6112,
-          "ratio200": 107.2422,
-          "drawdown": -2.1664,
-          "rsi14": 53.0434,
-          "macd": 73.0227,
-          "macd_signal": 126.6212,
-          "macd_hist": -53.5984,
-          "sigma20": -0.1025
-        },
         {
           "date": "2024-11-06",
           "close": 20781.3301,
@@ -69066,36 +69044,58 @@
           "macd_signal": -665.419,
           "macd_hist": 147.4438,
           "sigma20": 0.2695
+        },
+        {
+          "date": "2026-12-03",
+          "close": 27606.4453,
+          "sma30": 27702.7405,
+          "sma50": 28774.4717,
+          "sma60": 28916.3631,
+          "sma100": 29005.3212,
+          "sma120": 29119.2481,
+          "sma200": 28151.3162,
+          "ratio30": 99.6524,
+          "ratio50": 95.9408,
+          "ratio60": 95.47,
+          "ratio100": 95.1772,
+          "ratio120": 94.8048,
+          "ratio200": 98.0645,
+          "drawdown": -11.5871,
+          "rsi14": 50.2244,
+          "macd": -432.8497,
+          "macd_signal": -618.9051,
+          "macd_hist": 186.0554,
+          "sigma20": 0.6421
         }
       ],
       "disparity_interpretation": {
-        "zone": "강한 위험회피",
-        "headline": "현재 구간: 강한 위험회피",
-        "summary": "나스닥100 100일 이격도 94.3(-5.7%).",
+        "zone": "100일선 하회 조정",
+        "headline": "현재 구간: 100일선 하회 조정",
+        "summary": "나스닥100 100일 이격도 95.2(-4.8%).",
         "action": "100일선 아래면 한국 반도체 반등의 신뢰도를 낮춥니다."
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 48.432,
-        "macd": -517.9752,
-        "macd_signal": -665.419,
-        "macd_hist": 147.4438,
-        "sigma20": 0.2695,
-        "score": 1,
-        "state": "하락 추세·확인 필요",
+        "rsi14": 50.2244,
+        "macd": -432.8497,
+        "macd_signal": -618.9051,
+        "macd_hist": 186.0554,
+        "sigma20": 0.6421,
+        "score": 4,
+        "state": "기술 반등 확인",
         "checks": {
-          "price_up": false,
-          "rsi_turn": false,
+          "price_up": true,
+          "rsi_turn": true,
           "macd_hist_turn": true,
-          "sigma_turn": false
+          "sigma_turn": true
         },
         "note": "일봉 종가 기준. 4개 조건 중 가격·RSI·MACD 히스토그램·Sigma의 동시 개선을 확인"
       },
       "signal": "과매도 접근",
       "score": 3,
-      "interpretation": "나스닥100이 100일선을 크게 하회: 글로벌 성장주 위험회피",
+      "interpretation": "나스닥100이 100일선 아래: 반도체 반등 신뢰도 제한",
       "freshness": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "expected_close_date": "2026-12-02",
         "business_days_late": 0,
         "stale": false,
@@ -69107,34 +69107,34 @@
       "type": "macro",
       "date": "2026-12-03",
       "source": "Yahoo Finance chart API",
-      "close": 1321.65,
-      "change_pct": -0.4392,
-      "current_drawdown_pct": -14.978,
-      "mdd_252_pct": -14.978,
-      "sma30": 1336.3987,
-      "ratio30": 98.8964,
-      "dev30": -1.1036,
-      "ratio30_percentile_3y": 21.5608,
-      "sma50": 1339.1596,
-      "ratio50": 98.6925,
-      "dev50": -1.3075,
-      "ratio50_percentile_3y": 23.2804,
-      "sma60": 1343.125,
-      "ratio60": 98.4011,
-      "dev60": -1.5989,
-      "ratio60_percentile_3y": 21.8254,
-      "sma100": 1370.3496,
-      "ratio100": 96.4462,
-      "dev100": -3.5538,
-      "ratio100_percentile_3y": 15.6085,
-      "sma120": 1396.2171,
-      "ratio120": 94.6594,
-      "dev120": -5.3406,
-      "ratio120_percentile_3y": 9.3915,
-      "sma200": 1434.2733,
-      "ratio200": 92.1477,
-      "dev200": -7.8523,
-      "ratio200_percentile_3y": 3.1746,
+      "close": 1319.61,
+      "change_pct": -0.5929,
+      "current_drawdown_pct": -15.1092,
+      "mdd_252_pct": -15.1092,
+      "sma30": 1336.3307,
+      "ratio30": 98.7488,
+      "dev30": -1.2512,
+      "ratio30_percentile_3y": 19.5767,
+      "sma50": 1339.1188,
+      "ratio50": 98.5432,
+      "dev50": -1.4568,
+      "ratio50_percentile_3y": 21.9577,
+      "sma60": 1343.091,
+      "ratio60": 98.2517,
+      "dev60": -1.7483,
+      "ratio60_percentile_3y": 21.0317,
+      "sma100": 1370.3292,
+      "ratio100": 96.2988,
+      "dev100": -3.7012,
+      "ratio100_percentile_3y": 14.6825,
+      "sma120": 1396.2001,
+      "ratio120": 94.5144,
+      "dev120": -5.4856,
+      "ratio120_percentile_3y": 8.9947,
+      "sma200": 1434.2631,
+      "ratio200": 92.0061,
+      "dev200": -7.9939,
+      "ratio200_percentile_3y": 2.6455,
       "rebound_3d": false,
       "history": [
         {
@@ -80557,25 +80557,25 @@
         },
         {
           "date": "2026-12-03",
-          "close": 1321.65,
-          "sma30": 1336.3987,
-          "sma50": 1339.1596,
-          "sma60": 1343.125,
-          "sma100": 1370.3496,
-          "sma120": 1396.2171,
-          "sma200": 1434.2733,
-          "ratio30": 98.8964,
-          "ratio50": 98.6925,
-          "ratio60": 98.4011,
-          "ratio100": 96.4462,
-          "ratio120": 94.6594,
-          "ratio200": 92.1477,
-          "drawdown": -14.978,
-          "rsi14": 38.9724,
-          "macd": -3.4175,
-          "macd_signal": -1.9421,
-          "macd_hist": -1.4754,
-          "sigma20": -1.6913
+          "close": 1319.61,
+          "sma30": 1336.3307,
+          "sma50": 1339.1188,
+          "sma60": 1343.091,
+          "sma100": 1370.3292,
+          "sma120": 1396.2001,
+          "sma200": 1434.2631,
+          "ratio30": 98.7488,
+          "ratio50": 98.5432,
+          "ratio60": 98.2517,
+          "ratio100": 96.2988,
+          "ratio120": 94.5144,
+          "ratio200": 92.0061,
+          "drawdown": -15.1092,
+          "rsi14": 37.9205,
+          "macd": -3.5803,
+          "macd_signal": -1.9746,
+          "macd_hist": -1.6056,
+          "sigma20": -1.8565
         }
       ],
       "disparity_interpretation": {
@@ -80586,11 +80586,11 @@
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 38.9724,
-        "macd": -3.4175,
-        "macd_signal": -1.9421,
-        "macd_hist": -1.4754,
-        "sigma20": -1.6913,
+        "rsi14": 37.9205,
+        "macd": -3.5803,
+        "macd_signal": -1.9746,
+        "macd_hist": -1.6056,
+        "sigma20": -1.8565,
         "score": 0,
         "state": "하락 추세·확인 필요",
         "checks": {
@@ -80614,60 +80614,38 @@
     "SPX": {
       "name": "S&P500",
       "type": "benchmark",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "Yahoo Finance chart API",
-      "close": 7401.2598,
-      "change_pct": -0.0397,
-      "current_drawdown_pct": -5.3418,
+      "close": 7401.54,
+      "change_pct": 0.0038,
+      "current_drawdown_pct": -5.3382,
       "mdd_252_pct": -11.6197,
-      "sma30": 7469.921,
-      "ratio30": 99.0808,
-      "dev30": -0.9192,
-      "ratio30_percentile_3y": 19.5767,
-      "sma50": 7575.1284,
-      "ratio50": 97.7047,
-      "dev50": -2.2953,
-      "ratio50_percentile_3y": 10.1852,
-      "sma60": 7586.943,
-      "ratio60": 97.5526,
-      "dev60": -2.4474,
-      "ratio60_percentile_3y": 9.7884,
-      "sma100": 7600.569,
-      "ratio100": 97.3777,
-      "dev100": -2.6223,
-      "ratio100_percentile_3y": 9.3915,
-      "sma120": 7578.7273,
-      "ratio120": 97.6583,
-      "dev120": -2.3417,
-      "ratio120_percentile_3y": 9.6561,
-      "sma200": 7362.4612,
-      "ratio200": 100.527,
-      "dev200": 0.527,
-      "ratio200_percentile_3y": 9.5238,
-      "rebound_3d": true,
+      "sma30": 7458.0667,
+      "ratio30": 99.2421,
+      "dev30": -0.7579,
+      "ratio30_percentile_3y": 21.0317,
+      "sma50": 7569.0386,
+      "ratio50": 97.7871,
+      "dev50": -2.2129,
+      "ratio50_percentile_3y": 10.4497,
+      "sma60": 7583.0293,
+      "ratio60": 97.6066,
+      "dev60": -2.3934,
+      "ratio60_percentile_3y": 9.9206,
+      "sma100": 7599.1485,
+      "ratio100": 97.3996,
+      "dev100": -2.6004,
+      "ratio100_percentile_3y": 9.5238,
+      "sma120": 7578.478,
+      "ratio120": 97.6653,
+      "dev120": -2.3347,
+      "ratio120_percentile_3y": 9.7884,
+      "sma200": 7365.0623,
+      "ratio200": 100.4953,
+      "dev200": 0.4953,
+      "ratio200_percentile_3y": 9.3915,
+      "rebound_3d": false,
       "history": [
-        {
-          "date": "2024-11-05",
-          "close": 5782.7598,
-          "sma30": 5780.5293,
-          "sma50": 5706.623,
-          "sma60": 5682.7761,
-          "sma100": 5598.977,
-          "sma120": 5552.6063,
-          "sma200": 5368.173,
-          "ratio30": 100.0386,
-          "ratio50": 101.3342,
-          "ratio60": 101.7594,
-          "ratio100": 103.2824,
-          "ratio120": 104.145,
-          "ratio200": 107.7231,
-          "drawdown": -1.3967,
-          "rsi14": 52.146,
-          "macd": 10.7287,
-          "macd_signal": 28.1594,
-          "macd_hist": -17.4307,
-          "sigma20": -0.5269
-        },
         {
           "date": "2024-11-06",
           "close": 5929.04,
@@ -92085,6 +92063,28 @@
           "macd_signal": -99.5043,
           "macd_hist": 19.4004,
           "sigma20": 0.1461
+        },
+        {
+          "date": "2026-12-03",
+          "close": 7401.54,
+          "sma30": 7458.0667,
+          "sma50": 7569.0386,
+          "sma60": 7583.0293,
+          "sma100": 7599.1485,
+          "sma120": 7578.478,
+          "sma200": 7365.0623,
+          "ratio30": 99.2421,
+          "ratio50": 97.7871,
+          "ratio60": 97.6066,
+          "ratio100": 97.3996,
+          "ratio120": 97.6653,
+          "ratio200": 100.4953,
+          "drawdown": -5.3382,
+          "rsi14": 49.2547,
+          "macd": -68.6624,
+          "macd_signal": -93.336,
+          "macd_hist": 24.6735,
+          "sigma20": 0.2476
         }
       ],
       "disparity_interpretation": {
@@ -92095,25 +92095,25 @@
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 49.2417,
-        "macd": -80.1039,
-        "macd_signal": -99.5043,
-        "macd_hist": 19.4004,
-        "sigma20": 0.1461,
-        "score": 2,
-        "state": "초기 반등 진행",
+        "rsi14": 49.2547,
+        "macd": -68.6624,
+        "macd_signal": -93.336,
+        "macd_hist": 24.6735,
+        "sigma20": 0.2476,
+        "score": 4,
+        "state": "기술 반등 확인",
         "checks": {
-          "price_up": false,
-          "rsi_turn": false,
+          "price_up": true,
+          "rsi_turn": true,
           "macd_hist_turn": true,
           "sigma_turn": true
         },
         "note": "일봉 종가 기준. 4개 조건 중 가격·RSI·MACD 히스토그램·Sigma의 동시 개선을 확인"
       },
       "signal": "추세 훼손",
-      "score": 2,
+      "score": 1,
       "freshness": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "expected_close_date": "2026-12-02",
         "business_days_late": 0,
         "stale": false,
@@ -92214,60 +92214,38 @@
     "MU": {
       "name": "Micron",
       "type": "global_stock",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "Yahoo Finance chart API",
-      "close": 719.51,
-      "change_pct": -1.6499,
-      "current_drawdown_pct": -40.7108,
+      "close": 759.27,
+      "change_pct": 5.526,
+      "current_drawdown_pct": -37.4345,
       "mdd_252_pct": -51.0111,
-      "sma30": 770.2643,
-      "ratio30": 93.4108,
-      "dev30": -6.5892,
-      "ratio30_percentile_3y": 17.7249,
-      "sma50": 868.5768,
-      "ratio50": 82.8378,
-      "dev50": -17.1622,
-      "ratio50_percentile_3y": 6.8783,
-      "sma60": 888.6813,
-      "ratio60": 80.9638,
-      "dev60": -19.0362,
-      "ratio60_percentile_3y": 6.4815,
-      "sma100": 900.1551,
-      "ratio100": 79.9318,
-      "dev100": -20.0682,
-      "ratio100_percentile_3y": 6.6138,
-      "sma120": 925.2323,
-      "ratio120": 77.7653,
-      "dev120": -22.2347,
-      "ratio120_percentile_3y": 5.5556,
-      "sma200": 782.243,
-      "ratio200": 91.9804,
-      "dev200": -8.0196,
-      "ratio200_percentile_3y": 16.9312,
+      "sma30": 765.1177,
+      "ratio30": 99.2357,
+      "dev30": -0.7643,
+      "ratio30_percentile_3y": 34.7884,
+      "sma50": 862.3246,
+      "ratio50": 88.0492,
+      "dev50": -11.9508,
+      "ratio50_percentile_3y": 12.3016,
+      "sma60": 884.2063,
+      "ratio60": 85.8702,
+      "dev60": -14.1298,
+      "ratio60_percentile_3y": 9.9206,
+      "sma100": 897.9166,
+      "ratio100": 84.5591,
+      "dev100": -15.4409,
+      "ratio100_percentile_3y": 9.3915,
+      "sma120": 923.3795,
+      "ratio120": 82.2273,
+      "dev120": -17.7727,
+      "ratio120_percentile_3y": 7.672,
+      "sma200": 783.9346,
+      "ratio200": 96.8538,
+      "dev200": -3.1462,
+      "ratio200_percentile_3y": 22.4868,
       "rebound_3d": true,
       "history": [
-        {
-          "date": "2024-11-05",
-          "close": 105.49,
-          "sma30": 104.9303,
-          "sma50": 99.1852,
-          "sma60": 100.0503,
-          "sma100": 108.3686,
-          "sma120": 112.0619,
-          "sma200": 108.5391,
-          "ratio30": 100.5334,
-          "ratio50": 106.3566,
-          "ratio60": 105.4369,
-          "ratio100": 97.3437,
-          "ratio120": 94.1355,
-          "ratio200": 97.1907,
-          "drawdown": -31.2545,
-          "rsi14": 52.7033,
-          "macd": 0.4742,
-          "macd_signal": 1.3928,
-          "macd_hist": -0.9186,
-          "sigma20": -0.1721
-        },
         {
           "date": "2024-11-06",
           "close": 111.83,
@@ -103685,35 +103663,57 @@
           "macd_signal": -60.9038,
           "macd_hist": 10.6779,
           "sigma20": 0.2128
+        },
+        {
+          "date": "2026-12-03",
+          "close": 759.27,
+          "sma30": 765.1177,
+          "sma50": 862.3246,
+          "sma60": 884.2063,
+          "sma100": 897.9166,
+          "sma120": 923.3795,
+          "sma200": 783.9346,
+          "ratio30": 99.2357,
+          "ratio50": 88.0492,
+          "ratio60": 85.8702,
+          "ratio100": 84.5591,
+          "ratio120": 82.2273,
+          "ratio200": 96.8538,
+          "drawdown": -37.4345,
+          "rsi14": 50.6548,
+          "macd": -41.5944,
+          "macd_signal": -57.0419,
+          "macd_hist": 15.4476,
+          "sigma20": 0.9459
         }
       ],
       "disparity_interpretation": {
-        "zone": "하락 추세·확인 필요",
-        "headline": "미국 메모리 선행 신호: 하락 추세·확인 필요",
-        "summary": "RSI 47.1023, MACD 히스토그램 10.6779, Sigma(20) 0.2128",
+        "zone": "기술 반등 확인",
+        "headline": "미국 메모리 선행 신호: 기술 반등 확인",
+        "summary": "RSI 50.6548, MACD 히스토그램 15.4476, Sigma(20) 0.9459",
         "action": "Micron·Sandisk의 동시 반등은 한국 메모리주의 다음 거래일 가격 반응을 확인하는 보조 신호입니다."
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 47.1023,
-        "macd": -50.2259,
-        "macd_signal": -60.9038,
-        "macd_hist": 10.6779,
-        "sigma20": 0.2128,
-        "score": 1,
-        "state": "하락 추세·확인 필요",
+        "rsi14": 50.6548,
+        "macd": -41.5944,
+        "macd_signal": -57.0419,
+        "macd_hist": 15.4476,
+        "sigma20": 0.9459,
+        "score": 4,
+        "state": "기술 반등 확인",
         "checks": {
-          "price_up": false,
-          "rsi_turn": false,
+          "price_up": true,
+          "rsi_turn": true,
           "macd_hist_turn": true,
-          "sigma_turn": false
+          "sigma_turn": true
         },
         "note": "일봉 종가 기준. 4개 조건 중 가격·RSI·MACD 히스토그램·Sigma의 동시 개선을 확인"
       },
       "signal": "반등 확인",
       "score": 4,
       "freshness": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "expected_close_date": "2026-12-02",
         "business_days_late": 0,
         "stale": false,
@@ -103723,37 +103723,37 @@
     "SNDK": {
       "name": "Sandisk",
       "type": "global_stock",
-      "date": "2026-11-19",
+      "date": "2026-12-03",
       "source": "Yahoo Finance chart API",
-      "close": 94.395,
-      "change_pct": -2.7131,
-      "current_drawdown_pct": -67.6591,
-      "mdd_252_pct": -67.6591,
-      "sma30": 142.8068,
-      "ratio30": 66.0998,
-      "dev30": -33.9002,
-      "ratio30_percentile_3y": 2.6442,
-      "sma50": 170.6861,
-      "ratio50": 55.3033,
-      "dev50": -44.6967,
-      "ratio50_percentile_3y": 0.5051,
-      "sma60": 175.8148,
-      "ratio60": 53.69,
-      "dev60": -46.31,
-      "ratio60_percentile_3y": 0.5181,
-      "sma100": 180.7086,
-      "ratio100": 52.236,
-      "dev100": -47.764,
-      "ratio100_percentile_3y": 0.578,
-      "sma120": 191.0122,
-      "ratio120": 49.4183,
-      "dev120": -50.5817,
-      "ratio120_percentile_3y": 0.3067,
-      "sma200": 160.6893,
-      "ratio200": 58.7438,
-      "dev200": -41.2562,
-      "ratio200_percentile_3y": 0.4065,
-      "rebound_3d": false,
+      "close": 101.31,
+      "change_pct": 12.4792,
+      "current_drawdown_pct": -65.2899,
+      "mdd_252_pct": -74.7803,
+      "sma30": 115.5899,
+      "ratio30": 87.6461,
+      "dev30": -12.3539,
+      "ratio30_percentile_3y": 17.8824,
+      "sma50": 148.4834,
+      "ratio50": 68.2298,
+      "dev50": -31.7702,
+      "ratio50_percentile_3y": 5.679,
+      "sma60": 158.7472,
+      "ratio60": 63.8185,
+      "dev60": -36.1815,
+      "ratio60_percentile_3y": 4.8101,
+      "sma100": 168.4075,
+      "ratio100": 60.1577,
+      "dev100": -39.8423,
+      "ratio100_percentile_3y": 5.0704,
+      "sma120": 181.1907,
+      "ratio120": 55.9135,
+      "dev120": -44.0865,
+      "ratio120_percentile_3y": 4.7761,
+      "sma200": 161.2426,
+      "ratio200": 62.8308,
+      "dev200": -37.1692,
+      "ratio200_percentile_3y": 4.7059,
+      "rebound_3d": true,
       "history": [
         {
           "date": "2025-02-13",
@@ -113544,38 +113544,236 @@
           "macd_signal": -20.271,
           "macd_hist": -0.9064,
           "sigma20": -1.2609
+        },
+        {
+          "date": "2026-11-20",
+          "close": 79.24,
+          "sma30": 138.8572,
+          "sma50": 168.1875,
+          "sma60": 174.0418,
+          "sma100": 178.9607,
+          "sma120": 189.8847,
+          "sma200": 160.7254,
+          "ratio30": 57.0658,
+          "ratio50": 47.1141,
+          "ratio60": 45.5293,
+          "ratio100": 44.2779,
+          "ratio120": 41.7306,
+          "ratio200": 49.3015,
+          "drawdown": -72.8514,
+          "rsi14": 25.3512,
+          "macd": -22.1926,
+          "macd_signal": -20.6553,
+          "macd_hist": -1.5373,
+          "sigma20": -1.6358
+        },
+        {
+          "date": "2026-11-23",
+          "close": 87.71,
+          "sma30": 135.5837,
+          "sma50": 166.0618,
+          "sma60": 172.4099,
+          "sma100": 177.6566,
+          "sma120": 188.7078,
+          "sma200": 160.7903,
+          "ratio30": 64.6907,
+          "ratio50": 52.8177,
+          "ratio60": 50.8729,
+          "ratio100": 49.3705,
+          "ratio120": 46.4793,
+          "ratio200": 54.5493,
+          "drawdown": -69.9495,
+          "rsi14": 31.0101,
+          "macd": -22.0595,
+          "macd_signal": -20.9361,
+          "macd_hist": -1.1234,
+          "sigma20": -1.195
+        },
+        {
+          "date": "2026-11-24",
+          "close": 77.95,
+          "sma30": 132.0057,
+          "sma50": 163.7935,
+          "sma60": 170.4451,
+          "sma100": 176.2556,
+          "sma120": 187.5243,
+          "sma200": 160.8154,
+          "ratio30": 59.0505,
+          "ratio50": 47.5904,
+          "ratio60": 45.7332,
+          "ratio100": 44.2256,
+          "ratio120": 41.5679,
+          "ratio200": 48.4717,
+          "drawdown": -73.2934,
+          "rsi14": 28.3438,
+          "macd": -22.4824,
+          "macd_signal": -21.2454,
+          "macd_hist": -1.237,
+          "sigma20": -1.4324
+        },
+        {
+          "date": "2026-11-25",
+          "close": 73.61,
+          "sma30": 128.6121,
+          "sma50": 161.4658,
+          "sma60": 168.4701,
+          "sma100": 174.9695,
+          "sma120": 186.5135,
+          "sma200": 160.8449,
+          "ratio30": 57.2341,
+          "ratio50": 45.5886,
+          "ratio60": 43.6932,
+          "ratio100": 42.0702,
+          "ratio120": 39.4663,
+          "ratio200": 45.7646,
+          "drawdown": -74.7803,
+          "rsi14": 27.2228,
+          "macd": -22.9037,
+          "macd_signal": -21.5771,
+          "macd_hist": -1.3266,
+          "sigma20": -1.553
+        },
+        {
+          "date": "2026-11-27",
+          "close": 85.36,
+          "sma30": 125.6456,
+          "sma50": 159.137,
+          "sma60": 166.6566,
+          "sma100": 173.6642,
+          "sma120": 185.5144,
+          "sma200": 160.8971,
+          "ratio30": 67.9371,
+          "ratio50": 53.6393,
+          "ratio60": 51.2191,
+          "ratio100": 49.1523,
+          "ratio120": 46.0126,
+          "ratio200": 53.0525,
+          "drawdown": -70.7546,
+          "rsi14": 34.7469,
+          "macd": -22.0355,
+          "macd_signal": -21.6687,
+          "macd_hist": -0.3667,
+          "sigma20": -1.0235
+        },
+        {
+          "date": "2026-11-30",
+          "close": 89.83,
+          "sma30": 123.2262,
+          "sma50": 156.4541,
+          "sma60": 164.9142,
+          "sma100": 172.2396,
+          "sma120": 184.5478,
+          "sma200": 160.9523,
+          "ratio30": 72.8985,
+          "ratio50": 57.4162,
+          "ratio60": 54.4708,
+          "ratio100": 52.1541,
+          "ratio120": 48.6757,
+          "ratio200": 55.8116,
+          "drawdown": -69.2231,
+          "rsi14": 37.3984,
+          "macd": -20.7475,
+          "macd_signal": -21.4845,
+          "macd_hist": 0.737,
+          "sigma20": -0.7291
+        },
+        {
+          "date": "2026-12-01",
+          "close": 93.87,
+          "sma30": 120.6422,
+          "sma50": 153.9149,
+          "sma60": 162.8537,
+          "sma100": 170.7834,
+          "sma120": 183.6184,
+          "sma200": 161.0301,
+          "ratio30": 77.8086,
+          "ratio50": 60.9883,
+          "ratio60": 57.6407,
+          "ratio100": 54.9644,
+          "ratio120": 51.1223,
+          "ratio200": 58.2935,
+          "drawdown": -67.839,
+          "rsi14": 39.7802,
+          "macd": -19.1797,
+          "macd_signal": -21.0235,
+          "macd_hist": 1.8438,
+          "sigma20": -0.4308
+        },
+        {
+          "date": "2026-12-02",
+          "close": 90.07,
+          "sma30": 117.9555,
+          "sma50": 150.9987,
+          "sma60": 160.734,
+          "sma100": 169.5917,
+          "sma120": 182.4091,
+          "sma200": 161.1113,
+          "ratio30": 76.3593,
+          "ratio50": 59.6495,
+          "ratio60": 56.0367,
+          "ratio100": 53.1099,
+          "ratio120": 49.378,
+          "ratio200": 55.9054,
+          "drawdown": -69.1409,
+          "rsi14": 38.304,
+          "macd": -18.036,
+          "macd_signal": -20.426,
+          "macd_hist": 2.3901,
+          "sigma20": -0.5923
+        },
+        {
+          "date": "2026-12-03",
+          "close": 101.31,
+          "sma30": 115.5899,
+          "sma50": 148.4834,
+          "sma60": 158.7472,
+          "sma100": 168.4075,
+          "sma120": 181.1907,
+          "sma200": 161.2426,
+          "ratio30": 87.6461,
+          "ratio50": 68.2298,
+          "ratio60": 63.8185,
+          "ratio100": 60.1577,
+          "ratio120": 55.9135,
+          "ratio200": 62.8308,
+          "drawdown": -65.2899,
+          "rsi14": 44.8259,
+          "macd": -16.0377,
+          "macd_signal": -19.5484,
+          "macd_hist": 3.5107,
+          "sigma20": 0.322
         }
       ],
       "disparity_interpretation": {
-        "zone": "초기 반등 진행",
-        "headline": "미국 메모리 선행 신호: 초기 반등 진행",
-        "summary": "RSI 29.3512, MACD 히스토그램 -0.9064, Sigma(20) -1.2609",
+        "zone": "기술 반등 확인",
+        "headline": "미국 메모리 선행 신호: 기술 반등 확인",
+        "summary": "RSI 44.8259, MACD 히스토그램 3.5107, Sigma(20) 0.322",
         "action": "Micron·Sandisk의 동시 반등은 한국 메모리주의 다음 거래일 가격 반응을 확인하는 보조 신호입니다."
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 29.3512,
-        "macd": -21.1773,
-        "macd_signal": -20.271,
-        "macd_hist": -0.9064,
-        "sigma20": -1.2609,
-        "score": 2,
-        "state": "초기 반등 진행",
+        "rsi14": 44.8259,
+        "macd": -16.0377,
+        "macd_signal": -19.5484,
+        "macd_hist": 3.5107,
+        "sigma20": 0.322,
+        "score": 4,
+        "state": "기술 반등 확인",
         "checks": {
-          "price_up": false,
-          "rsi_turn": false,
+          "price_up": true,
+          "rsi_turn": true,
           "macd_hist_turn": true,
           "sigma_turn": true
         },
         "note": "일봉 종가 기준. 4개 조건 중 가격·RSI·MACD 히스토그램·Sigma의 동시 개선을 확인"
       },
-      "signal": "낙하 중·확인 필요",
-      "score": 3,
+      "signal": "반등 확인",
+      "score": 4,
       "freshness": {
-        "date": "2026-11-19",
+        "date": "2026-12-03",
         "expected_close_date": "2026-12-02",
-        "business_days_late": 9,
-        "stale": true,
+        "business_days_late": 0,
+        "stale": false,
         "source": "Yahoo Finance chart API"
       }
     },
@@ -113586,8 +113784,8 @@
       "source": "Investing.com KOSPI Volatility 화면; 사용자 제공 스크린샷",
       "close": 86.91,
       "change_pct": -0.26,
-      "current_drawdown_pct": -21.2521,
-      "mdd_252_pct": -23.0474,
+      "current_drawdown_pct": -39.7963,
+      "mdd_252_pct": -74.8426,
       "sma30": null,
       "ratio30": null,
       "dev30": null,
@@ -113613,566 +113811,39 @@
       "dev200": null,
       "ratio200_percentile_3y": null,
       "rebound_3d": false,
-      "history": [
-        {
-          "date": "2026-01-12",
-          "close": 51.02,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": null,
-          "macd": 0.0,
-          "macd_signal": 0.0,
-          "macd_hist": 0.0,
-          "sigma20": null
-        },
-        {
-          "date": "2026-02-12",
-          "close": 47.83,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": null,
-          "macd": -0.2545,
-          "macd_signal": -0.0509,
-          "macd_hist": -0.2036,
-          "sigma20": null
-        },
-        {
-          "date": "2026-03-11",
-          "close": 54.08,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": null,
-          "macd": 0.0476,
-          "macd_signal": -0.0312,
-          "macd_hist": 0.0788,
-          "sigma20": null
-        },
-        {
-          "date": "2026-03-12",
-          "close": 47.03,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": null,
-          "macd": -0.2786,
-          "macd_signal": -0.0807,
-          "macd_hist": -0.1979,
-          "sigma20": null
-        },
-        {
-          "date": "2026-04-11",
-          "close": 56.04,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": null,
-          "macd": 0.1877,
-          "macd_signal": -0.027,
-          "macd_hist": 0.2147,
-          "sigma20": null
-        },
-        {
-          "date": "2026-05-11",
-          "close": 58.21,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": null,
-          "macd": 0.724,
-          "macd_signal": 0.1232,
-          "macd_hist": 0.6008,
-          "sigma20": null
-        },
-        {
-          "date": "2026-06-11",
-          "close": 65.17,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": null,
-          "macd": 1.6912,
-          "macd_signal": 0.4368,
-          "macd_hist": 1.2544,
-          "sigma20": null
-        },
-        {
-          "date": "2026-09-11",
-          "close": 63.93,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": null,
-          "macd": 2.3307,
-          "macd_signal": 0.8156,
-          "macd_hist": 1.5151,
-          "sigma20": null
-        },
-        {
-          "date": "2026-10-11",
-          "close": 58.19,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": null,
-          "macd": 2.3473,
-          "macd_signal": 1.1219,
-          "macd_hist": 1.2254,
-          "sigma20": null
-        },
-        {
-          "date": "2026-11-11",
-          "close": 52.76,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": null,
-          "macd": 1.9004,
-          "macd_signal": 1.2776,
-          "macd_hist": 0.6228,
-          "sigma20": null
-        },
-        {
-          "date": "2026-11-13",
-          "close": 50.15,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": null,
-          "macd": 1.3204,
-          "macd_signal": 1.2862,
-          "macd_hist": 0.0343,
-          "sigma20": null
-        },
-        {
-          "date": "2026-11-16",
-          "close": 52.64,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": null,
-          "macd": 1.0496,
-          "macd_signal": 1.2389,
-          "macd_hist": -0.1893,
-          "sigma20": null
-        },
-        {
-          "date": "2026-11-17",
-          "close": 53.64,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": null,
-          "macd": 0.9052,
-          "macd_signal": 1.1722,
-          "macd_hist": -0.2669,
-          "sigma20": null
-        },
-        {
-          "date": "2026-11-18",
-          "close": 55.29,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": null,
-          "macd": 0.9134,
-          "macd_signal": 1.1204,
-          "macd_hist": -0.207,
-          "sigma20": null
-        },
-        {
-          "date": "2026-11-19",
-          "close": 53.93,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": 33.8866,
-          "macd": 0.801,
-          "macd_signal": 1.0565,
-          "macd_hist": -0.2556,
-          "sigma20": null
-        },
-        {
-          "date": "2026-11-20",
-          "close": 53.18,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": 33.324,
-          "macd": 0.6439,
-          "macd_signal": 0.974,
-          "macd_hist": -0.3301,
-          "sigma20": null
-        },
-        {
-          "date": "2026-11-23",
-          "close": 55.83,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": 37.286,
-          "macd": 0.7249,
-          "macd_signal": 0.9242,
-          "macd_hist": -0.1993,
-          "sigma20": null
-        },
-        {
-          "date": "2026-11-24",
-          "close": 58.45,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": 41.0177,
-          "macd": 0.9891,
-          "macd_signal": 0.9371,
-          "macd_hist": 0.0519,
-          "sigma20": null
-        },
-        {
-          "date": "2026-11-25",
-          "close": 58.52,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": null,
-          "sma20": null,
-          "rsi14": 41.1186,
-          "macd": 1.1904,
-          "macd_signal": 0.9878,
-          "macd_hist": 0.2026,
-          "sigma20": null
-        },
-        {
-          "date": "2026-11-26",
-          "close": 58.4,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": -10.3882,
-          "sma20": 55.2145,
-          "rsi14": 40.9892,
-          "macd": 1.3249,
-          "macd_signal": 1.0552,
-          "macd_hist": 0.2697,
-          "sigma20": 0.7014
-        },
-        {
-          "date": "2026-11-27",
-          "close": 59.7,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": -8.3934,
-          "sma20": 55.6485,
-          "rsi14": 43.0781,
-          "macd": 1.519,
-          "macd_signal": 1.148,
-          "macd_hist": 0.371,
-          "sigma20": 0.8935
-        },
-        {
-          "date": "2026-11-30",
-          "close": 53.06,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": -18.5822,
-          "sma20": 55.91,
-          "rsi14": 36.0574,
-          "macd": 1.124,
-          "macd_signal": 1.1432,
-          "macd_hist": -0.0192,
-          "sigma20": -0.676
-        },
-        {
-          "date": "2026-12-11",
-          "close": 51.32,
-          "sma30": null,
-          "sma50": null,
-          "sma60": null,
-          "sma100": null,
-          "sma120": null,
-          "sma200": null,
-          "ratio30": null,
-          "ratio50": null,
-          "ratio60": null,
-          "ratio100": null,
-          "ratio120": null,
-          "ratio200": null,
-          "drawdown": -21.2521,
-          "sma20": 55.772,
-          "rsi14": 34.4719,
-          "macd": 0.663,
-          "macd_signal": 1.0471,
-          "macd_hist": -0.3842,
-          "sigma20": -1.0312
-        }
-      ],
+      "history": [],
       "disparity_interpretation": {
         "zone": "시장 위기 구간",
         "headline": "현재 구간: 시장 위기 구간",
-        "summary": "VKOSPI 51.32, 20일 평균 55.77, 3년 수준 백분위 21.7%",
+        "summary": "VKOSPI 62.35, 20일 평균 57.21, 50일 평균 46.41, 3년 수준 백분위 89.4%. 실제 VKOSPI가 아닌 실현변동성 대체치",
         "action": "강제청산과 레버리지 축소 가능성이 큽니다. VKOSPI 고점 통과 전까지 매수 비중을 제한합니다."
       },
-      "is_proxy": false,
-      "sma20": 55.772,
-      "level_percentile_3y": 21.7391,
-      "low_52w": 47.03,
-      "high_52w": 65.17,
-      "history_points": 23,
+      "is_proxy": true,
+      "sma20": null,
+      "level_percentile_3y": 89.418,
+      "low_52w": 14.7945,
+      "high_52w": 103.568,
+      "history_points": 520,
       "technical_rebound": {
-        "rsi14": 34.4719,
-        "macd": 0.663,
-        "macd_signal": 1.0471,
-        "macd_hist": -0.3842,
-        "sigma20": -1.0312,
-        "score": 0,
-        "state": "하락 추세·확인 필요",
+        "rsi14": 65.8581,
+        "macd": 3.197,
+        "macd_signal": 2.8392,
+        "macd_hist": 0.3578,
+        "sigma20": 1.5798,
+        "score": 3,
+        "state": "초기 반등 진행",
         "checks": {
-          "price_up": false,
-          "rsi_turn": false,
-          "macd_hist_turn": false,
+          "price_up": true,
+          "rsi_turn": true,
+          "macd_hist_turn": true,
           "sigma_turn": false
         },
         "note": "일봉 종가 기준. 4개 조건 중 가격·RSI·MACD 히스토그램·Sigma의 동시 개선을 확인"
       },
       "interpretation": "실제 VKOSPI 종가 스냅샷. 당일 하락은 부분 개선이며 3일·5일 하락 전환 확인 전에는 게이트 확정에 사용하지 않습니다.",
+      "proxy_close": 62.3518,
+      "proxy_change_pct": 0.2375,
+      "proxy_source": "KOSPI 20일 실현변동성 대체지표",
       "data_kind": "actual_vkospi_manual_snapshot",
       "actual_vkospi": true,
       "is_closing_snapshot": true,
@@ -114718,19 +114389,19 @@
       "events": []
     },
     "MU": {
-      "sample_count": 15,
-      "period_start": "2016-03-07",
+      "sample_count": 14,
+      "period_start": "2016-07-06",
       "period_end": "2026-07-07",
-      "avg_5d": 1.3544,
-      "avg_20d": 6.9921,
-      "avg_60d": 27.7628,
-      "median_5d": 3.0327,
-      "median_20d": 2.6024,
-      "median_60d": 13.0397,
-      "positive_5d_pct": 66.6667,
-      "positive_20d_pct": 60.0,
-      "positive_60d_pct": 73.3333,
-      "transition_to_minus30_pct": 46.6667,
+      "avg_5d": 1.7164,
+      "avg_20d": 8.2194,
+      "avg_60d": 28.8145,
+      "median_5d": 3.9003,
+      "median_20d": 4.9374,
+      "median_60d": 11.1496,
+      "positive_5d_pct": 71.4286,
+      "positive_20d_pct": 64.2857,
+      "positive_60d_pct": 71.4286,
+      "transition_to_minus30_pct": 42.8571,
       "events": [
         {
           "date": "2020-03-09",
@@ -117158,27 +116829,27 @@
       {
         "key": "SAMSUNG",
         "name": "삼성전자",
-        "price": 201000.0,
+        "price": 195500.0,
         "target_price": 430000,
         "eps_2026": 42106,
-        "per_2026": 4.7737,
+        "per_2026": 4.643,
         "eps_2027": 47475,
-        "per_2027": 4.2338,
+        "per_2027": 4.118,
         "eps_2028": 52888,
-        "per_2028": 3.8005,
+        "per_2028": 3.6965,
         "interpretation": "강한 감익 우려가 반영된 초저PER"
       },
       {
         "key": "SKHYNIX",
         "name": "SK하이닉스",
-        "price": 1337000.0,
+        "price": 1291000.0,
         "target_price": 2600000,
         "eps_2026": 290964,
-        "per_2026": 4.5951,
+        "per_2026": 4.437,
         "eps_2027": 308470,
-        "per_2027": 4.3343,
+        "per_2027": 4.1852,
         "eps_2028": 333987,
-        "per_2028": 4.0031,
+        "per_2028": 3.8654,
         "interpretation": "강한 감익 우려가 반영된 초저PER"
       }
     ]
@@ -117191,7 +116862,7 @@
       "ad_ratio": null,
       "source": "KRX/Naver unavailable",
       "fallback_error": "advancers counter missing",
-      "date": "2026-12-03"
+      "date": "2026-12-02"
     },
     "KOSDAQ": {
       "advancers": null,
@@ -117200,7 +116871,7 @@
       "ad_ratio": null,
       "source": "KRX/Naver unavailable",
       "fallback_error": "advancers counter missing",
-      "date": "2026-12-03"
+      "date": "2026-12-02"
     }
   },
   "manual": {
@@ -117452,1665 +117123,1670 @@
     ]
   },
   "errors": {
-    "stale_data": "Sandisk 2026-11-19 (예상 2026-12-02, 9거래일 지연) / VKOSPI 2026-07-20 (예상 2026-12-03, 98거래일 지연)"
+    "stale_data": "KOSPI 2026-12-02 (예상 2026-12-03, 1거래일 지연) / KOSDAQ 2026-12-02 (예상 2026-12-03, 1거래일 지연) / 삼성전자 2026-12-02 (예상 2026-12-03, 1거래일 지연) / SK하이닉스 2026-12-02 (예상 2026-12-03, 1거래일 지연) / VKOSPI 2026-07-20 (예상 2026-12-03, 98거래일 지연)"
   },
   "cycle_signals": {
     "foreign": {
       "points": [
         {
+          "date": "2024-04-26",
+          "daily_net_buy_trn": -1.9496,
+          "cumulative_net_buy_trn": -1.9496
+        },
+        {
           "date": "2024-06-26",
           "daily_net_buy_trn": -4.6546,
-          "cumulative_net_buy_trn": -4.6546
+          "cumulative_net_buy_trn": -6.6042
         },
         {
           "date": "2024-07-25",
           "daily_net_buy_trn": 0.7386,
-          "cumulative_net_buy_trn": -3.916
+          "cumulative_net_buy_trn": -5.8656
         },
         {
           "date": "2024-09-25",
           "daily_net_buy_trn": -0.2486,
-          "cumulative_net_buy_trn": -4.1646
+          "cumulative_net_buy_trn": -6.1142
         },
         {
           "date": "2024-10-25",
           "daily_net_buy_trn": 0.5756,
-          "cumulative_net_buy_trn": -3.589
+          "cumulative_net_buy_trn": -5.5386
         },
         {
           "date": "2024-11-25",
           "daily_net_buy_trn": -0.7993,
-          "cumulative_net_buy_trn": -4.3883
+          "cumulative_net_buy_trn": -6.3379
         },
         {
           "date": "2024-12-25",
           "daily_net_buy_trn": 0.5225,
-          "cumulative_net_buy_trn": -3.8658
+          "cumulative_net_buy_trn": -5.8154
         },
         {
           "date": "2025-02-26",
           "daily_net_buy_trn": -1.3082,
-          "cumulative_net_buy_trn": -5.174
+          "cumulative_net_buy_trn": -7.1236
         },
         {
           "date": "2025-03-26",
           "daily_net_buy_trn": -1.2895,
-          "cumulative_net_buy_trn": -6.4635
+          "cumulative_net_buy_trn": -8.4131
         },
         {
           "date": "2025-05-26",
           "daily_net_buy_trn": 0.1015,
-          "cumulative_net_buy_trn": -6.362
+          "cumulative_net_buy_trn": -8.3116
         },
         {
           "date": "2025-05-27",
           "daily_net_buy_trn": -0.0781,
-          "cumulative_net_buy_trn": -6.4401
+          "cumulative_net_buy_trn": -8.3897
         },
         {
           "date": "2025-05-28",
           "daily_net_buy_trn": 0.2999,
-          "cumulative_net_buy_trn": -6.1402
+          "cumulative_net_buy_trn": -8.0898
         },
         {
           "date": "2025-05-29",
           "daily_net_buy_trn": 0.2897,
-          "cumulative_net_buy_trn": -5.8505
+          "cumulative_net_buy_trn": -7.8001
         },
         {
           "date": "2025-05-30",
           "daily_net_buy_trn": -0.607,
-          "cumulative_net_buy_trn": -6.4575
+          "cumulative_net_buy_trn": -8.4071
         },
         {
           "date": "2025-06-02",
           "daily_net_buy_trn": 0.125,
-          "cumulative_net_buy_trn": -6.3325
+          "cumulative_net_buy_trn": -8.2821
         },
         {
           "date": "2025-06-04",
           "daily_net_buy_trn": 1.0507,
-          "cumulative_net_buy_trn": -5.2818
+          "cumulative_net_buy_trn": -7.2314
         },
         {
           "date": "2025-06-05",
           "daily_net_buy_trn": 0.9801,
-          "cumulative_net_buy_trn": -4.3017
+          "cumulative_net_buy_trn": -6.2513
         },
         {
           "date": "2025-06-09",
           "daily_net_buy_trn": 0.9767,
-          "cumulative_net_buy_trn": -3.325
+          "cumulative_net_buy_trn": -5.2746
         },
         {
           "date": "2025-06-10",
           "daily_net_buy_trn": 0.6323,
-          "cumulative_net_buy_trn": -2.6927
+          "cumulative_net_buy_trn": -4.6423
         },
         {
           "date": "2025-06-11",
           "daily_net_buy_trn": 0.1661,
-          "cumulative_net_buy_trn": -2.5266
+          "cumulative_net_buy_trn": -4.4762
         },
         {
           "date": "2025-06-12",
           "daily_net_buy_trn": 0.4073,
-          "cumulative_net_buy_trn": -2.1193
+          "cumulative_net_buy_trn": -4.0689
         },
         {
           "date": "2025-06-13",
           "daily_net_buy_trn": 0.121,
-          "cumulative_net_buy_trn": -1.9983
+          "cumulative_net_buy_trn": -3.9479
         },
         {
           "date": "2025-06-16",
           "daily_net_buy_trn": -0.3224,
-          "cumulative_net_buy_trn": -2.3207
+          "cumulative_net_buy_trn": -4.2703
         },
         {
           "date": "2025-06-17",
           "daily_net_buy_trn": -0.0953,
-          "cumulative_net_buy_trn": -2.416
+          "cumulative_net_buy_trn": -4.3656
         },
         {
           "date": "2025-06-18",
           "daily_net_buy_trn": 0.287,
-          "cumulative_net_buy_trn": -2.129
+          "cumulative_net_buy_trn": -4.0786
         },
         {
           "date": "2025-06-19",
           "daily_net_buy_trn": -0.0826,
-          "cumulative_net_buy_trn": -2.2116
+          "cumulative_net_buy_trn": -4.1612
         },
         {
           "date": "2025-06-20",
           "daily_net_buy_trn": 0.5626,
-          "cumulative_net_buy_trn": -1.649
+          "cumulative_net_buy_trn": -3.5986
         },
         {
           "date": "2025-06-23",
           "daily_net_buy_trn": -0.3668,
-          "cumulative_net_buy_trn": -2.0158
+          "cumulative_net_buy_trn": -3.9654
         },
         {
           "date": "2025-06-24",
           "daily_net_buy_trn": 0.4383,
-          "cumulative_net_buy_trn": -1.5775
+          "cumulative_net_buy_trn": -3.5271
         },
         {
           "date": "2025-06-25",
           "daily_net_buy_trn": -0.1108,
-          "cumulative_net_buy_trn": -1.6883
+          "cumulative_net_buy_trn": -3.6379
         },
         {
           "date": "2025-06-26",
           "daily_net_buy_trn": -0.5794,
-          "cumulative_net_buy_trn": -2.2677
+          "cumulative_net_buy_trn": -4.2173
         },
         {
           "date": "2025-06-27",
           "daily_net_buy_trn": -0.858,
-          "cumulative_net_buy_trn": -3.1257
+          "cumulative_net_buy_trn": -5.0753
         },
         {
           "date": "2025-06-30",
           "daily_net_buy_trn": -0.6489,
-          "cumulative_net_buy_trn": -3.7746
+          "cumulative_net_buy_trn": -5.7242
         },
         {
           "date": "2025-07-01",
           "daily_net_buy_trn": 0.176,
-          "cumulative_net_buy_trn": -3.5986
+          "cumulative_net_buy_trn": -5.5482
         },
         {
           "date": "2025-07-02",
           "daily_net_buy_trn": -0.3278,
-          "cumulative_net_buy_trn": -3.9264
+          "cumulative_net_buy_trn": -5.876
         },
         {
           "date": "2025-07-03",
           "daily_net_buy_trn": 0.6427,
-          "cumulative_net_buy_trn": -3.2837
+          "cumulative_net_buy_trn": -5.2333
         },
         {
           "date": "2025-07-04",
           "daily_net_buy_trn": 0.1624,
-          "cumulative_net_buy_trn": -3.1213
+          "cumulative_net_buy_trn": -5.0709
         },
         {
           "date": "2025-07-07",
           "daily_net_buy_trn": -0.0937,
-          "cumulative_net_buy_trn": -3.215
+          "cumulative_net_buy_trn": -5.1646
         },
         {
           "date": "2025-07-08",
           "daily_net_buy_trn": 0.2461,
-          "cumulative_net_buy_trn": -2.9689
+          "cumulative_net_buy_trn": -4.9185
         },
         {
           "date": "2025-07-09",
           "daily_net_buy_trn": -0.4105,
-          "cumulative_net_buy_trn": -3.3794
+          "cumulative_net_buy_trn": -5.329
         },
         {
           "date": "2025-07-10",
           "daily_net_buy_trn": 0.4694,
-          "cumulative_net_buy_trn": -2.91
+          "cumulative_net_buy_trn": -4.8596
         },
         {
           "date": "2025-07-11",
           "daily_net_buy_trn": 0.3259,
-          "cumulative_net_buy_trn": -2.5841
+          "cumulative_net_buy_trn": -4.5337
         },
         {
           "date": "2025-07-14",
           "daily_net_buy_trn": 0.3707,
-          "cumulative_net_buy_trn": -2.2134
+          "cumulative_net_buy_trn": -4.163
         },
         {
           "date": "2025-07-15",
           "daily_net_buy_trn": 0.2123,
-          "cumulative_net_buy_trn": -2.0011
+          "cumulative_net_buy_trn": -3.9507
         },
         {
           "date": "2025-07-16",
           "daily_net_buy_trn": 0.0555,
-          "cumulative_net_buy_trn": -1.9456
+          "cumulative_net_buy_trn": -3.8952
         },
         {
           "date": "2025-07-17",
           "daily_net_buy_trn": 0.0493,
-          "cumulative_net_buy_trn": -1.8963
+          "cumulative_net_buy_trn": -3.8459
         },
         {
           "date": "2025-07-18",
           "daily_net_buy_trn": 0.1878,
-          "cumulative_net_buy_trn": -1.7085
+          "cumulative_net_buy_trn": -3.6581
         },
         {
           "date": "2025-07-21",
           "daily_net_buy_trn": 0.8935,
-          "cumulative_net_buy_trn": -0.815
+          "cumulative_net_buy_trn": -2.7646
         },
         {
           "date": "2025-07-22",
           "daily_net_buy_trn": -0.1288,
-          "cumulative_net_buy_trn": -0.9438
+          "cumulative_net_buy_trn": -2.8934
         },
         {
           "date": "2025-07-23",
           "daily_net_buy_trn": 0.4228,
-          "cumulative_net_buy_trn": -0.521
+          "cumulative_net_buy_trn": -2.4706
         },
         {
           "date": "2025-07-24",
           "daily_net_buy_trn": 0.7386,
-          "cumulative_net_buy_trn": 0.2176
+          "cumulative_net_buy_trn": -1.732
         },
         {
           "date": "2025-07-25",
           "daily_net_buy_trn": 0.2706,
-          "cumulative_net_buy_trn": 0.4882
+          "cumulative_net_buy_trn": -1.4614
         },
         {
           "date": "2025-07-28",
           "daily_net_buy_trn": 0.4753,
-          "cumulative_net_buy_trn": 0.9635
+          "cumulative_net_buy_trn": -0.9861
         },
         {
           "date": "2025-07-29",
           "daily_net_buy_trn": 0.6054,
-          "cumulative_net_buy_trn": 1.5689
+          "cumulative_net_buy_trn": -0.3807
         },
         {
           "date": "2025-07-30",
           "daily_net_buy_trn": 0.5783,
-          "cumulative_net_buy_trn": 2.1472
+          "cumulative_net_buy_trn": 0.1976
         },
         {
           "date": "2025-07-31",
           "daily_net_buy_trn": 0.345,
-          "cumulative_net_buy_trn": 2.4922
+          "cumulative_net_buy_trn": 0.5426
         },
         {
           "date": "2025-08-01",
           "daily_net_buy_trn": -0.6524,
-          "cumulative_net_buy_trn": 1.8398
+          "cumulative_net_buy_trn": -0.1098
         },
         {
           "date": "2025-08-04",
           "daily_net_buy_trn": 0.083,
-          "cumulative_net_buy_trn": 1.9228
+          "cumulative_net_buy_trn": -0.0268
         },
         {
           "date": "2025-08-05",
           "daily_net_buy_trn": 0.2919,
-          "cumulative_net_buy_trn": 2.2147
+          "cumulative_net_buy_trn": 0.2651
         },
         {
           "date": "2025-08-06",
           "daily_net_buy_trn": 0.2804,
-          "cumulative_net_buy_trn": 2.4951
+          "cumulative_net_buy_trn": 0.5455
         },
         {
           "date": "2025-08-07",
           "daily_net_buy_trn": -0.0171,
-          "cumulative_net_buy_trn": 2.478
+          "cumulative_net_buy_trn": 0.5284
         },
         {
           "date": "2025-08-08",
           "daily_net_buy_trn": -0.1576,
-          "cumulative_net_buy_trn": 2.3204
+          "cumulative_net_buy_trn": 0.3708
         },
         {
           "date": "2025-08-11",
           "daily_net_buy_trn": 0.2169,
-          "cumulative_net_buy_trn": 2.5373
+          "cumulative_net_buy_trn": 0.5877
         },
         {
           "date": "2025-08-12",
           "daily_net_buy_trn": -0.0604,
-          "cumulative_net_buy_trn": 2.4769
+          "cumulative_net_buy_trn": 0.5273
         },
         {
           "date": "2025-08-13",
           "daily_net_buy_trn": 0.6349,
-          "cumulative_net_buy_trn": 3.1118
+          "cumulative_net_buy_trn": 1.1622
         },
         {
           "date": "2025-08-14",
           "daily_net_buy_trn": -0.0779,
-          "cumulative_net_buy_trn": 3.0339
+          "cumulative_net_buy_trn": 1.0843
         },
         {
           "date": "2025-08-18",
           "daily_net_buy_trn": -0.4881,
-          "cumulative_net_buy_trn": 2.5458
+          "cumulative_net_buy_trn": 0.5962
         },
         {
           "date": "2025-08-19",
           "daily_net_buy_trn": -0.4544,
-          "cumulative_net_buy_trn": 2.0914
+          "cumulative_net_buy_trn": 0.1418
         },
         {
           "date": "2025-08-20",
           "daily_net_buy_trn": -0.2185,
-          "cumulative_net_buy_trn": 1.8729
+          "cumulative_net_buy_trn": -0.0767
         },
         {
           "date": "2025-08-21",
           "daily_net_buy_trn": -0.0152,
-          "cumulative_net_buy_trn": 1.8577
+          "cumulative_net_buy_trn": -0.0919
         },
         {
           "date": "2025-08-22",
           "daily_net_buy_trn": 0.1826,
-          "cumulative_net_buy_trn": 2.0403
+          "cumulative_net_buy_trn": 0.0907
         },
         {
           "date": "2025-08-25",
           "daily_net_buy_trn": 0.1224,
-          "cumulative_net_buy_trn": 2.1627
+          "cumulative_net_buy_trn": 0.2131
         },
         {
           "date": "2025-08-26",
           "daily_net_buy_trn": -0.6836,
-          "cumulative_net_buy_trn": 1.4791
+          "cumulative_net_buy_trn": -0.4705
         },
         {
           "date": "2025-08-27",
           "daily_net_buy_trn": -0.2023,
-          "cumulative_net_buy_trn": 1.2768
+          "cumulative_net_buy_trn": -0.6728
         },
         {
           "date": "2025-08-28",
           "daily_net_buy_trn": -0.0241,
-          "cumulative_net_buy_trn": 1.2527
+          "cumulative_net_buy_trn": -0.6969
         },
         {
           "date": "2025-08-29",
           "daily_net_buy_trn": -0.3724,
-          "cumulative_net_buy_trn": 0.8803
+          "cumulative_net_buy_trn": -1.0693
         },
         {
           "date": "2025-09-01",
           "daily_net_buy_trn": -0.272,
-          "cumulative_net_buy_trn": 0.6083
+          "cumulative_net_buy_trn": -1.3413
         },
         {
           "date": "2025-09-02",
           "daily_net_buy_trn": 0.401,
-          "cumulative_net_buy_trn": 1.0093
+          "cumulative_net_buy_trn": -0.9403
         },
         {
           "date": "2025-09-03",
           "daily_net_buy_trn": 0.4359,
-          "cumulative_net_buy_trn": 1.4452
+          "cumulative_net_buy_trn": -0.5044
         },
         {
           "date": "2025-09-04",
           "daily_net_buy_trn": 0.2025,
-          "cumulative_net_buy_trn": 1.6477
+          "cumulative_net_buy_trn": -0.3019
         },
         {
           "date": "2025-09-05",
           "daily_net_buy_trn": -0.1374,
-          "cumulative_net_buy_trn": 1.5103
+          "cumulative_net_buy_trn": -0.4393
         },
         {
           "date": "2025-09-08",
           "daily_net_buy_trn": 0.2301,
-          "cumulative_net_buy_trn": 1.7404
+          "cumulative_net_buy_trn": -0.2092
         },
         {
           "date": "2025-09-09",
           "daily_net_buy_trn": 0.6808,
-          "cumulative_net_buy_trn": 2.4212
+          "cumulative_net_buy_trn": 0.4716
         },
         {
           "date": "2025-09-10",
           "daily_net_buy_trn": 1.3817,
-          "cumulative_net_buy_trn": 3.8029
+          "cumulative_net_buy_trn": 1.8533
         },
         {
           "date": "2025-09-11",
           "daily_net_buy_trn": 0.3,
-          "cumulative_net_buy_trn": 4.1029
+          "cumulative_net_buy_trn": 2.1533
         },
         {
           "date": "2025-09-12",
           "daily_net_buy_trn": 1.4355,
-          "cumulative_net_buy_trn": 5.5384
+          "cumulative_net_buy_trn": 3.5888
         },
         {
           "date": "2025-09-15",
           "daily_net_buy_trn": 0.2667,
-          "cumulative_net_buy_trn": 5.8051
+          "cumulative_net_buy_trn": 3.8555
         },
         {
           "date": "2025-09-16",
           "daily_net_buy_trn": 1.7927,
-          "cumulative_net_buy_trn": 7.5978
+          "cumulative_net_buy_trn": 5.6482
         },
         {
           "date": "2025-09-17",
           "daily_net_buy_trn": -0.0347,
-          "cumulative_net_buy_trn": 7.5631
+          "cumulative_net_buy_trn": 5.6135
         },
         {
           "date": "2025-09-18",
           "daily_net_buy_trn": 0.2851,
-          "cumulative_net_buy_trn": 7.8482
+          "cumulative_net_buy_trn": 5.8986
         },
         {
           "date": "2025-09-19",
           "daily_net_buy_trn": -0.308,
-          "cumulative_net_buy_trn": 7.5402
+          "cumulative_net_buy_trn": 5.5906
         },
         {
           "date": "2025-09-22",
           "daily_net_buy_trn": 0.5653,
-          "cumulative_net_buy_trn": 8.1055
+          "cumulative_net_buy_trn": 6.1559
         },
         {
           "date": "2025-09-23",
           "daily_net_buy_trn": 0.3414,
-          "cumulative_net_buy_trn": 8.4469
+          "cumulative_net_buy_trn": 6.4973
         },
         {
           "date": "2025-09-24",
           "daily_net_buy_trn": -0.2486,
-          "cumulative_net_buy_trn": 8.1983
+          "cumulative_net_buy_trn": 6.2487
         },
         {
           "date": "2025-09-25",
           "daily_net_buy_trn": 0.2196,
-          "cumulative_net_buy_trn": 8.4179
+          "cumulative_net_buy_trn": 6.4683
         },
         {
           "date": "2025-09-26",
           "daily_net_buy_trn": -0.5707,
-          "cumulative_net_buy_trn": 7.8472
+          "cumulative_net_buy_trn": 5.8976
         },
         {
           "date": "2025-09-29",
           "daily_net_buy_trn": 0.4472,
-          "cumulative_net_buy_trn": 8.2944
+          "cumulative_net_buy_trn": 6.3448
         },
         {
           "date": "2025-09-30",
           "daily_net_buy_trn": 0.023,
-          "cumulative_net_buy_trn": 8.3174
+          "cumulative_net_buy_trn": 6.3678
         },
         {
           "date": "2025-10-01",
           "daily_net_buy_trn": 0.8455,
-          "cumulative_net_buy_trn": 9.1629
+          "cumulative_net_buy_trn": 7.2133
         },
         {
           "date": "2025-10-02",
           "daily_net_buy_trn": 3.1265,
-          "cumulative_net_buy_trn": 12.2894
+          "cumulative_net_buy_trn": 10.3398
         },
         {
           "date": "2025-10-10",
           "daily_net_buy_trn": 1.0592,
-          "cumulative_net_buy_trn": 13.3486
+          "cumulative_net_buy_trn": 11.399
         },
         {
           "date": "2025-10-13",
           "daily_net_buy_trn": -0.822,
-          "cumulative_net_buy_trn": 12.5266
+          "cumulative_net_buy_trn": 10.577
         },
         {
           "date": "2025-10-14",
           "daily_net_buy_trn": 0.5581,
-          "cumulative_net_buy_trn": 13.0847
+          "cumulative_net_buy_trn": 11.1351
         },
         {
           "date": "2025-10-15",
           "daily_net_buy_trn": 0.1631,
-          "cumulative_net_buy_trn": 13.2478
+          "cumulative_net_buy_trn": 11.2982
         },
         {
           "date": "2025-10-16",
           "daily_net_buy_trn": 0.6533,
-          "cumulative_net_buy_trn": 13.9011
+          "cumulative_net_buy_trn": 11.9515
         },
         {
           "date": "2025-10-17",
           "daily_net_buy_trn": 0.4438,
-          "cumulative_net_buy_trn": 14.3449
+          "cumulative_net_buy_trn": 12.3953
         },
         {
           "date": "2025-10-20",
           "daily_net_buy_trn": -0.25,
-          "cumulative_net_buy_trn": 14.0949
+          "cumulative_net_buy_trn": 12.1453
         },
         {
           "date": "2025-10-21",
           "daily_net_buy_trn": -0.0124,
-          "cumulative_net_buy_trn": 14.0825
+          "cumulative_net_buy_trn": 12.1329
         },
         {
           "date": "2025-10-22",
           "daily_net_buy_trn": -0.7033,
-          "cumulative_net_buy_trn": 13.3792
+          "cumulative_net_buy_trn": 11.4296
         },
         {
           "date": "2025-10-23",
           "daily_net_buy_trn": -0.4071,
-          "cumulative_net_buy_trn": 12.9721
+          "cumulative_net_buy_trn": 11.0225
         },
         {
           "date": "2025-10-24",
           "daily_net_buy_trn": 0.5756,
-          "cumulative_net_buy_trn": 13.5477
+          "cumulative_net_buy_trn": 11.5981
         },
         {
           "date": "2025-10-27",
           "daily_net_buy_trn": 0.6471,
-          "cumulative_net_buy_trn": 14.1948
+          "cumulative_net_buy_trn": 12.2452
         },
         {
           "date": "2025-10-28",
           "daily_net_buy_trn": -1.6379,
-          "cumulative_net_buy_trn": 12.5569
+          "cumulative_net_buy_trn": 10.6073
         },
         {
           "date": "2025-10-29",
           "daily_net_buy_trn": -0.1066,
-          "cumulative_net_buy_trn": 12.4503
+          "cumulative_net_buy_trn": 10.5007
         },
         {
           "date": "2025-10-30",
           "daily_net_buy_trn": -0.1173,
-          "cumulative_net_buy_trn": 12.333
+          "cumulative_net_buy_trn": 10.3834
         },
         {
           "date": "2025-10-31",
           "daily_net_buy_trn": 1.3212,
-          "cumulative_net_buy_trn": 13.6542
+          "cumulative_net_buy_trn": 11.7046
         },
         {
           "date": "2025-11-03",
           "daily_net_buy_trn": -0.7949,
-          "cumulative_net_buy_trn": 12.8593
+          "cumulative_net_buy_trn": 10.9097
         },
         {
           "date": "2025-11-04",
           "daily_net_buy_trn": -2.2282,
-          "cumulative_net_buy_trn": 10.6311
+          "cumulative_net_buy_trn": 8.6815
         },
         {
           "date": "2025-11-05",
           "daily_net_buy_trn": -2.0695,
-          "cumulative_net_buy_trn": 8.5616
+          "cumulative_net_buy_trn": 6.612
         },
         {
           "date": "2025-11-06",
           "daily_net_buy_trn": -1.695,
-          "cumulative_net_buy_trn": 6.8666
+          "cumulative_net_buy_trn": 4.917
         },
         {
           "date": "2025-11-07",
           "daily_net_buy_trn": -0.455,
-          "cumulative_net_buy_trn": 6.4116
+          "cumulative_net_buy_trn": 4.462
         },
         {
           "date": "2025-11-10",
           "daily_net_buy_trn": -0.151,
-          "cumulative_net_buy_trn": 6.2606
+          "cumulative_net_buy_trn": 4.311
         },
         {
           "date": "2025-11-11",
           "daily_net_buy_trn": 0.077,
-          "cumulative_net_buy_trn": 6.3376
+          "cumulative_net_buy_trn": 4.388
         },
         {
           "date": "2025-11-12",
           "daily_net_buy_trn": -0.4265,
-          "cumulative_net_buy_trn": 5.9111
+          "cumulative_net_buy_trn": 3.9615
         },
         {
           "date": "2025-11-13",
           "daily_net_buy_trn": 0.9989,
-          "cumulative_net_buy_trn": 6.91
+          "cumulative_net_buy_trn": 4.9604
         },
         {
           "date": "2025-11-14",
           "daily_net_buy_trn": -2.3575,
-          "cumulative_net_buy_trn": 4.5525
+          "cumulative_net_buy_trn": 2.6029
         },
         {
           "date": "2025-11-17",
           "daily_net_buy_trn": 0.5189,
-          "cumulative_net_buy_trn": 5.0714
+          "cumulative_net_buy_trn": 3.1218
         },
         {
           "date": "2025-11-18",
           "daily_net_buy_trn": -0.55,
-          "cumulative_net_buy_trn": 4.5214
+          "cumulative_net_buy_trn": 2.5718
         },
         {
           "date": "2025-11-19",
           "daily_net_buy_trn": -1.0495,
-          "cumulative_net_buy_trn": 3.4719
+          "cumulative_net_buy_trn": 1.5223
         },
         {
           "date": "2025-11-20",
           "daily_net_buy_trn": 0.7406,
-          "cumulative_net_buy_trn": 4.2125
+          "cumulative_net_buy_trn": 2.2629
         },
         {
           "date": "2025-11-21",
           "daily_net_buy_trn": -2.8229,
-          "cumulative_net_buy_trn": 1.3896
+          "cumulative_net_buy_trn": -0.56
         },
         {
           "date": "2025-11-24",
           "daily_net_buy_trn": -0.7993,
-          "cumulative_net_buy_trn": 0.5903
+          "cumulative_net_buy_trn": -1.3593
         },
         {
           "date": "2025-11-25",
           "daily_net_buy_trn": 0.0049,
-          "cumulative_net_buy_trn": 0.5952
+          "cumulative_net_buy_trn": -1.3544
         },
         {
           "date": "2025-11-26",
           "daily_net_buy_trn": 0.5158,
-          "cumulative_net_buy_trn": 1.111
+          "cumulative_net_buy_trn": -0.8386
         },
         {
           "date": "2025-11-27",
           "daily_net_buy_trn": 0.1546,
-          "cumulative_net_buy_trn": 1.2656
+          "cumulative_net_buy_trn": -0.684
         },
         {
           "date": "2025-11-28",
           "daily_net_buy_trn": -2.0369,
-          "cumulative_net_buy_trn": -0.7713
+          "cumulative_net_buy_trn": -2.7209
         },
         {
           "date": "2025-12-01",
           "daily_net_buy_trn": 0.2235,
-          "cumulative_net_buy_trn": -0.5478
+          "cumulative_net_buy_trn": -2.4974
         },
         {
           "date": "2025-12-02",
           "daily_net_buy_trn": 1.2147,
-          "cumulative_net_buy_trn": 0.6669
+          "cumulative_net_buy_trn": -1.2827
         },
         {
           "date": "2025-12-03",
           "daily_net_buy_trn": 0.2816,
-          "cumulative_net_buy_trn": 0.9485
+          "cumulative_net_buy_trn": -1.0011
         },
         {
           "date": "2025-12-04",
           "daily_net_buy_trn": -0.696,
-          "cumulative_net_buy_trn": 0.2525
+          "cumulative_net_buy_trn": -1.6971
         },
         {
           "date": "2025-12-05",
           "daily_net_buy_trn": 0.9934,
-          "cumulative_net_buy_trn": 1.2459
+          "cumulative_net_buy_trn": -0.7037
         },
         {
           "date": "2025-12-08",
           "daily_net_buy_trn": 0.3211,
-          "cumulative_net_buy_trn": 1.567
+          "cumulative_net_buy_trn": -0.3826
         },
         {
           "date": "2025-12-09",
           "daily_net_buy_trn": -0.0889,
-          "cumulative_net_buy_trn": 1.4781
+          "cumulative_net_buy_trn": -0.4715
         },
         {
           "date": "2025-12-10",
           "daily_net_buy_trn": 0.3739,
-          "cumulative_net_buy_trn": 1.852
+          "cumulative_net_buy_trn": -0.0976
         },
         {
           "date": "2025-12-11",
           "daily_net_buy_trn": 0.3656,
-          "cumulative_net_buy_trn": 2.2176
+          "cumulative_net_buy_trn": 0.268
         },
         {
           "date": "2025-12-12",
           "daily_net_buy_trn": 0.0414,
-          "cumulative_net_buy_trn": 2.259
+          "cumulative_net_buy_trn": 0.3094
         },
         {
           "date": "2025-12-15",
           "daily_net_buy_trn": -0.9569,
-          "cumulative_net_buy_trn": 1.3021
+          "cumulative_net_buy_trn": -0.6475
         },
         {
           "date": "2025-12-16",
           "daily_net_buy_trn": -1.0305,
-          "cumulative_net_buy_trn": 0.2716
+          "cumulative_net_buy_trn": -1.678
         },
         {
           "date": "2025-12-17",
           "daily_net_buy_trn": -0.0322,
-          "cumulative_net_buy_trn": 0.2394
+          "cumulative_net_buy_trn": -1.7102
         },
         {
           "date": "2025-12-18",
           "daily_net_buy_trn": -0.3459,
-          "cumulative_net_buy_trn": -0.1065
+          "cumulative_net_buy_trn": -2.0561
         },
         {
           "date": "2025-12-19",
           "daily_net_buy_trn": -0.7573,
-          "cumulative_net_buy_trn": -0.8638
+          "cumulative_net_buy_trn": -2.8134
         },
         {
           "date": "2025-12-22",
           "daily_net_buy_trn": 1.1017,
-          "cumulative_net_buy_trn": 0.2379
+          "cumulative_net_buy_trn": -1.7117
         },
         {
           "date": "2025-12-23",
           "daily_net_buy_trn": 0.9551,
-          "cumulative_net_buy_trn": 1.193
+          "cumulative_net_buy_trn": -0.7566
         },
         {
           "date": "2025-12-24",
           "daily_net_buy_trn": 0.5225,
-          "cumulative_net_buy_trn": 1.7155
+          "cumulative_net_buy_trn": -0.2341
         },
         {
           "date": "2025-12-26",
           "daily_net_buy_trn": 1.779,
-          "cumulative_net_buy_trn": 3.4945
+          "cumulative_net_buy_trn": 1.5449
         },
         {
           "date": "2025-12-29",
           "daily_net_buy_trn": 0.3337,
-          "cumulative_net_buy_trn": 3.8282
+          "cumulative_net_buy_trn": 1.8786
         },
         {
           "date": "2025-12-30",
           "daily_net_buy_trn": -0.4768,
-          "cumulative_net_buy_trn": 3.3514
+          "cumulative_net_buy_trn": 1.4018
         },
         {
           "date": "2026-01-02",
           "daily_net_buy_trn": 0.6309,
-          "cumulative_net_buy_trn": 3.9823
+          "cumulative_net_buy_trn": 2.0327
         },
         {
           "date": "2026-01-05",
           "daily_net_buy_trn": 2.1726,
-          "cumulative_net_buy_trn": 6.1549
+          "cumulative_net_buy_trn": 4.2053
         },
         {
           "date": "2026-01-06",
           "daily_net_buy_trn": -0.6184,
-          "cumulative_net_buy_trn": 5.5365
+          "cumulative_net_buy_trn": 3.5869
         },
         {
           "date": "2026-01-07",
           "daily_net_buy_trn": 1.2548,
-          "cumulative_net_buy_trn": 6.7913
+          "cumulative_net_buy_trn": 4.8417
         },
         {
           "date": "2026-01-08",
           "daily_net_buy_trn": -0.0979,
-          "cumulative_net_buy_trn": 6.6934
+          "cumulative_net_buy_trn": 4.7438
         },
         {
           "date": "2026-01-09",
           "daily_net_buy_trn": -1.6068,
-          "cumulative_net_buy_trn": 5.0866
+          "cumulative_net_buy_trn": 3.137
         },
         {
           "date": "2026-01-12",
           "daily_net_buy_trn": -0.3512,
-          "cumulative_net_buy_trn": 4.7354
+          "cumulative_net_buy_trn": 2.7858
         },
         {
           "date": "2026-01-13",
           "daily_net_buy_trn": -0.2793,
-          "cumulative_net_buy_trn": 4.4561
+          "cumulative_net_buy_trn": 2.5065
         },
         {
           "date": "2026-01-14",
           "daily_net_buy_trn": -0.376,
-          "cumulative_net_buy_trn": 4.0801
+          "cumulative_net_buy_trn": 2.1305
         },
         {
           "date": "2026-01-15",
           "daily_net_buy_trn": 0.345,
-          "cumulative_net_buy_trn": 4.4251
+          "cumulative_net_buy_trn": 2.4755
         },
         {
           "date": "2026-01-16",
           "daily_net_buy_trn": 0.435,
-          "cumulative_net_buy_trn": 4.8601
+          "cumulative_net_buy_trn": 2.9105
         },
         {
           "date": "2026-01-19",
           "daily_net_buy_trn": 0.5532,
-          "cumulative_net_buy_trn": 5.4133
+          "cumulative_net_buy_trn": 3.4637
         },
         {
           "date": "2026-01-20",
           "daily_net_buy_trn": 0.1232,
-          "cumulative_net_buy_trn": 5.5365
+          "cumulative_net_buy_trn": 3.5869
         },
         {
           "date": "2026-01-21",
           "daily_net_buy_trn": 0.4394,
-          "cumulative_net_buy_trn": 5.9759
+          "cumulative_net_buy_trn": 4.0263
         },
         {
           "date": "2026-01-22",
           "daily_net_buy_trn": -0.2432,
-          "cumulative_net_buy_trn": 5.7327
+          "cumulative_net_buy_trn": 3.7831
         },
         {
           "date": "2026-01-23",
           "daily_net_buy_trn": 0.1438,
-          "cumulative_net_buy_trn": 5.8765
+          "cumulative_net_buy_trn": 3.9269
         },
         {
           "date": "2026-01-26",
           "daily_net_buy_trn": -0.1588,
-          "cumulative_net_buy_trn": 5.7177
+          "cumulative_net_buy_trn": 3.7681
         },
         {
           "date": "2026-01-27",
           "daily_net_buy_trn": 0.8448,
-          "cumulative_net_buy_trn": 6.5625
+          "cumulative_net_buy_trn": 4.6129
         },
         {
           "date": "2026-01-28",
           "daily_net_buy_trn": 0.4008,
-          "cumulative_net_buy_trn": 6.9633
+          "cumulative_net_buy_trn": 5.0137
         },
         {
           "date": "2026-01-29",
           "daily_net_buy_trn": -1.4897,
-          "cumulative_net_buy_trn": 5.4736
+          "cumulative_net_buy_trn": 3.524
         },
         {
           "date": "2026-01-30",
           "daily_net_buy_trn": -1.9729,
-          "cumulative_net_buy_trn": 3.5007
+          "cumulative_net_buy_trn": 1.5511
         },
         {
           "date": "2026-02-02",
           "daily_net_buy_trn": -2.5168,
-          "cumulative_net_buy_trn": 0.9839
+          "cumulative_net_buy_trn": -0.9657
         },
         {
           "date": "2026-02-03",
           "daily_net_buy_trn": 0.7038,
-          "cumulative_net_buy_trn": 1.6877
+          "cumulative_net_buy_trn": -0.2619
         },
         {
           "date": "2026-02-04",
           "daily_net_buy_trn": -0.9413,
-          "cumulative_net_buy_trn": 0.7464
+          "cumulative_net_buy_trn": -1.2032
         },
         {
           "date": "2026-02-05",
           "daily_net_buy_trn": -5.0108,
-          "cumulative_net_buy_trn": -4.2644
+          "cumulative_net_buy_trn": -6.214
         },
         {
           "date": "2026-02-06",
           "daily_net_buy_trn": -3.3233,
-          "cumulative_net_buy_trn": -7.5877
+          "cumulative_net_buy_trn": -9.5373
         },
         {
           "date": "2026-02-09",
           "daily_net_buy_trn": 0.432,
-          "cumulative_net_buy_trn": -7.1557
+          "cumulative_net_buy_trn": -9.1053
         },
         {
           "date": "2026-02-10",
           "daily_net_buy_trn": 0.1474,
-          "cumulative_net_buy_trn": -7.0083
+          "cumulative_net_buy_trn": -8.9579
         },
         {
           "date": "2026-02-11",
           "daily_net_buy_trn": 0.8461,
-          "cumulative_net_buy_trn": -6.1622
+          "cumulative_net_buy_trn": -8.1118
         },
         {
           "date": "2026-02-12",
           "daily_net_buy_trn": 2.9954,
-          "cumulative_net_buy_trn": -3.1668
+          "cumulative_net_buy_trn": -5.1164
         },
         {
           "date": "2026-02-13",
           "daily_net_buy_trn": -0.922,
-          "cumulative_net_buy_trn": -4.0888
+          "cumulative_net_buy_trn": -6.0384
         },
         {
           "date": "2026-02-19",
           "daily_net_buy_trn": -0.9396,
-          "cumulative_net_buy_trn": -5.0284
+          "cumulative_net_buy_trn": -6.978
         },
         {
           "date": "2026-02-20",
           "daily_net_buy_trn": -0.742,
-          "cumulative_net_buy_trn": -5.7704
+          "cumulative_net_buy_trn": -7.72
         },
         {
           "date": "2026-02-23",
           "daily_net_buy_trn": -1.1132,
-          "cumulative_net_buy_trn": -6.8836
+          "cumulative_net_buy_trn": -8.8332
         },
         {
           "date": "2026-02-24",
           "daily_net_buy_trn": -0.2013,
-          "cumulative_net_buy_trn": -7.0849
+          "cumulative_net_buy_trn": -9.0345
         },
         {
           "date": "2026-02-25",
           "daily_net_buy_trn": -1.3082,
-          "cumulative_net_buy_trn": -8.3931
+          "cumulative_net_buy_trn": -10.3427
         },
         {
           "date": "2026-02-26",
           "daily_net_buy_trn": -2.1135,
-          "cumulative_net_buy_trn": -10.5066
+          "cumulative_net_buy_trn": -12.4562
         },
         {
           "date": "2026-02-27",
           "daily_net_buy_trn": -7.0528,
-          "cumulative_net_buy_trn": -17.5594
+          "cumulative_net_buy_trn": -19.509
         },
         {
           "date": "2026-03-03",
           "daily_net_buy_trn": -5.1487,
-          "cumulative_net_buy_trn": -22.7081
+          "cumulative_net_buy_trn": -24.6577
         },
         {
           "date": "2026-03-04",
           "daily_net_buy_trn": 0.2303,
-          "cumulative_net_buy_trn": -22.4778
+          "cumulative_net_buy_trn": -24.4274
         },
         {
           "date": "2026-03-05",
           "daily_net_buy_trn": -0.1446,
-          "cumulative_net_buy_trn": -22.6224
+          "cumulative_net_buy_trn": -24.572
         },
         {
           "date": "2026-03-06",
           "daily_net_buy_trn": -1.9418,
-          "cumulative_net_buy_trn": -24.5642
+          "cumulative_net_buy_trn": -26.5138
         },
         {
           "date": "2026-03-09",
           "daily_net_buy_trn": -3.1735,
-          "cumulative_net_buy_trn": -27.7377
+          "cumulative_net_buy_trn": -29.6873
         },
         {
           "date": "2026-03-10",
           "daily_net_buy_trn": 1.0283,
-          "cumulative_net_buy_trn": -26.7094
+          "cumulative_net_buy_trn": -28.659
         },
         {
           "date": "2026-03-11",
           "daily_net_buy_trn": -0.2563,
-          "cumulative_net_buy_trn": -26.9657
+          "cumulative_net_buy_trn": -28.9153
         },
         {
           "date": "2026-03-12",
           "daily_net_buy_trn": -2.3831,
-          "cumulative_net_buy_trn": -29.3488
+          "cumulative_net_buy_trn": -31.2984
         },
         {
           "date": "2026-03-13",
           "daily_net_buy_trn": -1.4502,
-          "cumulative_net_buy_trn": -30.799
+          "cumulative_net_buy_trn": -32.7486
         },
         {
           "date": "2026-03-16",
           "daily_net_buy_trn": -0.8485,
-          "cumulative_net_buy_trn": -31.6475
+          "cumulative_net_buy_trn": -33.5971
         },
         {
           "date": "2026-03-17",
           "daily_net_buy_trn": -0.174,
-          "cumulative_net_buy_trn": -31.8215
+          "cumulative_net_buy_trn": -33.7711
         },
         {
           "date": "2026-03-18",
           "daily_net_buy_trn": 0.8802,
-          "cumulative_net_buy_trn": -30.9413
+          "cumulative_net_buy_trn": -32.8909
         },
         {
           "date": "2026-03-19",
           "daily_net_buy_trn": -1.876,
-          "cumulative_net_buy_trn": -32.8173
+          "cumulative_net_buy_trn": -34.7669
         },
         {
           "date": "2026-03-20",
           "daily_net_buy_trn": -1.2402,
-          "cumulative_net_buy_trn": -34.0575
+          "cumulative_net_buy_trn": -36.0071
         },
         {
           "date": "2026-03-23",
           "daily_net_buy_trn": -3.6751,
-          "cumulative_net_buy_trn": -37.7326
+          "cumulative_net_buy_trn": -39.6822
         },
         {
           "date": "2026-03-24",
           "daily_net_buy_trn": -1.9863,
-          "cumulative_net_buy_trn": -39.7189
+          "cumulative_net_buy_trn": -41.6685
         },
         {
           "date": "2026-03-25",
           "daily_net_buy_trn": -1.2895,
-          "cumulative_net_buy_trn": -41.0084
+          "cumulative_net_buy_trn": -42.958
         },
         {
           "date": "2026-03-26",
           "daily_net_buy_trn": -2.937,
-          "cumulative_net_buy_trn": -43.9454
+          "cumulative_net_buy_trn": -45.895
         },
         {
           "date": "2026-03-27",
           "daily_net_buy_trn": -3.4286,
-          "cumulative_net_buy_trn": -47.374
+          "cumulative_net_buy_trn": -49.3236
         },
         {
           "date": "2026-03-30",
           "daily_net_buy_trn": -2.0945,
-          "cumulative_net_buy_trn": -49.4685
+          "cumulative_net_buy_trn": -51.4181
         },
         {
           "date": "2026-03-31",
           "daily_net_buy_trn": -3.8386,
-          "cumulative_net_buy_trn": -53.3071
+          "cumulative_net_buy_trn": -55.2567
         },
         {
           "date": "2026-04-01",
           "daily_net_buy_trn": -0.6411,
-          "cumulative_net_buy_trn": -53.9482
+          "cumulative_net_buy_trn": -55.8978
         },
         {
           "date": "2026-04-02",
           "daily_net_buy_trn": -0.1368,
-          "cumulative_net_buy_trn": -54.085
+          "cumulative_net_buy_trn": -56.0346
         },
         {
           "date": "2026-04-03",
           "daily_net_buy_trn": 0.8035,
-          "cumulative_net_buy_trn": -53.2815
+          "cumulative_net_buy_trn": -55.2311
         },
         {
           "date": "2026-04-06",
           "daily_net_buy_trn": -0.1596,
-          "cumulative_net_buy_trn": -53.4411
+          "cumulative_net_buy_trn": -55.3907
         },
         {
           "date": "2026-04-07",
           "daily_net_buy_trn": 0.3704,
-          "cumulative_net_buy_trn": -53.0707
+          "cumulative_net_buy_trn": -55.0203
         },
         {
           "date": "2026-04-08",
           "daily_net_buy_trn": 1.9089,
-          "cumulative_net_buy_trn": -51.1618
+          "cumulative_net_buy_trn": -53.1114
         },
         {
           "date": "2026-04-09",
           "daily_net_buy_trn": 1.8476,
-          "cumulative_net_buy_trn": -49.3142
+          "cumulative_net_buy_trn": -51.2638
         },
         {
           "date": "2026-04-10",
           "daily_net_buy_trn": 1.0641,
-          "cumulative_net_buy_trn": -48.2501
+          "cumulative_net_buy_trn": -50.1997
         },
         {
           "date": "2026-04-13",
           "daily_net_buy_trn": -0.4579,
-          "cumulative_net_buy_trn": -48.708
+          "cumulative_net_buy_trn": -50.6576
         },
         {
           "date": "2026-04-14",
           "daily_net_buy_trn": 0.8276,
-          "cumulative_net_buy_trn": -47.8804
+          "cumulative_net_buy_trn": -49.83
         },
         {
           "date": "2026-04-15",
           "daily_net_buy_trn": 0.4973,
-          "cumulative_net_buy_trn": -47.3831
+          "cumulative_net_buy_trn": -49.3327
         },
         {
           "date": "2026-04-16",
           "daily_net_buy_trn": 0.4814,
-          "cumulative_net_buy_trn": -46.9017
+          "cumulative_net_buy_trn": -48.8513
         },
         {
           "date": "2026-04-17",
           "daily_net_buy_trn": -1.9974,
-          "cumulative_net_buy_trn": -48.8991
+          "cumulative_net_buy_trn": -50.8487
         },
         {
           "date": "2026-04-20",
           "daily_net_buy_trn": -0.2338,
-          "cumulative_net_buy_trn": -49.1329
+          "cumulative_net_buy_trn": -51.0825
         },
         {
           "date": "2026-04-21",
           "daily_net_buy_trn": 1.1565,
-          "cumulative_net_buy_trn": -47.9764
+          "cumulative_net_buy_trn": -49.926
         },
         {
           "date": "2026-04-22",
           "daily_net_buy_trn": -0.6762,
-          "cumulative_net_buy_trn": -48.6526
+          "cumulative_net_buy_trn": -50.6022
         },
         {
           "date": "2026-04-23",
           "daily_net_buy_trn": -0.082,
-          "cumulative_net_buy_trn": -48.7346
+          "cumulative_net_buy_trn": -50.6842
         },
         {
           "date": "2026-04-24",
           "daily_net_buy_trn": -1.9496,
-          "cumulative_net_buy_trn": -50.6842
+          "cumulative_net_buy_trn": -52.6338
         },
         {
           "date": "2026-04-27",
           "daily_net_buy_trn": 0.8563,
-          "cumulative_net_buy_trn": -49.8279
+          "cumulative_net_buy_trn": -51.7775
         },
         {
           "date": "2026-04-28",
           "daily_net_buy_trn": -0.1843,
-          "cumulative_net_buy_trn": -50.0122
+          "cumulative_net_buy_trn": -51.9618
         },
         {
           "date": "2026-04-29",
           "daily_net_buy_trn": -0.6071,
-          "cumulative_net_buy_trn": -50.6193
+          "cumulative_net_buy_trn": -52.5689
         },
         {
           "date": "2026-04-30",
           "daily_net_buy_trn": -1.4559,
-          "cumulative_net_buy_trn": -52.0752
+          "cumulative_net_buy_trn": -54.0248
         },
         {
           "date": "2026-05-04",
           "daily_net_buy_trn": 2.9308,
-          "cumulative_net_buy_trn": -49.1444
+          "cumulative_net_buy_trn": -51.094
         },
         {
           "date": "2026-05-06",
           "daily_net_buy_trn": 3.1085,
-          "cumulative_net_buy_trn": -46.0359
+          "cumulative_net_buy_trn": -47.9855
         },
         {
           "date": "2026-05-07",
           "daily_net_buy_trn": -6.6987,
-          "cumulative_net_buy_trn": -52.7346
+          "cumulative_net_buy_trn": -54.6842
         },
         {
           "date": "2026-05-08",
           "daily_net_buy_trn": -5.2967,
-          "cumulative_net_buy_trn": -58.0313
+          "cumulative_net_buy_trn": -59.9809
         },
         {
           "date": "2026-05-11",
           "daily_net_buy_trn": -2.8147,
-          "cumulative_net_buy_trn": -60.846
+          "cumulative_net_buy_trn": -62.7956
         },
         {
           "date": "2026-05-12",
           "daily_net_buy_trn": -5.609,
-          "cumulative_net_buy_trn": -66.455
+          "cumulative_net_buy_trn": -68.4046
         },
         {
           "date": "2026-05-13",
           "daily_net_buy_trn": -3.7227,
-          "cumulative_net_buy_trn": -70.1777
+          "cumulative_net_buy_trn": -72.1273
         },
         {
           "date": "2026-05-14",
           "daily_net_buy_trn": -2.145,
-          "cumulative_net_buy_trn": -72.3227
+          "cumulative_net_buy_trn": -74.2723
         },
         {
           "date": "2026-05-15",
           "daily_net_buy_trn": -5.604,
-          "cumulative_net_buy_trn": -77.9267
+          "cumulative_net_buy_trn": -79.8763
         },
         {
           "date": "2026-05-18",
           "daily_net_buy_trn": -3.6492,
-          "cumulative_net_buy_trn": -81.5759
+          "cumulative_net_buy_trn": -83.5255
         },
         {
           "date": "2026-05-19",
           "daily_net_buy_trn": -5.7242,
-          "cumulative_net_buy_trn": -87.3001
+          "cumulative_net_buy_trn": -89.2497
         },
         {
           "date": "2026-05-20",
           "daily_net_buy_trn": -2.931,
-          "cumulative_net_buy_trn": -90.2311
+          "cumulative_net_buy_trn": -92.1807
         },
         {
           "date": "2026-05-21",
           "daily_net_buy_trn": -0.2212,
-          "cumulative_net_buy_trn": -90.4523
+          "cumulative_net_buy_trn": -92.4019
         },
         {
           "date": "2026-05-22",
           "daily_net_buy_trn": -1.9221,
-          "cumulative_net_buy_trn": -92.3744
+          "cumulative_net_buy_trn": -94.324
         },
         {
           "date": "2026-05-26",
           "daily_net_buy_trn": -0.1321,
-          "cumulative_net_buy_trn": -92.5065
+          "cumulative_net_buy_trn": -94.4561
         },
         {
           "date": "2026-05-27",
           "daily_net_buy_trn": -0.2493,
-          "cumulative_net_buy_trn": -92.7558
+          "cumulative_net_buy_trn": -94.7054
         },
         {
           "date": "2026-05-28",
           "daily_net_buy_trn": -2.7414,
-          "cumulative_net_buy_trn": -95.4972
+          "cumulative_net_buy_trn": -97.4468
         },
         {
           "date": "2026-05-29",
           "daily_net_buy_trn": -1.0421,
-          "cumulative_net_buy_trn": -96.5393
+          "cumulative_net_buy_trn": -98.4889
         },
         {
           "date": "2026-06-01",
           "daily_net_buy_trn": -2.8219,
-          "cumulative_net_buy_trn": -99.3612
+          "cumulative_net_buy_trn": -101.3108
         },
         {
           "date": "2026-06-02",
           "daily_net_buy_trn": -6.3035,
-          "cumulative_net_buy_trn": -105.6647
+          "cumulative_net_buy_trn": -107.6143
         },
         {
           "date": "2026-06-04",
           "daily_net_buy_trn": -6.6663,
-          "cumulative_net_buy_trn": -112.331
+          "cumulative_net_buy_trn": -114.2806
         },
         {
           "date": "2026-06-05",
           "daily_net_buy_trn": -2.7638,
-          "cumulative_net_buy_trn": -115.0948
+          "cumulative_net_buy_trn": -117.0444
         },
         {
           "date": "2026-06-08",
           "daily_net_buy_trn": -0.2644,
-          "cumulative_net_buy_trn": -115.3592
+          "cumulative_net_buy_trn": -117.3088
         },
         {
           "date": "2026-06-09",
           "daily_net_buy_trn": -2.0064,
-          "cumulative_net_buy_trn": -117.3656
+          "cumulative_net_buy_trn": -119.3152
         },
         {
           "date": "2026-06-10",
           "daily_net_buy_trn": -2.7754,
-          "cumulative_net_buy_trn": -120.141
+          "cumulative_net_buy_trn": -122.0906
         },
         {
           "date": "2026-06-11",
           "daily_net_buy_trn": -1.464,
-          "cumulative_net_buy_trn": -121.605
+          "cumulative_net_buy_trn": -123.5546
         },
         {
           "date": "2026-06-12",
           "daily_net_buy_trn": 2.2041,
-          "cumulative_net_buy_trn": -119.4009
+          "cumulative_net_buy_trn": -121.3505
         },
         {
           "date": "2026-06-15",
           "daily_net_buy_trn": 1.0774,
-          "cumulative_net_buy_trn": -118.3235
+          "cumulative_net_buy_trn": -120.2731
         },
         {
           "date": "2026-06-16",
           "daily_net_buy_trn": 1.5353,
-          "cumulative_net_buy_trn": -116.7882
+          "cumulative_net_buy_trn": -118.7378
         },
         {
           "date": "2026-06-17",
           "daily_net_buy_trn": -0.9952,
-          "cumulative_net_buy_trn": -117.7834
+          "cumulative_net_buy_trn": -119.733
         },
         {
           "date": "2026-06-18",
           "daily_net_buy_trn": 1.2776,
-          "cumulative_net_buy_trn": -116.5058
+          "cumulative_net_buy_trn": -118.4554
         },
         {
           "date": "2026-06-19",
           "daily_net_buy_trn": -0.3555,
-          "cumulative_net_buy_trn": -116.8613
+          "cumulative_net_buy_trn": -118.8109
         },
         {
           "date": "2026-06-22",
           "daily_net_buy_trn": -2.5466,
-          "cumulative_net_buy_trn": -119.4079
+          "cumulative_net_buy_trn": -121.3575
         },
         {
           "date": "2026-06-23",
           "daily_net_buy_trn": -4.2047,
-          "cumulative_net_buy_trn": -123.6126
+          "cumulative_net_buy_trn": -125.5622
         },
         {
           "date": "2026-06-24",
           "daily_net_buy_trn": -4.6546,
-          "cumulative_net_buy_trn": -128.2672
+          "cumulative_net_buy_trn": -130.2168
         },
         {
           "date": "2026-06-25",
           "daily_net_buy_trn": -0.8754,
-          "cumulative_net_buy_trn": -129.1426
+          "cumulative_net_buy_trn": -131.0922
         },
         {
           "date": "2026-06-26",
           "daily_net_buy_trn": -4.2906,
-          "cumulative_net_buy_trn": -133.4332
+          "cumulative_net_buy_trn": -135.3828
         },
         {
           "date": "2026-06-29",
           "daily_net_buy_trn": -7.7332,
-          "cumulative_net_buy_trn": -141.1664
+          "cumulative_net_buy_trn": -143.116
         },
         {
           "date": "2026-06-30",
           "daily_net_buy_trn": -3.7992,
-          "cumulative_net_buy_trn": -144.9656
+          "cumulative_net_buy_trn": -146.9152
         },
         {
           "date": "2026-07-01",
           "daily_net_buy_trn": -1.7028,
-          "cumulative_net_buy_trn": -146.6684
+          "cumulative_net_buy_trn": -148.618
         },
         {
           "date": "2026-07-02",
           "daily_net_buy_trn": -4.3706,
-          "cumulative_net_buy_trn": -151.039
+          "cumulative_net_buy_trn": -152.9886
         },
         {
           "date": "2026-07-03",
           "daily_net_buy_trn": -2.175,
-          "cumulative_net_buy_trn": -153.214
+          "cumulative_net_buy_trn": -155.1636
         },
         {
           "date": "2026-07-06",
           "daily_net_buy_trn": -1.3144,
-          "cumulative_net_buy_trn": -154.5284
+          "cumulative_net_buy_trn": -156.478
         },
         {
           "date": "2026-07-07",
           "daily_net_buy_trn": -2.9172,
-          "cumulative_net_buy_trn": -157.4456
+          "cumulative_net_buy_trn": -159.3952
         },
         {
           "date": "2026-07-08",
           "daily_net_buy_trn": 0.3437,
-          "cumulative_net_buy_trn": -157.1019
+          "cumulative_net_buy_trn": -159.0515
         },
         {
           "date": "2026-07-09",
           "daily_net_buy_trn": 0.1343,
-          "cumulative_net_buy_trn": -156.9676
+          "cumulative_net_buy_trn": -158.9172
         },
         {
           "date": "2026-07-10",
           "daily_net_buy_trn": -0.3228,
-          "cumulative_net_buy_trn": -157.2904
+          "cumulative_net_buy_trn": -159.24
         },
         {
           "date": "2026-07-13",
           "daily_net_buy_trn": -1.6705,
-          "cumulative_net_buy_trn": -158.9609
+          "cumulative_net_buy_trn": -160.9105
         },
         {
           "date": "2026-07-14",
           "daily_net_buy_trn": 0.9565,
-          "cumulative_net_buy_trn": -158.0044
+          "cumulative_net_buy_trn": -159.954
         },
         {
           "date": "2026-07-15",
           "daily_net_buy_trn": 2.3031,
-          "cumulative_net_buy_trn": -155.7013
+          "cumulative_net_buy_trn": -157.6509
         },
         {
           "date": "2026-07-16",
           "daily_net_buy_trn": -1.3665,
-          "cumulative_net_buy_trn": -157.0678
+          "cumulative_net_buy_trn": -159.0174
         },
         {
           "date": "2026-07-20",
           "daily_net_buy_trn": 0.5198,
-          "cumulative_net_buy_trn": -156.548
+          "cumulative_net_buy_trn": -158.4976
         },
         {
           "date": "2026-07-21",
           "daily_net_buy_trn": 0.2952,
-          "cumulative_net_buy_trn": -156.2528
+          "cumulative_net_buy_trn": -158.2024
         },
         {
           "date": "2026-07-22",
           "daily_net_buy_trn": 2.6211,
-          "cumulative_net_buy_trn": -153.6317
+          "cumulative_net_buy_trn": -155.5813
         },
         {
           "date": "2026-07-23",
           "daily_net_buy_trn": 2.1359,
-          "cumulative_net_buy_trn": -151.4958
+          "cumulative_net_buy_trn": -153.4454
         },
         {
           "date": "2026-07-24",
           "daily_net_buy_trn": -3.2683,
-          "cumulative_net_buy_trn": -154.7641
+          "cumulative_net_buy_trn": -156.7137
         },
         {
           "date": "2026-07-27",
           "daily_net_buy_trn": -2.8811,
-          "cumulative_net_buy_trn": -157.6452
+          "cumulative_net_buy_trn": -159.5948
         },
         {
           "date": "2026-07-28",
           "daily_net_buy_trn": -4.5009,
-          "cumulative_net_buy_trn": -162.1461
+          "cumulative_net_buy_trn": -164.0957
         },
         {
           "date": "2026-07-29",
           "daily_net_buy_trn": -1.2502,
-          "cumulative_net_buy_trn": -163.3963
+          "cumulative_net_buy_trn": -165.3459
         },
         {
           "date": "2026-07-30",
           "daily_net_buy_trn": 1.328,
-          "cumulative_net_buy_trn": -162.0683
+          "cumulative_net_buy_trn": -164.0179
         },
         {
           "date": "2026-07-31",
           "daily_net_buy_trn": 7.241,
-          "cumulative_net_buy_trn": -154.8273
+          "cumulative_net_buy_trn": -156.7769
         },
         {
           "date": "2026-08-03",
           "daily_net_buy_trn": -2.822,
-          "cumulative_net_buy_trn": -157.6493
+          "cumulative_net_buy_trn": -159.5989
         },
         {
           "date": "2026-08-04",
           "daily_net_buy_trn": -0.3716,
-          "cumulative_net_buy_trn": -158.0209
+          "cumulative_net_buy_trn": -159.9705
         },
         {
           "date": "2026-08-05",
           "daily_net_buy_trn": 1.4464,
-          "cumulative_net_buy_trn": -156.5745
+          "cumulative_net_buy_trn": -158.5241
         },
         {
           "date": "2026-08-06",
           "daily_net_buy_trn": -3.2893,
-          "cumulative_net_buy_trn": -159.8638
+          "cumulative_net_buy_trn": -161.8134
         },
         {
           "date": "2026-08-07",
           "daily_net_buy_trn": -0.8651,
-          "cumulative_net_buy_trn": -160.7289
+          "cumulative_net_buy_trn": -162.6785
         },
         {
           "date": "2026-08-10",
           "daily_net_buy_trn": -1.4909,
-          "cumulative_net_buy_trn": -162.2198
+          "cumulative_net_buy_trn": -164.1694
         },
         {
           "date": "2026-08-11",
           "daily_net_buy_trn": 0.0535,
-          "cumulative_net_buy_trn": -162.1663
+          "cumulative_net_buy_trn": -164.1159
         },
         {
           "date": "2026-08-12",
           "daily_net_buy_trn": 2.8354,
-          "cumulative_net_buy_trn": -159.3309
+          "cumulative_net_buy_trn": -161.2805
         },
         {
           "date": "2026-08-13",
           "daily_net_buy_trn": 2.1102,
-          "cumulative_net_buy_trn": -157.2207
+          "cumulative_net_buy_trn": -159.1703
         },
         {
           "date": "2026-08-14",
           "daily_net_buy_trn": 3.0387,
-          "cumulative_net_buy_trn": -154.182
+          "cumulative_net_buy_trn": -156.1316
         },
         {
           "date": "2026-08-18",
           "daily_net_buy_trn": 0.0914,
-          "cumulative_net_buy_trn": -154.0906
+          "cumulative_net_buy_trn": -156.0402
         },
         {
           "date": "2026-08-19",
           "daily_net_buy_trn": -3.4726,
-          "cumulative_net_buy_trn": -157.5632
+          "cumulative_net_buy_trn": -159.5128
         },
         {
           "date": "2026-08-20",
           "daily_net_buy_trn": 1.7068,
-          "cumulative_net_buy_trn": -155.8564
+          "cumulative_net_buy_trn": -157.806
         },
         {
           "date": "2026-08-21",
           "daily_net_buy_trn": -0.176,
-          "cumulative_net_buy_trn": -156.0324
+          "cumulative_net_buy_trn": -157.982
         },
         {
           "date": "2026-08-24",
           "daily_net_buy_trn": -3.6691,
-          "cumulative_net_buy_trn": -159.7015
+          "cumulative_net_buy_trn": -161.6511
         },
         {
           "date": "2026-08-25",
           "daily_net_buy_trn": -3.814,
-          "cumulative_net_buy_trn": -163.5155
+          "cumulative_net_buy_trn": -165.4651
         },
         {
           "date": "2026-08-26",
           "daily_net_buy_trn": -0.1148,
-          "cumulative_net_buy_trn": -163.6303
+          "cumulative_net_buy_trn": -165.5799
         },
         {
           "date": "2026-08-27",
           "daily_net_buy_trn": 0.1333,
-          "cumulative_net_buy_trn": -163.497
+          "cumulative_net_buy_trn": -165.4466
         },
         {
           "date": "2026-08-28",
           "daily_net_buy_trn": -0.8525,
-          "cumulative_net_buy_trn": -164.3495
+          "cumulative_net_buy_trn": -166.2991
         },
         {
           "date": "2026-08-31",
           "daily_net_buy_trn": -0.6434,
-          "cumulative_net_buy_trn": -164.9929
+          "cumulative_net_buy_trn": -166.9425
         },
         {
           "date": "2026-09-01",
           "daily_net_buy_trn": -0.4968,
-          "cumulative_net_buy_trn": -165.4897
+          "cumulative_net_buy_trn": -167.4393
         },
         {
           "date": "2026-09-02",
           "daily_net_buy_trn": -1.9173,
-          "cumulative_net_buy_trn": -167.407
+          "cumulative_net_buy_trn": -169.3566
         },
         {
           "date": "2026-09-03",
           "daily_net_buy_trn": 0.0414,
-          "cumulative_net_buy_trn": -167.3656
+          "cumulative_net_buy_trn": -169.3152
         },
         {
           "date": "2026-09-04",
           "daily_net_buy_trn": 0.4796,
-          "cumulative_net_buy_trn": -166.886
+          "cumulative_net_buy_trn": -168.8356
         },
         {
           "date": "2026-09-07",
           "daily_net_buy_trn": 2.5532,
-          "cumulative_net_buy_trn": -164.3328
+          "cumulative_net_buy_trn": -166.2824
         },
         {
           "date": "2026-09-08",
           "daily_net_buy_trn": 0.6316,
-          "cumulative_net_buy_trn": -163.7012
+          "cumulative_net_buy_trn": -165.6508
         },
         {
           "date": "2026-09-09",
           "daily_net_buy_trn": -0.4348,
-          "cumulative_net_buy_trn": -164.136
+          "cumulative_net_buy_trn": -166.0856
         },
         {
           "date": "2026-09-10",
           "daily_net_buy_trn": -2.6217,
-          "cumulative_net_buy_trn": -166.7577
+          "cumulative_net_buy_trn": -168.7073
         },
         {
           "date": "2026-09-11",
           "daily_net_buy_trn": -2.2984,
-          "cumulative_net_buy_trn": -169.0561
+          "cumulative_net_buy_trn": -171.0057
         },
         {
           "date": "2026-09-14",
           "daily_net_buy_trn": -3.3363,
-          "cumulative_net_buy_trn": -172.3924
+          "cumulative_net_buy_trn": -174.342
         },
         {
           "date": "2026-09-15",
           "daily_net_buy_trn": -1.5458,
-          "cumulative_net_buy_trn": -173.9382
+          "cumulative_net_buy_trn": -175.8878
         },
         {
           "date": "2026-09-16",
           "daily_net_buy_trn": -1.6726,
-          "cumulative_net_buy_trn": -175.6108
+          "cumulative_net_buy_trn": -177.5604
         },
         {
           "date": "2026-09-17",
           "daily_net_buy_trn": -1.5674,
-          "cumulative_net_buy_trn": -177.1782
+          "cumulative_net_buy_trn": -179.1278
         }
       ],
       "ownership": [
@@ -120602,7 +120278,7 @@
       ],
       "source": "GitHub CSV 외국인 순매수 보존자료",
       "latest_daily_net_buy_trn": -1.5674,
-      "cumulative_net_buy_trn": -177.1782,
+      "cumulative_net_buy_trn": -179.1278,
       "net_buy_5d_trn": -10.4205,
       "net_buy_20d_trn": -21.3218,
       "samsung_foreign_ownership_pct": 46.81,
@@ -120628,7 +120304,7 @@
         "streak_days": 7,
         "streak_direction": "순매도",
         "reversal_state": "순매도 지속",
-        "observation_count": 331,
+        "observation_count": 332,
         "source": "GitHub CSV 외국인 순매수 보존자료"
       },
       "net_buy_1d_trn": -1.5674,
@@ -120698,8 +120374,8 @@
           "latest_reference_date": "2026-06-01",
           "key": "SAMSUNG",
           "name": "삼성전자",
-          "price_return_5d_pct": 17.338,
-          "price_return_20d_pct": -0.2481,
+          "price_return_5d_pct": 14.5284,
+          "price_return_20d_pct": -10.3211,
           "status": "컨센서스 스냅샷 축적 중"
         },
         {
@@ -120707,8 +120383,8 @@
           "latest_reference_date": "2026-06-01",
           "key": "SKHYNIX",
           "name": "SK하이닉스",
-          "price_return_5d_pct": 26.9706,
-          "price_return_20d_pct": 5.7753,
+          "price_return_5d_pct": 25.3398,
+          "price_return_20d_pct": -7.5215,
           "status": "컨센서스 스냅샷 축적 중"
         }
       ],
@@ -120729,12 +120405,12 @@
   "macro_context": {
     "usdkrw": {
       "date": "2026-12-03",
-      "close": 1321.65,
-      "change_1d_pct": -0.4392,
-      "change_5d_pct": -1.5875,
-      "realized_vol_20d_pct": 8.8776,
+      "close": 1319.61,
+      "change_1d_pct": -0.5929,
+      "change_5d_pct": -1.7394,
+      "realized_vol_20d_pct": 8.9791,
       "previous_realized_vol_20d_pct": 10.1222,
-      "vol_change_5d_pp": -1.2446,
+      "vol_change_5d_pp": -1.1431,
       "stable": true,
       "risk": false,
       "source": "Yahoo Finance chart API",
@@ -120775,7 +120451,7 @@
         "name": "환율·변동성",
         "confirmed": false,
         "partial": true,
-        "short": "원/달러 5일 -1.5875% · 실제 VKOSPI 당일 하락/다일 전환 미확인"
+        "short": "원/달러 5일 -1.7394% · 실제 VKOSPI 당일 하락/다일 전환 미확인"
       },
       {
         "name": "가격 반응",
@@ -120785,7 +120461,7 @@
       }
     ],
     "note": "실제 VKOSPI와 실현변동성 대체값을 분리합니다. 단일 일간 하락은 부분 개선이며 게이트 점수에는 반영하지 않습니다.",
-    "updated_at": "2026-12-03T17:55:12+09:00"
+    "updated_at": "2026-12-04T05:39:43+09:00"
   },
   "positioning_analysis": {
     "institutional_snapshot": {
@@ -120805,17 +120481,17 @@
       "note": "6.1배는 투자자 수 비율이 아니라 기관 고객계좌의 익스포저 집계일 수 있다. 절대값보다 20배 이상에서 6배 수준으로 하락한 방향과 DRAM ASP·EPS 방향의 조합을 본다."
     },
     "daily_proxy": {
-      "score": 41.9024,
+      "score": 38.8826,
       "state": "디레버리징·비관",
       "coverage_pct": 35,
       "components": [
         {
           "name": "한국 외국인 수급·지분율",
-          "score": 45.9433,
+          "score": 45.9023,
           "weight": 25,
           "available": true,
           "detail": {
-            "flow_20d_percentile": 25.641,
+            "flow_20d_percentile": 25.5591,
             "ownership_change_percentile": 66.2455,
             "latest_20d_net_buy_trn": -21.3218,
             "source": "GitHub CSV 외국인 순매수 보존자료"
@@ -120843,7 +120519,7 @@
         },
         {
           "name": "메모리·SOX 상승 확산도",
-          "score": 31.8,
+          "score": 21.3333,
           "weight": 10,
           "available": true,
           "detail": {
@@ -120873,7 +120549,7 @@
       "삼성전자 KRX 공매도 거래: get_shorting_value_by_date: '거래대금' / get_shorting_volume_by_date: '거래량'",
       "SK하이닉스 KRX 공매도 거래: get_shorting_value_by_date: '거래대금' / get_shorting_volume_by_date: '거래량'"
     ],
-    "updated_at": "2026-12-03T17:55:12+09:00"
+    "updated_at": "2026-12-04T05:39:43+09:00"
   },
   "mid_cycle_clock": {
     "available": true,
@@ -120882,14 +120558,14 @@
     "judgement": "미드사이클 바닥 접근",
     "interpretation": "세 조건 중 두 가지가 충족됐습니다. 남은 조건이 채워지는 동안 전저점 방어와 SOX 상대강도 회복을 확인합니다. DRAM 가격과 EPS 방향이 상향인 현재 조합은 확정적 다운사이클보다 포지션·밸류에이션 조정 가설을 지지합니다.",
     "peak_date": "2026-06-22",
-    "current_date": "2026-12-02",
+    "current_date": "2026-12-03",
     "peak_close": 14634.7197,
-    "current_close": 9626.7998,
-    "drawdown_pct": -34.2194,
-    "trading_days_since_peak": 114,
-    "calendar_weeks_since_peak": 23.2857,
-    "spx_return_since_sox_peak_pct": -0.9572,
-    "sox_relative_return_vs_spx_pct": -33.2622,
+    "current_close": 9963.9277,
+    "drawdown_pct": -31.9158,
+    "trading_days_since_peak": 115,
+    "calendar_weeks_since_peak": 23.4286,
+    "spx_return_since_sox_peak_pct": -0.9535,
+    "sox_relative_return_vs_spx_pct": -30.9623,
     "relative_pe_to_spx_snapshot": 1.1,
     "relative_pe_reference_date": "2026-07-20",
     "relative_pe_is_manual": true,
@@ -120898,18 +120574,18 @@
         "name": "낙폭",
         "confirmed": true,
         "partial": false,
-        "current": -34.2194,
+        "current": -31.9158,
         "target": -13.0,
-        "text": "현재 -34.2194% · 역사 평균 -13.0%",
+        "text": "현재 -31.9158% · 역사 평균 -13.0%",
         "update_mode": "daily"
       },
       {
         "name": "기간",
         "confirmed": true,
         "partial": false,
-        "current": 23.2857,
+        "current": 23.4286,
         "target": 6.0,
-        "text": "현재 23.2857주 · 중간값 6.0주",
+        "text": "현재 23.4286주 · 중간값 6.0주",
         "update_mode": "daily"
       },
       {
@@ -120965,53 +120641,53 @@
       "not_in_trend_rebound_gate_score": true
     },
     "not_in_trend_rebound_gate_score": true,
-    "updated_at": "2026-12-03T17:55:12+09:00"
+    "updated_at": "2026-12-04T05:39:43+09:00"
   },
   "date_alignment": {
-    "kospi_price_date": "2026-12-03",
+    "kospi_price_date": "2026-12-02",
     "individual_flow_date": "2026-09-17",
     "aligned": true
   },
   "data_freshness": {
-    "checked_at": "2026-12-03T17:55:31+09:00",
+    "checked_at": "2026-12-04T05:39:58+09:00",
     "assets": {
       "KOSPI": {
-        "date": "2026-12-03",
+        "date": "2026-12-02",
         "expected_close_date": "2026-12-03",
-        "business_days_late": 0,
-        "stale": false,
+        "business_days_late": 1,
+        "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSPI&page=1"
       },
       "KOSDAQ": {
-        "date": "2026-12-03",
+        "date": "2026-12-02",
         "expected_close_date": "2026-12-03",
-        "business_days_late": 0,
-        "stale": false,
+        "business_days_late": 1,
+        "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSDAQ&page=1"
       },
       "SAMSUNG": {
-        "date": "2026-12-03",
+        "date": "2026-12-02",
         "expected_close_date": "2026-12-03",
-        "business_days_late": 0,
-        "stale": false,
+        "business_days_late": 1,
+        "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=005930&page=1"
       },
       "SKHYNIX": {
-        "date": "2026-12-03",
+        "date": "2026-12-02",
         "expected_close_date": "2026-12-03",
-        "business_days_late": 0,
-        "stale": false,
+        "business_days_late": 1,
+        "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=000660&page=1"
       },
       "SOX": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "expected_close_date": "2026-12-02",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API"
       },
       "NDX": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "expected_close_date": "2026-12-02",
         "business_days_late": 0,
         "stale": false,
@@ -121025,7 +120701,7 @@
         "source": "Yahoo Finance chart API"
       },
       "SPX": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "expected_close_date": "2026-12-02",
         "business_days_late": 0,
         "stale": false,
@@ -121039,17 +120715,17 @@
         "source": "Yahoo Finance chart API"
       },
       "MU": {
-        "date": "2026-12-02",
+        "date": "2026-12-03",
         "expected_close_date": "2026-12-02",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API"
       },
       "SNDK": {
-        "date": "2026-11-19",
+        "date": "2026-12-03",
         "expected_close_date": "2026-12-02",
-        "business_days_late": 9,
-        "stale": true,
+        "business_days_late": 0,
+        "stale": false,
         "source": "Yahoo Finance chart API"
       },
       "VKOSPI": {
@@ -121061,7 +120737,10 @@
       }
     },
     "delayed": [
-      "Sandisk 2026-11-19 (예상 2026-12-02, 9거래일 지연)",
+      "KOSPI 2026-12-02 (예상 2026-12-03, 1거래일 지연)",
+      "KOSDAQ 2026-12-02 (예상 2026-12-03, 1거래일 지연)",
+      "삼성전자 2026-12-02 (예상 2026-12-03, 1거래일 지연)",
+      "SK하이닉스 2026-12-02 (예상 2026-12-03, 1거래일 지연)",
       "VKOSPI 2026-07-20 (예상 2026-12-03, 98거래일 지연)"
     ]
   },
@@ -121111,11 +120790,11 @@
     },
     "stale": true,
     "refresh_error": {
-      "gold": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1780736132&period2=1796374532&interval=1d",
-      "copper": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1780736132&period2=1796374532&interval=1d",
-      "dxy": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1780736132&period2=1796374532&interval=1d",
-      "vix": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1780736132&period2=1796374532&interval=1d",
-      "oil": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1780736132&period2=1796374532&interval=1d",
+      "gold": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1780778398&period2=1796416798&interval=1d",
+      "copper": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1780778398&period2=1796416798&interval=1d",
+      "dxy": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1780778398&period2=1796416798&interval=1d",
+      "vix": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1780778398&period2=1796416798&interval=1d",
+      "oil": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1780778398&period2=1796416798&interval=1d",
       "bei10": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
       "real30": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
       "hy": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)"
