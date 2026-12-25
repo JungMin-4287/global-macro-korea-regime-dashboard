@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:40:36+09:00",
+  "generated_at": "2026-12-25T23:40:34+09:00",
   "status": "ok",
   "methodology": {
     "disparity_ratio": "현재가 ÷ 이동평균 × 100",
@@ -69107,33 +69107,33 @@
       "type": "macro",
       "date": "2026-12-25",
       "source": "Yahoo Finance chart API",
-      "close": 1342.13,
-      "change_pct": 0.44,
-      "current_drawdown_pct": -13.6605,
+      "close": 1342.14,
+      "change_pct": 0.4408,
+      "current_drawdown_pct": -13.6599,
       "mdd_252_pct": -15.6174,
-      "sma30": 1332.082,
-      "ratio30": 100.7543,
-      "dev30": 0.7543,
+      "sma30": 1332.0823,
+      "ratio30": 100.755,
+      "dev30": 0.755,
       "ratio30_percentile_3y": 65.2116,
-      "sma50": 1333.624,
-      "ratio50": 100.6378,
-      "dev50": 0.6378,
+      "sma50": 1333.6242,
+      "ratio50": 100.6385,
+      "dev50": 0.6385,
       "ratio50_percentile_3y": 55.1587,
-      "sma60": 1334.7483,
-      "ratio60": 100.553,
-      "dev60": 0.553,
+      "sma60": 1334.7485,
+      "ratio60": 100.5538,
+      "dev60": 0.5538,
       "ratio60_percentile_3y": 48.6772,
-      "sma100": 1350.6602,
-      "ratio100": 99.3684,
-      "dev100": -0.6316,
+      "sma100": 1350.6603,
+      "ratio100": 99.3692,
+      "dev100": -0.6308,
       "ratio100_percentile_3y": 33.5979,
-      "sma120": 1369.0125,
-      "ratio120": 98.0364,
-      "dev120": -1.9636,
-      "ratio120_percentile_3y": 25.3968,
+      "sma120": 1369.0126,
+      "ratio120": 98.0371,
+      "dev120": -1.9629,
+      "ratio120_percentile_3y": 25.5291,
       "sma200": 1422.7342,
-      "ratio200": 94.3346,
-      "dev200": -5.6654,
+      "ratio200": 94.3353,
+      "dev200": -5.6647,
       "ratio200_percentile_3y": 11.7725,
       "rebound_3d": true,
       "history": [
@@ -80557,25 +80557,25 @@
         },
         {
           "date": "2026-12-25",
-          "close": 1342.13,
-          "sma30": 1332.082,
-          "sma50": 1333.624,
-          "sma60": 1334.7483,
-          "sma100": 1350.6602,
-          "sma120": 1369.0125,
+          "close": 1342.14,
+          "sma30": 1332.0823,
+          "sma50": 1333.6242,
+          "sma60": 1334.7485,
+          "sma100": 1350.6603,
+          "sma120": 1369.0126,
           "sma200": 1422.7342,
-          "ratio30": 100.7543,
-          "ratio50": 100.6378,
-          "ratio60": 100.553,
-          "ratio100": 99.3684,
-          "ratio120": 98.0364,
-          "ratio200": 94.3346,
-          "drawdown": -13.6605,
-          "rsi14": 55.2838,
-          "macd": 1.4154,
-          "macd_signal": -0.441,
-          "macd_hist": 1.8564,
-          "sigma20": 1.216
+          "ratio30": 100.755,
+          "ratio50": 100.6385,
+          "ratio60": 100.5538,
+          "ratio100": 99.3692,
+          "ratio120": 98.0371,
+          "ratio200": 94.3353,
+          "drawdown": -13.6599,
+          "rsi14": 55.2891,
+          "macd": 1.4162,
+          "macd_signal": -0.4408,
+          "macd_hist": 1.857,
+          "sigma20": 1.2168
         }
       ],
       "disparity_interpretation": {
@@ -80586,11 +80586,11 @@
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 55.2838,
-        "macd": 1.4154,
-        "macd_signal": -0.441,
-        "macd_hist": 1.8564,
-        "sigma20": 1.216,
+        "rsi14": 55.2891,
+        "macd": 1.4162,
+        "macd_signal": -0.4408,
+        "macd_hist": 1.857,
+        "sigma20": 1.2168,
         "score": 4,
         "state": "기술 반등 확인",
         "checks": {
@@ -121266,12 +121266,12 @@
   "macro_context": {
     "usdkrw": {
       "date": "2026-12-25",
-      "close": 1342.13,
-      "change_1d_pct": 0.44,
-      "change_5d_pct": 0.2487,
-      "realized_vol_20d_pct": 9.8198,
+      "close": 1342.14,
+      "change_1d_pct": 0.4408,
+      "change_5d_pct": 0.2495,
+      "realized_vol_20d_pct": 9.8203,
       "previous_realized_vol_20d_pct": 9.4938,
-      "vol_change_5d_pp": 0.326,
+      "vol_change_5d_pp": 0.3265,
       "stable": false,
       "risk": false,
       "source": "Yahoo Finance chart API",
@@ -121312,7 +121312,7 @@
         "name": "환율·변동성",
         "confirmed": false,
         "partial": true,
-        "short": "원/달러 5일 0.2487% · 실제 VKOSPI 당일 하락/다일 전환 미확인"
+        "short": "원/달러 5일 0.2495% · 실제 VKOSPI 당일 하락/다일 전환 미확인"
       },
       {
         "name": "가격 반응",
@@ -121322,7 +121322,7 @@
       }
     ],
     "note": "실제 VKOSPI와 실현변동성 대체값을 분리합니다. 단일 일간 하락은 부분 개선이며 게이트 점수에는 반영하지 않습니다.",
-    "updated_at": "2026-12-25T21:40:36+09:00"
+    "updated_at": "2026-12-25T23:40:34+09:00"
   },
   "positioning_analysis": {
     "institutional_snapshot": {
@@ -121411,7 +121411,7 @@
     },
     "not_in_regime_score": true,
     "errors": [],
-    "updated_at": "2026-12-25T21:40:36+09:00"
+    "updated_at": "2026-12-25T23:40:34+09:00"
   },
   "mid_cycle_clock": {
     "available": true,
@@ -121503,7 +121503,7 @@
       "not_in_trend_rebound_gate_score": true
     },
     "not_in_trend_rebound_gate_score": true,
-    "updated_at": "2026-12-25T21:40:36+09:00"
+    "updated_at": "2026-12-25T23:40:34+09:00"
   },
   "date_alignment": {
     "kospi_price_date": "2026-12-24",
@@ -121511,7 +121511,7 @@
     "aligned": true
   },
   "data_freshness": {
-    "checked_at": "2026-12-25T21:41:03+09:00",
+    "checked_at": "2026-12-25T23:40:59+09:00",
     "assets": {
       "KOSPI": {
         "date": "2026-12-24",
@@ -121653,11 +121653,11 @@
     },
     "stale": true,
     "refresh_error": {
-      "gold": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1782650463&period2=1798288863&interval=1d",
-      "copper": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1782650464&period2=1798288864&interval=1d",
-      "dxy": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1782650464&period2=1798288864&interval=1d",
-      "vix": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1782650464&period2=1798288864&interval=1d",
-      "oil": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1782650464&period2=1798288864&interval=1d",
+      "gold": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1782657659&period2=1798296059&interval=1d",
+      "copper": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1782657660&period2=1798296060&interval=1d",
+      "dxy": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1782657660&period2=1798296060&interval=1d",
+      "vix": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1782657660&period2=1798296060&interval=1d",
+      "oil": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1782657660&period2=1798296060&interval=1d",
       "bei10": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
       "real30": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
       "hy": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)"
