@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:00:41+09:00",
+  "generated_at": "2026-12-30T23:03:26+09:00",
   "status": "ok",
   "methodology": {
     "disparity_ratio": "현재가 ÷ 이동평균 × 100",
@@ -20,34 +20,34 @@
       "type": "index",
       "date": "2026-12-30",
       "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSPI&page=1",
-      "close": 5168.7598,
-      "change_pct": -1.3302,
-      "current_drawdown_pct": -43.2911,
+      "close": 5177.7998,
+      "change_pct": -1.1576,
+      "current_drawdown_pct": -43.1919,
       "mdd_252_pct": -48.4614,
-      "sma30": 5130.745,
-      "ratio30": 100.7409,
-      "dev30": 0.7409,
-      "ratio30_percentile_3y": 43.7831,
-      "sma50": 5270.0294,
-      "ratio50": 98.0784,
-      "dev50": -1.9216,
-      "ratio50_percentile_3y": 25.5291,
-      "sma60": 5414.0685,
-      "ratio60": 95.4691,
-      "dev60": -4.5309,
-      "ratio60_percentile_3y": 16.9312,
-      "sma100": 5958.188,
-      "ratio100": 86.7505,
-      "dev100": -13.2495,
+      "sma30": 5131.0463,
+      "ratio30": 100.9112,
+      "dev30": 0.9112,
+      "ratio30_percentile_3y": 44.8413,
+      "sma50": 5270.2102,
+      "ratio50": 98.2466,
+      "dev50": -1.7534,
+      "ratio50_percentile_3y": 26.7196,
+      "sma60": 5414.2192,
+      "ratio60": 95.6334,
+      "dev60": -4.3666,
+      "ratio60_percentile_3y": 17.328,
+      "sma100": 5958.2784,
+      "ratio100": 86.9009,
+      "dev100": -13.0991,
       "ratio100_percentile_3y": 7.0106,
-      "sma120": 6086.3001,
-      "ratio120": 84.9245,
-      "dev120": -15.0755,
+      "sma120": 6086.3754,
+      "ratio120": 85.072,
+      "dev120": -14.928,
       "ratio120_percentile_3y": 7.4074,
-      "sma200": 6477.5358,
-      "ratio200": 79.7952,
-      "dev200": -20.2048,
-      "ratio200_percentile_3y": 2.6455,
+      "sma200": 6477.581,
+      "ratio200": 79.9342,
+      "dev200": -20.0658,
+      "ratio200_percentile_3y": 2.7778,
       "rebound_3d": true,
       "history": [
         {
@@ -11470,40 +11470,40 @@
         },
         {
           "date": "2026-12-30",
-          "close": 5168.7598,
-          "sma30": 5130.745,
-          "sma50": 5270.0294,
-          "sma60": 5414.0685,
-          "sma100": 5958.188,
-          "sma120": 6086.3001,
-          "sma200": 6477.5358,
-          "ratio30": 100.7409,
-          "ratio50": 98.0784,
-          "ratio60": 95.4691,
-          "ratio100": 86.7505,
-          "ratio120": 84.9245,
-          "ratio200": 79.7952,
-          "drawdown": -43.2911,
-          "rsi14": 48.249,
-          "macd": -26.1234,
-          "macd_signal": -43.8595,
-          "macd_hist": 17.7361,
-          "sigma20": -0.3979
+          "close": 5177.7998,
+          "sma30": 5131.0463,
+          "sma50": 5270.2102,
+          "sma60": 5414.2192,
+          "sma100": 5958.2784,
+          "sma120": 6086.3754,
+          "sma200": 6477.581,
+          "ratio30": 100.9112,
+          "ratio50": 98.2466,
+          "ratio60": 95.6334,
+          "ratio100": 86.9009,
+          "ratio120": 85.072,
+          "ratio200": 79.9342,
+          "drawdown": -43.1919,
+          "rsi14": 48.5355,
+          "macd": -25.4022,
+          "macd_signal": -43.7152,
+          "macd_hist": 18.313,
+          "sigma20": -0.3246
         }
       ],
       "disparity_interpretation": {
         "zone": "조정 국면",
         "headline": "현재 구간: 조정 국면",
-        "summary": "50일 이격도 98.1(-1.9%), 120일 이격도 84.9(-15.1%). 120일선 아래로 중기 추세도 훼손. 60일 이격도는 95.5로 장표상 과거 극단 구간 90과 비교합니다.",
+        "summary": "50일 이격도 98.2(-1.8%), 120일 이격도 85.1(-14.9%). 120일선 아래로 중기 추세도 훼손. 60일 이격도는 95.6로 장표상 과거 극단 구간 90과 비교합니다.",
         "action": "과매도 반등이 시작됐지만 5·20일선 회복과 외국인 수급 반전이 추가 확인 조건입니다."
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 48.249,
-        "macd": -26.1234,
-        "macd_signal": -43.8595,
-        "macd_hist": 17.7361,
-        "sigma20": -0.3979,
+        "rsi14": 48.5355,
+        "macd": -25.4022,
+        "macd_signal": -43.7152,
+        "macd_hist": 18.313,
+        "sigma20": -0.3246,
         "score": 0,
         "state": "하락 추세·확인 필요",
         "checks": {
@@ -11518,7 +11518,7 @@
       "score": 4,
       "freshness": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-29",
+        "expected_close_date": "2026-12-30",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSPI&page=1"
@@ -11529,34 +11529,34 @@
       "type": "index",
       "date": "2026-12-30",
       "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSDAQ&page=1",
-      "close": 777.37,
-      "change_pct": 2.0438,
-      "current_drawdown_pct": -36.6023,
+      "close": 779.11,
+      "change_pct": 2.2722,
+      "current_drawdown_pct": -36.4604,
       "mdd_252_pct": -48.1765,
-      "sma30": 717.891,
-      "ratio30": 108.2852,
-      "dev30": 8.2852,
-      "ratio30_percentile_3y": 96.5608,
-      "sma50": 715.3034,
-      "ratio50": 108.677,
-      "dev50": 8.677,
-      "ratio50_percentile_3y": 95.2381,
-      "sma60": 735.5392,
-      "ratio60": 105.6871,
-      "dev60": 5.6871,
-      "ratio60_percentile_3y": 79.4974,
-      "sma100": 773.9927,
-      "ratio100": 100.4363,
-      "dev100": 0.4363,
-      "ratio100_percentile_3y": 50.7937,
-      "sma120": 772.1676,
-      "ratio120": 100.6737,
-      "dev120": 0.6737,
-      "ratio120_percentile_3y": 53.1746,
-      "sma200": 896.6278,
-      "ratio200": 86.6993,
-      "dev200": -13.3007,
-      "ratio200_percentile_3y": 20.6349,
+      "sma30": 717.949,
+      "ratio30": 108.5188,
+      "dev30": 8.5188,
+      "ratio30_percentile_3y": 96.6931,
+      "sma50": 715.3382,
+      "ratio50": 108.9149,
+      "dev50": 8.9149,
+      "ratio50_percentile_3y": 95.5026,
+      "sma60": 735.5682,
+      "ratio60": 105.9195,
+      "dev60": 5.9195,
+      "ratio60_percentile_3y": 81.2169,
+      "sma100": 774.0101,
+      "ratio100": 100.6589,
+      "dev100": 0.6589,
+      "ratio100_percentile_3y": 52.1164,
+      "sma120": 772.1821,
+      "ratio120": 100.8972,
+      "dev120": 0.8972,
+      "ratio120_percentile_3y": 53.7037,
+      "sma200": 896.6365,
+      "ratio200": 86.8925,
+      "dev200": -13.1075,
+      "ratio200_percentile_3y": 20.8995,
       "rebound_3d": true,
       "history": [
         {
@@ -22979,40 +22979,40 @@
         },
         {
           "date": "2026-12-30",
-          "close": 777.37,
-          "sma30": 717.891,
-          "sma50": 715.3034,
-          "sma60": 735.5392,
-          "sma100": 773.9927,
-          "sma120": 772.1676,
-          "sma200": 896.6278,
-          "ratio30": 108.2852,
-          "ratio50": 108.677,
-          "ratio60": 105.6871,
-          "ratio100": 100.4363,
-          "ratio120": 100.6737,
-          "ratio200": 86.6993,
-          "drawdown": -36.6023,
-          "rsi14": 61.6634,
-          "macd": 11.8523,
-          "macd_signal": 8.3124,
-          "macd_hist": 3.5398,
-          "sigma20": 2.2845
+          "close": 779.11,
+          "sma30": 717.949,
+          "sma50": 715.3382,
+          "sma60": 735.5682,
+          "sma100": 774.0101,
+          "sma120": 772.1821,
+          "sma200": 896.6365,
+          "ratio30": 108.5188,
+          "ratio50": 108.9149,
+          "ratio60": 105.9195,
+          "ratio100": 100.6589,
+          "ratio120": 100.8972,
+          "ratio200": 86.8925,
+          "drawdown": -36.4604,
+          "rsi14": 61.9935,
+          "macd": 11.9911,
+          "macd_signal": 8.3402,
+          "macd_hist": 3.6509,
+          "sigma20": 2.3528
         }
       ],
       "disparity_interpretation": {
         "zone": "상승 추세 확장",
         "headline": "현재 구간: 상승 추세 확장",
-        "summary": "50일 이격도 108.7(+8.7%), 120일 이격도 100.7(+0.7%). 120일선 위로 중기 추세는 유지.",
+        "summary": "50일 이격도 108.9(+8.9%), 120일 이격도 100.9(+0.9%). 120일선 위로 중기 추세는 유지.",
         "action": "추세와 시장 폭이 같은 방향인지 확인하는 중립 구간입니다."
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 61.6634,
-        "macd": 11.8523,
-        "macd_signal": 8.3124,
-        "macd_hist": 3.5398,
-        "sigma20": 2.2845,
+        "rsi14": 61.9935,
+        "macd": 11.9911,
+        "macd_signal": 8.3402,
+        "macd_hist": 3.6509,
+        "sigma20": 2.3528,
         "score": 4,
         "state": "기술 반등 확인",
         "checks": {
@@ -23027,7 +23027,7 @@
       "score": 3,
       "freshness": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-29",
+        "expected_close_date": "2026-12-30",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSDAQ&page=1"
@@ -23038,33 +23038,33 @@
       "type": "stock",
       "date": "2026-12-30",
       "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=005930&page=1",
-      "close": 175700.0,
-      "change_pct": -2.9818,
-      "current_drawdown_pct": -51.531,
+      "close": 176100.0,
+      "change_pct": -2.7609,
+      "current_drawdown_pct": -51.4207,
       "mdd_252_pct": -52.9103,
-      "sma30": 183113.3333,
-      "ratio30": 95.9515,
-      "dev30": -4.0485,
-      "ratio30_percentile_3y": 20.2381,
-      "sma50": 194670.0,
-      "ratio50": 90.2553,
-      "dev50": -9.7447,
+      "sma30": 183126.6667,
+      "ratio30": 96.1629,
+      "dev30": -3.8371,
+      "ratio30_percentile_3y": 20.8995,
+      "sma50": 194678.0,
+      "ratio50": 90.4571,
+      "dev50": -9.5429,
       "ratio50_percentile_3y": 15.7407,
-      "sma60": 201758.3333,
-      "ratio60": 87.0844,
-      "dev60": -12.9156,
-      "ratio60_percentile_3y": 13.0952,
-      "sma100": 225255.0,
-      "ratio100": 78.0005,
-      "dev100": -21.9995,
-      "ratio100_percentile_3y": 4.6296,
-      "sma120": 230237.5,
-      "ratio120": 76.3125,
-      "dev120": -23.6875,
-      "ratio120_percentile_3y": 4.8942,
-      "sma200": 242079.75,
-      "ratio200": 72.5794,
-      "dev200": -27.4206,
+      "sma60": 201765.0,
+      "ratio60": 87.2798,
+      "dev60": -12.7202,
+      "ratio60_percentile_3y": 13.4921,
+      "sma100": 225259.0,
+      "ratio100": 78.1767,
+      "dev100": -21.8233,
+      "ratio100_percentile_3y": 4.7619,
+      "sma120": 230240.8333,
+      "ratio120": 76.4851,
+      "dev120": -23.5149,
+      "ratio120_percentile_3y": 5.0265,
+      "sma200": 242081.75,
+      "ratio200": 72.744,
+      "dev200": -27.256,
       "ratio200_percentile_3y": 1.455,
       "rebound_3d": false,
       "history": [
@@ -34488,40 +34488,40 @@
         },
         {
           "date": "2026-12-30",
-          "close": 175700.0,
-          "sma30": 183113.3333,
-          "sma50": 194670.0,
-          "sma60": 201758.3333,
-          "sma100": 225255.0,
-          "sma120": 230237.5,
-          "sma200": 242079.75,
-          "ratio30": 95.9515,
-          "ratio50": 90.2553,
-          "ratio60": 87.0844,
-          "ratio100": 78.0005,
-          "ratio120": 76.3125,
-          "ratio200": 72.5794,
-          "drawdown": -51.531,
-          "rsi14": 42.7609,
-          "macd": -4582.0639,
-          "macd_signal": -5616.4083,
-          "macd_hist": 1034.3444,
-          "sigma20": -0.9314
+          "close": 176100.0,
+          "sma30": 183126.6667,
+          "sma50": 194678.0,
+          "sma60": 201765.0,
+          "sma100": 225259.0,
+          "sma120": 230240.8333,
+          "sma200": 242081.75,
+          "ratio30": 96.1629,
+          "ratio50": 90.4571,
+          "ratio60": 87.2798,
+          "ratio100": 78.1767,
+          "ratio120": 76.4851,
+          "ratio200": 72.744,
+          "drawdown": -51.4207,
+          "rsi14": 43.0049,
+          "macd": -4550.1551,
+          "macd_signal": -5610.0265,
+          "macd_hist": 1059.8715,
+          "sigma20": -0.8799
         }
       ],
       "disparity_interpretation": {
         "zone": "강한 조정",
         "headline": "기술적 구간: 강한 조정 · 트레이딩 판정: 실적 전 탐색매수",
-        "summary": "30일 이격도 96.0(-4.0%), 50일 90.3(-9.7%), 120일 76.3(-23.7%). 252일 고점 대비 -51.5%",
+        "summary": "30일 이격도 96.2(-3.8%), 50일 90.5(-9.5%), 120일 76.5(-23.5%). 252일 고점 대비 -51.4%",
         "action": "과매도여도 낙하 중입니다. 갭하락 회복, 전저점 방어, 외국인 순매수 전환 전에는 탐색매수만 허용합니다. 하나증권 자료의 과매도 근거는 가점으로만 사용합니다. 현재 확인 2개(SOX 대비 5일 상대강도 개선, 외국인 지분율 20일 상승). 추가 확인: 3거래일 반전, KOSPI 외국인 5일 순매수, 빅테크 CAPEX·클라우드 상향. 허용 비중: 예정 비중의 10~15% 이내."
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 42.7609,
-        "macd": -4582.0639,
-        "macd_signal": -5616.4083,
-        "macd_hist": 1034.3444,
-        "sigma20": -0.9314,
+        "rsi14": 43.0049,
+        "macd": -4550.1551,
+        "macd_signal": -5610.0265,
+        "macd_hist": 1059.8715,
+        "sigma20": -0.8799,
         "score": 0,
         "state": "하락 추세·확인 필요",
         "checks": {
@@ -34552,7 +34552,7 @@
       },
       "freshness": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-29",
+        "expected_close_date": "2026-12-30",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=005930&page=1"
@@ -34563,33 +34563,33 @@
       "type": "stock",
       "date": "2026-12-30",
       "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=000660&page=1",
-      "close": 1119000.0,
-      "change_pct": -3.2844,
-      "current_drawdown_pct": -61.665,
+      "close": 1124000.0,
+      "change_pct": -2.8522,
+      "current_drawdown_pct": -61.4937,
       "mdd_252_pct": -64.7139,
-      "sma30": 1186166.6667,
-      "ratio30": 94.3375,
-      "dev30": -5.6625,
-      "ratio30_percentile_3y": 19.709,
-      "sma50": 1228020.0,
-      "ratio50": 91.1223,
-      "dev50": -8.8777,
-      "ratio50_percentile_3y": 16.9312,
-      "sma60": 1267983.3333,
-      "ratio60": 88.2504,
-      "dev60": -11.7496,
-      "ratio60_percentile_3y": 14.0212,
-      "sma100": 1438750.0,
-      "ratio100": 77.7758,
-      "dev100": -22.2242,
-      "ratio100_percentile_3y": 4.3651,
-      "sma120": 1502158.3333,
-      "ratio120": 74.4928,
-      "dev120": -25.5072,
+      "sma30": 1186333.3333,
+      "ratio30": 94.7457,
+      "dev30": -5.2543,
+      "ratio30_percentile_3y": 20.3704,
+      "sma50": 1228120.0,
+      "ratio50": 91.522,
+      "dev50": -8.478,
+      "ratio50_percentile_3y": 17.4603,
+      "sma60": 1268066.6667,
+      "ratio60": 88.6389,
+      "dev60": -11.3611,
+      "ratio60_percentile_3y": 14.418,
+      "sma100": 1438800.0,
+      "ratio100": 78.1207,
+      "dev100": -21.8793,
+      "ratio100_percentile_3y": 4.6296,
+      "sma120": 1502200.0,
+      "ratio120": 74.8236,
+      "dev120": -25.1764,
       "ratio120_percentile_3y": 4.8942,
-      "sma200": 1567100.0,
-      "ratio200": 71.4058,
-      "dev200": -28.5942,
+      "sma200": 1567125.0,
+      "ratio200": 71.7237,
+      "dev200": -28.2763,
       "ratio200_percentile_3y": 0.5291,
       "rebound_3d": false,
       "history": [
@@ -46013,40 +46013,40 @@
         },
         {
           "date": "2026-12-30",
-          "close": 1119000.0,
-          "sma30": 1186166.6667,
-          "sma50": 1228020.0,
-          "sma60": 1267983.3333,
-          "sma100": 1438750.0,
-          "sma120": 1502158.3333,
-          "sma200": 1567100.0,
-          "ratio30": 94.3375,
-          "ratio50": 91.1223,
-          "ratio60": 88.2504,
-          "ratio100": 77.7758,
-          "ratio120": 74.4928,
-          "ratio200": 71.4058,
-          "drawdown": -61.665,
-          "rsi14": 41.9119,
-          "macd": -25126.1067,
-          "macd_signal": -20142.804,
-          "macd_hist": -4983.3027,
-          "sigma20": -1.6647
+          "close": 1124000.0,
+          "sma30": 1186333.3333,
+          "sma50": 1228120.0,
+          "sma60": 1268066.6667,
+          "sma100": 1438800.0,
+          "sma120": 1502200.0,
+          "sma200": 1567125.0,
+          "ratio30": 94.7457,
+          "ratio50": 91.522,
+          "ratio60": 88.6389,
+          "ratio100": 78.1207,
+          "ratio120": 74.8236,
+          "ratio200": 71.7237,
+          "drawdown": -61.4937,
+          "rsi14": 42.2926,
+          "macd": -24727.2463,
+          "macd_signal": -20063.032,
+          "macd_hist": -4664.2143,
+          "sigma20": -1.5902
         }
       ],
       "disparity_interpretation": {
         "zone": "강한 조정",
         "headline": "기술적 구간: 강한 조정 · 트레이딩 판정: 매수 보류·탐색매수 근접",
-        "summary": "30일 이격도 94.3(-5.7%), 50일 91.1(-8.9%), 120일 74.5(-25.5%). 252일 고점 대비 -61.7%",
+        "summary": "30일 이격도 94.7(-5.3%), 50일 91.5(-8.5%), 120일 74.8(-25.2%). 252일 고점 대비 -61.5%",
         "action": "과매도여도 낙하 중입니다. 갭하락 회복, 전저점 방어, 외국인 순매수 전환 전에는 탐색매수만 허용합니다. 하나증권 자료의 과매도 근거는 가점으로만 사용합니다. 현재 확인 0개(없음). 추가 확인: 3거래일 반전, SOX 대비 5일 상대강도 개선, KOSPI 외국인 5일 순매수. 허용 비중: 확인 신호 전 대기."
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 41.9119,
-        "macd": -25126.1067,
-        "macd_signal": -20142.804,
-        "macd_hist": -4983.3027,
-        "sigma20": -1.6647,
+        "rsi14": 42.2926,
+        "macd": -24727.2463,
+        "macd_signal": -20063.032,
+        "macd_hist": -4664.2143,
+        "sigma20": -1.5902,
         "score": 0,
         "state": "하락 추세·확인 필요",
         "checks": {
@@ -46077,7 +46077,7 @@
       },
       "freshness": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-29",
+        "expected_close_date": "2026-12-30",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=000660&page=1"
@@ -69107,35 +69107,35 @@
       "type": "macro",
       "date": "2026-12-30",
       "source": "Yahoo Finance chart API",
-      "close": 1333.51,
-      "change_pct": -0.2715,
-      "current_drawdown_pct": -14.215,
+      "close": 1332.97,
+      "change_pct": -0.3119,
+      "current_drawdown_pct": -14.2498,
       "mdd_252_pct": -15.6174,
-      "sma30": 1331.8437,
-      "ratio30": 100.1251,
-      "dev30": 0.1251,
-      "ratio30_percentile_3y": 47.7513,
-      "sma50": 1333.5908,
-      "ratio50": 99.9939,
-      "dev50": -0.0061,
-      "ratio50_percentile_3y": 40.4762,
-      "sma60": 1334.3393,
-      "ratio60": 99.9378,
-      "dev60": -0.0622,
-      "ratio60_percentile_3y": 38.8889,
-      "sma100": 1349.0348,
-      "ratio100": 98.8492,
-      "dev100": -1.1508,
-      "ratio100_percentile_3y": 29.6296,
-      "sma120": 1366.2258,
-      "ratio120": 97.6054,
-      "dev120": -2.3946,
-      "ratio120_percentile_3y": 23.4127,
-      "sma200": 1421.0952,
-      "ratio200": 93.8368,
-      "dev200": -6.1632,
-      "ratio200_percentile_3y": 10.3175,
-      "rebound_3d": true,
+      "sma30": 1331.8257,
+      "ratio30": 100.0859,
+      "dev30": 0.0859,
+      "ratio30_percentile_3y": 46.5608,
+      "sma50": 1333.58,
+      "ratio50": 99.9543,
+      "dev50": -0.0457,
+      "ratio50_percentile_3y": 39.6825,
+      "sma60": 1334.3303,
+      "ratio60": 99.898,
+      "dev60": -0.102,
+      "ratio60_percentile_3y": 37.963,
+      "sma100": 1349.0294,
+      "ratio100": 98.8096,
+      "dev100": -1.1904,
+      "ratio100_percentile_3y": 28.836,
+      "sma120": 1366.2213,
+      "ratio120": 97.5662,
+      "dev120": -2.4338,
+      "ratio120_percentile_3y": 23.1481,
+      "sma200": 1421.0925,
+      "ratio200": 93.799,
+      "dev200": -6.201,
+      "ratio200_percentile_3y": 10.1852,
+      "rebound_3d": false,
       "history": [
         {
           "date": "2024-12-25",
@@ -80557,25 +80557,25 @@
         },
         {
           "date": "2026-12-30",
-          "close": 1333.51,
-          "sma30": 1331.8437,
-          "sma50": 1333.5908,
-          "sma60": 1334.3393,
-          "sma100": 1349.0348,
-          "sma120": 1366.2258,
-          "sma200": 1421.0952,
-          "ratio30": 100.1251,
-          "ratio50": 99.9939,
-          "ratio60": 99.9378,
-          "ratio100": 98.8492,
-          "ratio120": 97.6054,
-          "ratio200": 93.8368,
-          "drawdown": -14.215,
-          "rsi14": 49.9768,
-          "macd": 0.7748,
-          "macd_signal": -0.0718,
-          "macd_hist": 0.8466,
-          "sigma20": 0.3944
+          "close": 1332.97,
+          "sma30": 1331.8257,
+          "sma50": 1333.58,
+          "sma60": 1334.3303,
+          "sma100": 1349.0294,
+          "sma120": 1366.2213,
+          "sma200": 1421.0925,
+          "ratio30": 100.0859,
+          "ratio50": 99.9543,
+          "ratio60": 99.898,
+          "ratio100": 98.8096,
+          "ratio120": 97.5662,
+          "ratio200": 93.799,
+          "drawdown": -14.2498,
+          "rsi14": 49.6289,
+          "macd": 0.7317,
+          "macd_signal": -0.0805,
+          "macd_hist": 0.8121,
+          "sigma20": 0.346
         }
       ],
       "disparity_interpretation": {
@@ -80586,11 +80586,11 @@
       },
       "is_proxy": false,
       "technical_rebound": {
-        "rsi14": 49.9768,
-        "macd": 0.7748,
-        "macd_signal": -0.0718,
-        "macd_hist": 0.8466,
-        "sigma20": 0.3944,
+        "rsi14": 49.6289,
+        "macd": 0.7317,
+        "macd_signal": -0.0805,
+        "macd_hist": 0.8121,
+        "sigma20": 0.346,
         "score": 0,
         "state": "하락 추세·확인 필요",
         "checks": {
@@ -80601,11 +80601,11 @@
         },
         "note": "일봉 종가 기준. 4개 조건 중 가격·RSI·MACD 히스토그램·Sigma의 동시 개선을 확인"
       },
-      "signal": "과매도 접근",
-      "score": 3,
+      "signal": "추세 훼손",
+      "score": 2,
       "freshness": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-29",
+        "expected_close_date": "2026-12-30",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API"
@@ -92125,7 +92125,7 @@
       "type": "index",
       "date": "2026-12-30",
       "source": "Yahoo Finance chart API",
-      "close": 785.16,
+      "close": 786.79,
       "change_pct": 0.0,
       "current_drawdown_pct": 0.0,
       "mdd_252_pct": 0.0,
@@ -92157,7 +92157,7 @@
       "history": [
         {
           "date": "2026-12-30",
-          "close": 785.16,
+          "close": 786.79,
           "sma30": null,
           "sma50": null,
           "sma60": null,
@@ -92205,7 +92205,7 @@
       "score": 0,
       "freshness": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-29",
+        "expected_close_date": "2026-12-30",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API"
@@ -114158,7 +114158,7 @@
       "source": "Investing.com KOSPI Volatility 화면; 사용자 제공 스크린샷",
       "close": 86.91,
       "change_pct": -0.26,
-      "current_drawdown_pct": -63.1698,
+      "current_drawdown_pct": -63.2255,
       "mdd_252_pct": -74.8426,
       "sma30": null,
       "ratio30": null,
@@ -114189,34 +114189,34 @@
       "disparity_interpretation": {
         "zone": "고변동성 구간",
         "headline": "현재 구간: 고변동성 구간",
-        "summary": "VKOSPI 38.14, 20일 평균 53.96, 50일 평균 54.11, 3년 수준 백분위 72.5%. 실제 VKOSPI가 아닌 실현변동성 대체치",
+        "summary": "VKOSPI 38.09, 20일 평균 53.95, 50일 평균 54.11, 3년 수준 백분위 72.4%. 실제 VKOSPI가 아닌 실현변동성 대체치",
         "action": "가격 급변 가능성이 높습니다. 분할매수만 허용하고 전저점 방어를 확인합니다."
       },
       "is_proxy": true,
       "sma20": null,
-      "level_percentile_3y": 72.4868,
+      "level_percentile_3y": 72.3545,
       "low_52w": 14.7945,
       "high_52w": 103.568,
       "history_points": 520,
       "technical_rebound": {
-        "rsi14": 21.4436,
-        "macd": -3.828,
-        "macd_signal": -1.3726,
-        "macd_hist": -2.4553,
-        "sigma20": -2.1149,
-        "score": 3,
-        "state": "초기 반등 진행",
+        "rsi14": 21.3475,
+        "macd": -3.8326,
+        "macd_signal": -1.3735,
+        "macd_hist": -2.459,
+        "sigma20": -2.1205,
+        "score": 1,
+        "state": "하락 추세·확인 필요",
         "checks": {
-          "price_up": true,
-          "rsi_turn": true,
+          "price_up": false,
+          "rsi_turn": false,
           "macd_hist_turn": false,
           "sigma_turn": true
         },
         "note": "일봉 종가 기준. 4개 조건 중 가격·RSI·MACD 히스토그램·Sigma의 동시 개선을 확인"
       },
       "interpretation": "실제 VKOSPI 종가 스냅샷. 당일 하락은 부분 개선이며 3일·5일 하락 전환 확인 전에는 게이트 확정에 사용하지 않습니다.",
-      "proxy_close": 38.1443,
-      "proxy_change_pct": 0.0572,
+      "proxy_close": 38.0866,
+      "proxy_change_pct": -0.0941,
       "proxy_source": "KOSPI 20일 실현변동성 대체지표",
       "data_kind": "actual_vkospi_manual_snapshot",
       "actual_vkospi": true,
@@ -114225,8 +114225,8 @@
       "manual_note": "실제 VKOSPI와 KOSPI 실현변동성 대체값을 구분한다. 단일 일간 하락은 게이트 ③ 확정이 아니라 부분 개선으로만 사용한다.",
       "freshness": {
         "date": "2026-07-20",
-        "expected_close_date": "2026-12-29",
-        "business_days_late": 116,
+        "expected_close_date": "2026-12-30",
+        "business_days_late": 117,
         "stale": true,
         "source": "Investing.com KOSPI Volatility 화면; 사용자 제공 스크린샷"
       }
@@ -115794,25 +115794,25 @@
       },
       {
         "date": "2026-12-30",
-        "x": 1.1003,
-        "y": -1.3302
+        "x": 1.149,
+        "y": -1.1576
       }
     ],
     "regression": [
       {
         "x": -8.284,
-        "y": 8.6302
+        "y": 8.6304
       },
       {
         "x": 8.591,
-        "y": -8.2298
+        "y": -8.2275
       }
     ],
     "latest": {
       "date": "2026-12-30",
-      "x": 1.1003,
-      "y": -1.3302,
-      "residual": -0.5844
+      "x": 1.149,
+      "y": -1.1576,
+      "residual": -0.3645
     },
     "correlation": -0.6859,
     "zone": "개인 저가매수·지수 하락",
@@ -115821,30 +115821,30 @@
     "highlights": [
       {
         "date": "2026-12-30",
-        "x": 1.1003,
-        "y": -1.3302,
-        "residual": -0.5844243857699754,
+        "x": 1.149,
+        "y": -1.1576,
+        "residual": -0.3645034705394963,
         "label": "12/30"
       },
       {
         "date": "2026-07-31",
         "x": -8.284,
         "y": 17.9115,
-        "residual": 9.281237572083473,
+        "residual": 9.281114395115836,
         "label": "7/31"
       },
       {
         "date": "2026-07-29",
         "x": -1.9701,
         "y": -5.9834,
-        "residual": -8.305321199022616,
+        "residual": -8.30625630900387,
         "label": "7/29"
       },
       {
         "date": "2026-06-09",
         "x": -0.6167,
         "y": 8.1839,
-        "residual": 7.214187264713744,
+        "residual": 7.213078114893305,
         "label": "6/9"
       }
     ],
@@ -117670,38 +117670,38 @@
         {
           "date": "2026-12-29",
           "peak_date": "2026-06-22",
-          "x": 10.3194,
+          "x": 10.3186,
           "y": -42.5266,
           "close": 5238.4399,
-          "daily_individual_net_buy_trn": 0.5245
+          "daily_individual_net_buy_trn": 0.5237
         },
         {
           "date": "2026-12-30",
           "peak_date": "2026-06-22",
-          "x": 10.8946,
-          "y": -43.2911,
-          "close": 5168.7598,
-          "daily_individual_net_buy_trn": 0.5752
+          "x": 11.4189,
+          "y": -43.1919,
+          "close": 5177.7998,
+          "daily_individual_net_buy_trn": 1.1003
         }
       ],
       "regression": [
         {
           "x": -1.2382,
-          "y": -9.275
+          "y": -9.2587
         },
         {
           "x": 39.8186,
-          "y": -32.2966
+          "y": -32.3096
         }
       ],
       "highlights": [
         {
           "date": "2026-12-30",
           "peak_date": "2026-06-22",
-          "x": 10.8946,
-          "y": -43.2911,
-          "close": 5168.7598,
-          "daily_individual_net_buy_trn": 0.5752,
+          "x": 11.4189,
+          "y": -43.1919,
+          "close": 5177.7998,
+          "daily_individual_net_buy_trn": 1.1003,
           "label": "12/30"
         },
         {
@@ -117744,10 +117744,10 @@
       "latest": {
         "date": "2026-12-30",
         "peak_date": "2026-06-22",
-        "x": 10.8946,
-        "y": -43.2911,
-        "close": 5168.7598,
-        "daily_individual_net_buy_trn": 0.5752
+        "x": 11.4189,
+        "y": -43.1919,
+        "close": 5177.7998,
+        "daily_individual_net_buy_trn": 1.1003
       },
       "zone": "개인 대규모 저가매수에도 깊은 낙폭",
       "interpretation": "개인이 누적으로 크게 매수했지만 지수 낙폭이 깊습니다. 외국인·기관 매도 압력이 개인 매수보다 강해 청산이 끝났다고 보기 어렵습니다.",
@@ -117763,27 +117763,27 @@
       {
         "key": "SAMSUNG",
         "name": "삼성전자",
-        "price": 175700.0,
+        "price": 176100.0,
         "target_price": 430000,
         "eps_2026": 42106,
-        "per_2026": 4.1728,
+        "per_2026": 4.1823,
         "eps_2027": 47475,
-        "per_2027": 3.7009,
+        "per_2027": 3.7093,
         "eps_2028": 52888,
-        "per_2028": 3.3221,
+        "per_2028": 3.3297,
         "interpretation": "강한 감익 우려가 반영된 초저PER"
       },
       {
         "key": "SKHYNIX",
         "name": "SK하이닉스",
-        "price": 1119000.0,
+        "price": 1124000.0,
         "target_price": 2600000,
         "eps_2026": 290964,
-        "per_2026": 3.8458,
+        "per_2026": 3.863,
         "eps_2027": 308470,
-        "per_2027": 3.6276,
+        "per_2027": 3.6438,
         "eps_2028": 333987,
-        "per_2028": 3.3504,
+        "per_2028": 3.3654,
         "interpretation": "강한 감익 우려가 반영된 초저PER"
       }
     ]
@@ -118057,7 +118057,7 @@
     ]
   },
   "errors": {
-    "stale_data": "VKOSPI 2026-07-20 (예상 2026-12-29, 116거래일 지연)"
+    "stale_data": "VKOSPI 2026-07-20 (예상 2026-12-30, 117거래일 지연)"
   },
   "cycle_signals": {
     "foreign": {
@@ -121303,8 +121303,8 @@
           "latest_reference_date": "2026-06-01",
           "key": "SAMSUNG",
           "name": "삼성전자",
-          "price_return_5d_pct": -1.7887,
-          "price_return_20d_pct": -9.058,
+          "price_return_5d_pct": -1.5651,
+          "price_return_20d_pct": -8.8509,
           "status": "컨센서스 스냅샷 축적 중"
         },
         {
@@ -121312,8 +121312,8 @@
           "latest_reference_date": "2026-06-01",
           "key": "SKHYNIX",
           "name": "SK하이닉스",
-          "price_return_5d_pct": -5.3299,
-          "price_return_20d_pct": -11.1905,
+          "price_return_5d_pct": -4.9069,
+          "price_return_20d_pct": -10.7937,
           "status": "컨센서스 스냅샷 축적 중"
         }
       ],
@@ -121334,12 +121334,12 @@
   "macro_context": {
     "usdkrw": {
       "date": "2026-12-30",
-      "close": 1333.51,
-      "change_1d_pct": -0.2715,
-      "change_5d_pct": 0.1502,
-      "realized_vol_20d_pct": 9.0213,
+      "close": 1332.97,
+      "change_1d_pct": -0.3119,
+      "change_5d_pct": 0.1096,
+      "realized_vol_20d_pct": 9.0408,
       "previous_realized_vol_20d_pct": 9.5942,
-      "vol_change_5d_pp": -0.5729,
+      "vol_change_5d_pp": -0.5534,
       "stable": true,
       "risk": false,
       "source": "Yahoo Finance chart API",
@@ -121380,7 +121380,7 @@
         "name": "환율·변동성",
         "confirmed": false,
         "partial": true,
-        "short": "원/달러 5일 0.1502% · 실제 VKOSPI 당일 하락/다일 전환 미확인"
+        "short": "원/달러 5일 0.1096% · 실제 VKOSPI 당일 하락/다일 전환 미확인"
       },
       {
         "name": "가격 반응",
@@ -121390,7 +121390,7 @@
       }
     ],
     "note": "실제 VKOSPI와 실현변동성 대체값을 분리합니다. 단일 일간 하락은 부분 개선이며 게이트 점수에는 반영하지 않습니다.",
-    "updated_at": "2026-12-30T15:00:41+09:00"
+    "updated_at": "2026-12-30T23:03:26+09:00"
   },
   "positioning_analysis": {
     "institutional_snapshot": {
@@ -121410,8 +121410,8 @@
       "note": "6.1배는 투자자 수 비율이 아니라 기관 고객계좌의 익스포저 집계일 수 있다. 절대값보다 20배 이상에서 6배 수준으로 하락한 방향과 DRAM ASP·EPS 방향의 조합을 본다."
     },
     "daily_proxy": {
-      "score": 54.5859,
-      "state": "중립·정상 수준",
+      "score": 43.1655,
+      "state": "디레버리징·비관",
       "coverage_pct": 65,
       "components": [
         {
@@ -121428,7 +121428,7 @@
         },
         {
           "name": "KRX 공매도 잔고",
-          "score": 57.3771,
+          "score": 57.2207,
           "weight": 20,
           "available": true,
           "detail": {
@@ -121441,20 +121441,20 @@
         },
         {
           "name": "KRX 공매도 거래",
-          "score": 99.729,
+          "score": 25.6097,
           "weight": 10,
           "available": true,
           "detail": {
             "latest_ratio_pct": {
-              "삼성전자": 0.0,
-              "SK하이닉스": 0.0
+              "삼성전자": 3.76,
+              "SK하이닉스": 3.71
             },
             "source": "KRX 공매도 거래 비중"
           }
         },
         {
           "name": "메모리·SOX 상승 확산도",
-          "score": 25.4667,
+          "score": 25.6667,
           "weight": 10,
           "available": true,
           "detail": {
@@ -121479,7 +121479,7 @@
     },
     "not_in_regime_score": true,
     "errors": [],
-    "updated_at": "2026-12-30T15:00:41+09:00"
+    "updated_at": "2026-12-30T23:03:26+09:00"
   },
   "mid_cycle_clock": {
     "available": true,
@@ -121571,7 +121571,7 @@
       "not_in_trend_rebound_gate_score": true
     },
     "not_in_trend_rebound_gate_score": true,
-    "updated_at": "2026-12-30T15:00:41+09:00"
+    "updated_at": "2026-12-30T23:03:26+09:00"
   },
   "date_alignment": {
     "kospi_price_date": "2026-12-30",
@@ -121579,32 +121579,32 @@
     "aligned": true
   },
   "data_freshness": {
-    "checked_at": "2026-12-30T15:02:25+09:00",
+    "checked_at": "2026-12-30T23:04:47+09:00",
     "assets": {
       "KOSPI": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-29",
+        "expected_close_date": "2026-12-30",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSPI&page=1"
       },
       "KOSDAQ": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-29",
+        "expected_close_date": "2026-12-30",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSDAQ&page=1"
       },
       "SAMSUNG": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-29",
+        "expected_close_date": "2026-12-30",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=005930&page=1"
       },
       "SKHYNIX": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-29",
+        "expected_close_date": "2026-12-30",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=000660&page=1"
@@ -121625,7 +121625,7 @@
       },
       "USDKRW": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-29",
+        "expected_close_date": "2026-12-30",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API"
@@ -121639,7 +121639,7 @@
       },
       "KOSPI200": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-29",
+        "expected_close_date": "2026-12-30",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API"
@@ -121660,14 +121660,14 @@
       },
       "VKOSPI": {
         "date": "2026-07-20",
-        "expected_close_date": "2026-12-29",
-        "business_days_late": 116,
+        "expected_close_date": "2026-12-30",
+        "business_days_late": 117,
         "stale": true,
         "source": "Investing.com KOSPI Volatility 화면; 사용자 제공 스크린샷"
       }
     },
     "delayed": [
-      "VKOSPI 2026-07-20 (예상 2026-12-29, 116거래일 지연)"
+      "VKOSPI 2026-07-20 (예상 2026-12-30, 117거래일 지연)"
     ]
   },
   "macro_regime_hedge": {
@@ -121716,11 +121716,11 @@
     },
     "stale": true,
     "refresh_error": {
-      "gold": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1783058545&period2=1798696945&interval=1d",
-      "copper": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1783058545&period2=1798696945&interval=1d",
-      "dxy": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1783058545&period2=1798696945&interval=1d",
-      "vix": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1783058545&period2=1798696945&interval=1d",
-      "oil": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1783058546&period2=1798696946&interval=1d",
+      "gold": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1783087487&period2=1798725887&interval=1d",
+      "copper": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1783087487&period2=1798725887&interval=1d",
+      "dxy": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1783087488&period2=1798725888&interval=1d",
+      "vix": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1783087488&period2=1798725888&interval=1d",
+      "oil": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1783087488&period2=1798725888&interval=1d",
       "bei10": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
       "real30": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
       "hy": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)"
