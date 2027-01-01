@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:19:28+09:00",
+  "generated_at": "2027-01-02T00:44:34+09:00",
   "status": "ok",
   "methodology": {
     "disparity_ratio": "현재가 ÷ 이동평균 × 100",
@@ -115867,14 +115867,14 @@
         "date": "2026-12-30",
         "x": 1.149,
         "y": -1.1576,
-        "residual": -0.3645034705394963,
+        "residual": -0.36450347053949594,
         "label": "12/30"
       },
       {
         "date": "2026-07-31",
         "x": -8.284,
         "y": 17.9115,
-        "residual": 9.281114395115836,
+        "residual": 9.281114395115834,
         "label": "7/31"
       },
       {
@@ -121434,7 +121434,7 @@
       }
     ],
     "note": "실제 VKOSPI와 실현변동성 대체값을 분리합니다. 단일 일간 하락은 부분 개선이며 게이트 점수에는 반영하지 않습니다.",
-    "updated_at": "2027-01-02T00:19:28+09:00"
+    "updated_at": "2027-01-02T00:44:34+09:00"
   },
   "positioning_analysis": {
     "institutional_snapshot": {
@@ -121523,7 +121523,7 @@
     },
     "not_in_regime_score": true,
     "errors": [],
-    "updated_at": "2027-01-02T00:19:28+09:00"
+    "updated_at": "2027-01-02T00:44:34+09:00"
   },
   "mid_cycle_clock": {
     "available": true,
@@ -121615,7 +121615,7 @@
       "not_in_trend_rebound_gate_score": true
     },
     "not_in_trend_rebound_gate_score": true,
-    "updated_at": "2027-01-02T00:19:28+09:00"
+    "updated_at": "2027-01-02T00:44:34+09:00"
   },
   "date_alignment": {
     "kospi_price_date": "2026-12-30",
@@ -121623,7 +121623,7 @@
     "aligned": true
   },
   "data_freshness": {
-    "checked_at": "2027-01-02T00:19:58+09:00",
+    "checked_at": "2027-01-02T00:44:58+09:00",
     "assets": {
       "KOSPI": {
         "date": "2026-12-30",
@@ -121765,11 +121765,11 @@
     },
     "stale": true,
     "refresh_error": {
-      "gold": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1783264798&period2=1798903198&interval=1d",
-      "copper": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1783264798&period2=1798903198&interval=1d",
-      "dxy": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1783264798&period2=1798903198&interval=1d",
-      "vix": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1783264798&period2=1798903198&interval=1d",
-      "oil": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1783264798&period2=1798903198&interval=1d",
+      "gold": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1783266298&period2=1798904698&interval=1d",
+      "copper": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1783266298&period2=1798904698&interval=1d",
+      "dxy": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1783266299&period2=1798904699&interval=1d",
+      "vix": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1783266299&period2=1798904699&interval=1d",
+      "oil": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1783266299&period2=1798904699&interval=1d",
       "bei10": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
       "real30": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
       "hy": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)"
