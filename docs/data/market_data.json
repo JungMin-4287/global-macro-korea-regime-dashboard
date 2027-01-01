@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:34:26+09:00",
+  "generated_at": "2027-01-02T00:19:28+09:00",
   "status": "ok",
   "methodology": {
     "disparity_ratio": "현재가 ÷ 이동평균 × 100",
@@ -11518,8 +11518,8 @@
       "score": 4,
       "freshness": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-31",
-        "business_days_late": 1,
+        "expected_close_date": "2027-01-01",
+        "business_days_late": 2,
         "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSPI&page=1"
       }
@@ -23027,8 +23027,8 @@
       "score": 3,
       "freshness": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-31",
-        "business_days_late": 1,
+        "expected_close_date": "2027-01-01",
+        "business_days_late": 2,
         "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSDAQ&page=1"
       }
@@ -34552,8 +34552,8 @@
       },
       "freshness": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-31",
-        "business_days_late": 1,
+        "expected_close_date": "2027-01-01",
+        "business_days_late": 2,
         "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=005930&page=1"
       }
@@ -46077,8 +46077,8 @@
       },
       "freshness": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-31",
-        "business_days_late": 1,
+        "expected_close_date": "2027-01-01",
+        "business_days_late": 2,
         "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=000660&page=1"
       }
@@ -80605,7 +80605,7 @@
       "score": 2,
       "freshness": {
         "date": "2027-01-01",
-        "expected_close_date": "2026-12-31",
+        "expected_close_date": "2027-01-01",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API"
@@ -92205,8 +92205,8 @@
       "score": 0,
       "freshness": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-31",
-        "business_days_late": 1,
+        "expected_close_date": "2027-01-01",
+        "business_days_late": 2,
         "stale": true,
         "source": "Yahoo Finance chart API"
       }
@@ -114269,8 +114269,8 @@
       "manual_note": "실제 VKOSPI와 KOSPI 실현변동성 대체값을 구분한다. 단일 일간 하락은 게이트 ③ 확정이 아니라 부분 개선으로만 사용한다.",
       "freshness": {
         "date": "2026-07-20",
-        "expected_close_date": "2026-12-31",
-        "business_days_late": 118,
+        "expected_close_date": "2027-01-01",
+        "business_days_late": 119,
         "stale": true,
         "source": "Investing.com KOSPI Volatility 화면; 사용자 제공 스크린샷"
       }
@@ -115867,14 +115867,14 @@
         "date": "2026-12-30",
         "x": 1.149,
         "y": -1.1576,
-        "residual": -0.36450347053949594,
+        "residual": -0.3645034705394963,
         "label": "12/30"
       },
       {
         "date": "2026-07-31",
         "x": -8.284,
         "y": 17.9115,
-        "residual": 9.281114395115834,
+        "residual": 9.281114395115836,
         "label": "7/31"
       },
       {
@@ -118101,7 +118101,7 @@
     ]
   },
   "errors": {
-    "stale_data": "KOSPI 2026-12-30 (예상 2026-12-31, 1거래일 지연) / KOSDAQ 2026-12-30 (예상 2026-12-31, 1거래일 지연) / 삼성전자 2026-12-30 (예상 2026-12-31, 1거래일 지연) / SK하이닉스 2026-12-30 (예상 2026-12-31, 1거래일 지연) / KOSPI200 현물(선물 대용) 2026-12-30 (예상 2026-12-31, 1거래일 지연) / VKOSPI 2026-07-20 (예상 2026-12-31, 118거래일 지연)"
+    "stale_data": "KOSPI 2026-12-30 (예상 2027-01-01, 2거래일 지연) / KOSDAQ 2026-12-30 (예상 2027-01-01, 2거래일 지연) / 삼성전자 2026-12-30 (예상 2027-01-01, 2거래일 지연) / SK하이닉스 2026-12-30 (예상 2027-01-01, 2거래일 지연) / KOSPI200 현물(선물 대용) 2026-12-30 (예상 2027-01-01, 2거래일 지연) / VKOSPI 2026-07-20 (예상 2027-01-01, 119거래일 지연)"
   },
   "cycle_signals": {
     "foreign": {
@@ -121434,7 +121434,7 @@
       }
     ],
     "note": "실제 VKOSPI와 실현변동성 대체값을 분리합니다. 단일 일간 하락은 부분 개선이며 게이트 점수에는 반영하지 않습니다.",
-    "updated_at": "2027-01-01T15:34:26+09:00"
+    "updated_at": "2027-01-02T00:19:28+09:00"
   },
   "positioning_analysis": {
     "institutional_snapshot": {
@@ -121523,7 +121523,7 @@
     },
     "not_in_regime_score": true,
     "errors": [],
-    "updated_at": "2027-01-01T15:34:26+09:00"
+    "updated_at": "2027-01-02T00:19:28+09:00"
   },
   "mid_cycle_clock": {
     "available": true,
@@ -121615,7 +121615,7 @@
       "not_in_trend_rebound_gate_score": true
     },
     "not_in_trend_rebound_gate_score": true,
-    "updated_at": "2027-01-01T15:34:26+09:00"
+    "updated_at": "2027-01-02T00:19:28+09:00"
   },
   "date_alignment": {
     "kospi_price_date": "2026-12-30",
@@ -121623,33 +121623,33 @@
     "aligned": true
   },
   "data_freshness": {
-    "checked_at": "2027-01-01T15:34:54+09:00",
+    "checked_at": "2027-01-02T00:19:58+09:00",
     "assets": {
       "KOSPI": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-31",
-        "business_days_late": 1,
+        "expected_close_date": "2027-01-01",
+        "business_days_late": 2,
         "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSPI&page=1"
       },
       "KOSDAQ": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-31",
-        "business_days_late": 1,
+        "expected_close_date": "2027-01-01",
+        "business_days_late": 2,
         "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/sise/sise_index_day.naver?code=KOSDAQ&page=1"
       },
       "SAMSUNG": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-31",
-        "business_days_late": 1,
+        "expected_close_date": "2027-01-01",
+        "business_days_late": 2,
         "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=005930&page=1"
       },
       "SKHYNIX": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-31",
-        "business_days_late": 1,
+        "expected_close_date": "2027-01-01",
+        "business_days_late": 2,
         "stale": true,
         "source": "Yahoo Finance chart API; fallback notes: Naver: 410 Client Error: 410 for url: https://finance.naver.com/item/sise_day.naver?code=000660&page=1"
       },
@@ -121669,7 +121669,7 @@
       },
       "USDKRW": {
         "date": "2027-01-01",
-        "expected_close_date": "2026-12-31",
+        "expected_close_date": "2027-01-01",
         "business_days_late": 0,
         "stale": false,
         "source": "Yahoo Finance chart API"
@@ -121683,8 +121683,8 @@
       },
       "KOSPI200": {
         "date": "2026-12-30",
-        "expected_close_date": "2026-12-31",
-        "business_days_late": 1,
+        "expected_close_date": "2027-01-01",
+        "business_days_late": 2,
         "stale": true,
         "source": "Yahoo Finance chart API"
       },
@@ -121704,19 +121704,19 @@
       },
       "VKOSPI": {
         "date": "2026-07-20",
-        "expected_close_date": "2026-12-31",
-        "business_days_late": 118,
+        "expected_close_date": "2027-01-01",
+        "business_days_late": 119,
         "stale": true,
         "source": "Investing.com KOSPI Volatility 화면; 사용자 제공 스크린샷"
       }
     },
     "delayed": [
-      "KOSPI 2026-12-30 (예상 2026-12-31, 1거래일 지연)",
-      "KOSDAQ 2026-12-30 (예상 2026-12-31, 1거래일 지연)",
-      "삼성전자 2026-12-30 (예상 2026-12-31, 1거래일 지연)",
-      "SK하이닉스 2026-12-30 (예상 2026-12-31, 1거래일 지연)",
-      "KOSPI200 현물(선물 대용) 2026-12-30 (예상 2026-12-31, 1거래일 지연)",
-      "VKOSPI 2026-07-20 (예상 2026-12-31, 118거래일 지연)"
+      "KOSPI 2026-12-30 (예상 2027-01-01, 2거래일 지연)",
+      "KOSDAQ 2026-12-30 (예상 2027-01-01, 2거래일 지연)",
+      "삼성전자 2026-12-30 (예상 2027-01-01, 2거래일 지연)",
+      "SK하이닉스 2026-12-30 (예상 2027-01-01, 2거래일 지연)",
+      "KOSPI200 현물(선물 대용) 2026-12-30 (예상 2027-01-01, 2거래일 지연)",
+      "VKOSPI 2026-07-20 (예상 2027-01-01, 119거래일 지연)"
     ]
   },
   "macro_regime_hedge": {
@@ -121765,11 +121765,11 @@
     },
     "stale": true,
     "refresh_error": {
-      "gold": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1783233295&period2=1798871695&interval=1d",
-      "copper": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1783233295&period2=1798871695&interval=1d",
-      "dxy": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1783233295&period2=1798871695&interval=1d",
-      "vix": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1783233295&period2=1798871695&interval=1d",
-      "oil": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1783233295&period2=1798871695&interval=1d",
+      "gold": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=1783264798&period2=1798903198&interval=1d",
+      "copper": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=1783264798&period2=1798903198&interval=1d",
+      "dxy": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=1783264798&period2=1798903198&interval=1d",
+      "vix": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=1783264798&period2=1798903198&interval=1d",
+      "oil": "429 Client Error: Too Many Requests for url: https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=1783264798&period2=1798903198&interval=1d",
       "bei10": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
       "real30": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)",
       "hy": "HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=20)"
